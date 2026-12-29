@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>西医综合306 · 特征性心电图交互图谱</title>
+  <style>
+    :root {
+      --bg-primary: #ffffff;
+      --bg-secondary: #f8fafc;
+      --border-color: #e2e8f0;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --btn-bg: #f1f5f9;
+      --btn-hover: #e2e8f0;
+      --active-bg: #dc2626;
+      --active-text: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-primary: #1e1e2e;
+        --bg-secondary: #181825;
+        --border-color: #313244;
+        --text-main: #cdd6f4;
+        --text-muted: #a6adc8;
+        --btn-bg: #313244;
+        --btn-hover: #45475a;
+        --active-bg: #ef4444;
+        --active-text: #ffffff;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: transparent;
+      color: var(--text-main);
+      padding: 8px;
+    }
+    .card-container {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--border-color);
+    }
+    .title-group { display: flex; align-items: center; gap: 8px; }
+    .icon-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: rgba(220, 38, 38, 0.1);
+      color: #dc2626;
+      font-weight: bold;
+      font-size: 13px;
+    }
+    .title-text { font-size: 13.5px; font-weight: 700; letter-spacing: -0.01em; }
+    .controls-group { display: flex; align-items: center; gap: 10px; font-size: 11.5px; }
+    .label-toggle { display: flex; align-items: center; gap: 4px; color: var(--text-muted); cursor: pointer; user-select: none; }
+    .spec-badge {
+      font-size: 10px;
+      color: #ef4444;
+      background: rgba(239, 68, 68, 0.1);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-weight: 600;
+    }
+    .tab-bar {
+      display: flex;
+      gap: 5px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      scrollbar-width: none;
+    }
+    .tab-bar::-webkit-scrollbar { display: none; }
+    .badge-tab {
+      padding: 4px 9px;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+      background: var(--btn-bg);
+      color: var(--text-muted);
+      transition: all 0.15s ease-in-out;
+      white-space: nowrap;
+    }
+    .badge-tab:hover { background: var(--btn-hover); }
+    .badge-tab.active {
+      background: var(--active-bg);
+      color: var(--active-text);
+      font-weight: 600;
+      box-shadow: 0 1px 3px rgba(220,38,38,0.3);
+    }
+    .ecg-canvas-container {
+      background-color: #fff5f5;
+      border: 1px solid #fca5a5;
+      border-radius: 8px;
+      overflow: hidden;
+      position: relative;
+    }
+    .ecg-trace {
+      stroke: #0f172a;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .ecg-trace-ref {
+      stroke: #94a3b8;
+      stroke-width: 1.8;
+      stroke-dasharray: 4 4;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 7px;
+      margin-top: 8px;
+      font-size: 11.5px;
+    }
+    .info-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      font-size: 11.5px;
+    }
+    .card-red { color: #dc2626; }
+    .card-blue { color: #2563eb; }
+    .card-amber { color: #d97706; }
+    .card-body { color: var(--text-main); line-height: 1.45; }
+    .card-body.muted { color: var(--text-muted); }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="header-bar">
+      <div class="title-group">
+        <span class="icon-badge">⚡</span>
+        <span class="title-text">西医综合306 · 特征性心电图交互图谱</span>
+      </div>
+      <div class="controls-group">
+        <label class="label-toggle">
+          <input type="checkbox" id="toggleNormalRef" checked>
+          <span>对比正常心电图</span>
+        </label>
+        <span class="spec-badge">25mm/s · 10mm/mV</span>
+      </div>
+    </div>
+
+    <div class="tab-bar" id="tabBar">
+      <button onclick="switchECG('wpw')" class="badge-tab active" data-id="wpw">预激综合征 (Δ波)</button>
+      <button onclick="switchECG('hyper_k')" class="badge-tab" data-id="hyper_k">高钾血症 (帐篷T)</button>
+      <button onclick="switchECG('hypo_k')" class="badge-tab" data-id="hypo_k">低钾血症 (驼峰U波)</button>
+      <button onclick="switchECG('digitalis')" class="badge-tab" data-id="digitalis">洋地黄 (鱼钩ST-T)</button>
+      <button onclick="switchECG('pericarditis')" class="badge-tab" data-id="pericarditis">心包炎 (弓背向下)</button>
+      <button onclick="switchECG('stemi')" class="badge-tab" data-id="stemi">心梗 (弓背向上)</button>
+      <button onclick="switchECG('pe')" class="badge-tab" data-id="pe">肺栓塞 (SⅠQⅢTⅢ)</button>
+      <button onclick="switchECG('brugada')" class="badge-tab" data-id="brugada">Brugada (穹窿型)</button>
+      <button onclick="switchECG('tdp')" class="badge-tab" data-id="tdp">尖端扭转 (TdP)</button>
+      <button onclick="switchECG('alternans')" class="badge-tab" data-id="alternans">心脏压塞 (电交替)</button>
+      <button onclick="switchECG('apical_hcm')" class="badge-tab" data-id="apical_hcm">心尖肥厚 (黑桃T)</button>
+    </div>
+
+    <div class="ecg-canvas-container">
+      <svg id="ecgSvg" viewBox="0 0 760 170" style="width: 100%; height: 170px; display: block;" preserveAspectRatio="none">
+        <defs>
+          <pattern id="smallGrid" width="6" height="6" patternUnits="userSpaceOnUse">
+            <path d="M 6 0 L 0 0 0 6" fill="none" stroke="#fed7d7" stroke-width="0.65"/>
+          </pattern>
+          <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+            <rect width="30" height="30" fill="url(#smallGrid)"/>
+            <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#feb2b2" stroke-width="1.3"/>
+          </pattern>
+        </defs>
+        <rect width="760" height="170" fill="url(#grid)"/>
+        <g opacity="0.6">
+          <path d="M 15 105 L 23 105 L 23 45 L 37 45 L 37 105 L 45 105" fill="none" stroke="#e53e3e" stroke-width="1.8"/>
+          <text x="18" y="38" font-size="9" fill="#c53030" font-family="monospace">1.0 mV</text>
+        </g>
+        <line x1="45" y1="105" x2="750" y2="105" stroke="#fca5a5" stroke-dasharray="2 4" stroke-width="1"/>
+        <g id="normalRefGroup">
+          <path d="M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 113 L 128 35 L 136 122 L 140 105 L 165 105 Q 185 80 205 105 L 245 105" class="ecg-trace-ref"/>
+          <path d="M 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 113 L 323 35 L 331 122 L 335 105 L 360 105 Q 380 80 400 105 L 440 105" class="ecg-trace-ref"/>
+          <path d="M 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 113 L 518 35 L 526 122 L 530 105 L 555 105 Q 575 80 595 105 L 635 105" class="ecg-trace-ref"/>
+        </g>
+        <path id="pathologicalTrace" d="" class="ecg-trace"/>
+        <g id="annotationsGroup"></g>
+      </svg>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="card-header card-red">
+          <span>🔍</span> <span>一秒识图特征</span>
+        </div>
+        <p id="featureText" class="card-body"></p>
+      </div>
+      <div class="info-card">
+        <div class="card-header card-blue">
+          <span>⚡</span> <span>电生理 / 病理机制</span>
+        </div>
+        <p id="mechanismText" class="card-body muted"></p>
+      </div>
+      <div class="info-card">
+        <div class="card-header card-amber">
+          <span>🎯</span> <span>306 题眼与口诀</span>
+        </div>
+        <p id="examText" class="card-body" style="font-weight: 500;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ecgData = {
+      wpw: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 102 105 C 107 101, 116 85, 122 72 L 128 35 L 138 126 L 144 105 L 155 112 Q 175 125 195 105 L 245 105 L 270 105 Q 280 91 290 105 L 297 105 C 302 101, 311 85, 317 72 L 323 35 L 333 126 L 339 105 L 350 112 Q 370 125 390 105 L 440 105 L 465 105 Q 475 91 485 105 L 492 105 C 497 101, 506 85, 512 72 L 518 35 L 528 126 L 534 105 L 545 112 Q 565 125 585 105 L 635 105`,
+        annotations: `<line x1="112" y1="90" x2="88" y2="60" stroke="#dc2626" stroke-width="1.5"/><circle cx="116" cy="85" r="3.5" fill="#dc2626"/><text x="60" y="55" font-size="11" font-weight="bold" fill="#dc2626">Δ 预激波 (起始粗钝)</text><line x1="95" y1="120" x2="105" y2="120" stroke="#2563eb" stroke-width="1.5"/><line x1="95" y1="115" x2="95" y2="125" stroke="#2563eb" stroke-width="1.5"/><line x1="105" y1="115" x2="105" y2="125" stroke="#2563eb" stroke-width="1.5"/><text x="70" y="136" font-size="10" font-weight="bold" fill="#2563eb">P-R < 0.12s</text><line x1="175" y1="125" x2="175" y2="145" stroke="#d97706" stroke-width="1.2"/><text x="145" y="156" font-size="10" fill="#d97706">继发 ST 压低 / T 倒置</text>`,
+        features: "① P-R 间期缩短（< 0.12s）；② QRS 波起始部有粗钝的预激波（Δ 波）；③ QRS 波增宽（≥ 0.12s）；④ 继发性 ST-T 改变（T 波与主波相反）。",
+        mechanism: "心房冲动通过旁路（Kent 束）绕过有正常延搁作用的房室结，直接提前除极部分心室肌产生 Δ 波；由于旁路无生理延搁，故 PR 显著缩短。",
+        exam: "【四字秒杀】小（短 PR）、大（宽 QRS）、粗（粗钝 Δ 波）、倒（继发 T 倒置）。合并房颤禁忌“BB点心”（β受体阻滞剂/CCB/地高辛/腺苷）。"
+      },
+      hyper_k: {
+        trace: `M 50 105 L 85 105 Q 95 100 105 105 L 115 105 L 120 115 L 129 25 L 139 125 L 144 105 L 165 105 L 180 15 L 195 105 L 245 105 L 280 105 Q 290 100 300 105 L 310 105 L 315 115 L 324 25 L 334 125 L 339 105 L 360 105 L 375 15 L 390 105 L 440 105 L 475 105 Q 485 100 495 105 L 505 105 L 510 115 L 519 25 L 529 125 L 534 105 L 555 105 L 570 15 L 585 105 L 635 105`,
+        annotations: `<circle cx="180" cy="15" r="4" fill="#dc2626"/><line x1="180" y1="15" x2="215" y2="25" stroke="#dc2626" stroke-width="1.5"/><text x="220" y="28" font-size="11" font-weight="bold" fill="#dc2626">帐篷状 T 波 (基底狭窄、高尖对称)</text><line x1="165" y1="112" x2="195" y2="112" stroke="#2563eb" stroke-width="1.5"/><text x="160" y="127" font-size="10" fill="#2563eb">狭窄基底 < 0.20s</text><text x="75" y="90" font-size="10" fill="#64748b">P波低平甚至消失</text>`,
+        features: "① T 波高耸、基底部狭窄且左右严格对称（“帐篷状 T 波”）；② P 波振幅减小、平坦甚至消失；③ QRS 波增宽；重度可融合为致死性正弦波。",
+        mechanism: "细胞外高钾增加细胞膜对钾离子的通透性（I_Kr 显著加快），动作电位 3 期复极急速完成，形成狭窄高尖 T 波；抑制快钠通道致传导阻滞。",
+        exam: "【考题秒杀】血钾升高先见帐篷 T；严重时 P 消失、QRS 极度宽大融合为“正弦波”，首选静推葡萄糖酸钙拮抗心肌毒性。"
+      },
+      hypo_k: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 113 L 128 35 L 136 122 L 140 105 L 150 115 Q 165 118 180 110 Q 198 75 215 105 L 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 113 L 323 35 L 331 122 L 335 105 L 345 115 Q 360 118 375 110 Q 393 75 410 105 L 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 113 L 518 35 L 526 122 L 530 105 L 540 115 Q 555 118 570 110 Q 588 75 605 105 L 635 105`,
+        annotations: `<circle cx="170" cy="115" r="3" fill="#3b82f6"/><circle cx="198" cy="75" r="4" fill="#dc2626"/><text x="160" y="135" font-size="10" fill="#3b82f6">T波低平</text><text x="185" y="60" font-size="11" font-weight="bold" fill="#dc2626">高大 U 波 (U > T)</text><line x1="140" y1="90" x2="215" y2="90" stroke="#d97706" stroke-width="1.5"/><line x1="140" y1="85" x2="140" y2="95" stroke="#d97706" stroke-width="1.5"/><line x1="215" y1="85" x2="215" y2="95" stroke="#d97706" stroke-width="1.5"/><text x="150" y="82" font-size="10" font-weight="bold" fill="#d97706">Q-U 间期显著延长</text>`,
+        features: "① T 波低平、双向或倒置；② ST 段轻度压低（≥ 0.05mV）；③ 出现高耸 U 波（U 波振幅 ≥ T 波，> 0.1mV）；④ T 与 U 融合形成特征性“驼峰征”。",
+        mechanism: "细胞外低钾使心肌复极 3 期钾外流延缓，浦肯野纤维动作电位时程极度延长，晚期复极产生巨大 U 波，诱发延迟后除极（DAD）。",
+        exam: "【考题秒杀】低钾血症看 U 波，ST 压低 T 低平；极易诱发室早二联律及洋地黄中毒；严重低钾补钾原则是见尿补钾。"
+      },
+      digitalis: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 113 L 128 35 L 136 120 L 140 110 C 148 126, 168 128, 185 120 Q 195 110 205 105 L 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 113 L 323 35 L 331 120 L 335 110 C 343 126, 363 128, 380 120 Q 390 110 400 105 L 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 113 L 518 35 L 526 120 L 530 110 C 538 126, 558 128, 575 120 Q 585 110 595 105 L 635 105`,
+        annotations: `<path d="M 140 110 C 148 126, 168 128, 185 120 Q 195 110 205 105" fill="none" stroke="#dc2626" stroke-width="3" opacity="0.6"/><line x1="168" y1="128" x2="195" y2="150" stroke="#dc2626" stroke-width="1.5"/><text x="145" y="162" font-size="11" font-weight="bold" fill="#dc2626">特征性“鱼钩样”ST-T 下斜凹面压低 (达利胡子征)</text><text x="150" y="90" font-size="10" fill="#2563eb">ST 下斜与倒置 T 前支融合</text>`,
+        features: "① 以 R 波为主的导联 ST 段呈下斜型凹面压低，与低平或倒置的 T 波前支融合为一体，酷似鱼钩（或达利胡子）；② Q-T 间期缩短。",
+        mechanism: "抑制心肌细胞膜 Na+-K+ ATP 酶，细胞内排钾减慢，2 期平台期缩短且各层心肌复极向量改变形成特征性压低。",
+        exam: "【鉴别关键】鱼钩样改变是洋地黄【发挥药效】标志而非中毒诊断标准！中毒最常见心律失常是【室早二联律】，最特征是【房速伴房室阻滞】。"
+      },
+      pericarditis: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 100 110 L 115 110 L 118 114 L 126 35 L 133 118 L 136 90 Q 155 98 175 88 Q 190 75 205 105 L 245 105 L 270 105 Q 280 91 290 105 L 295 110 L 310 110 L 313 114 L 321 35 L 328 118 L 331 90 Q 350 98 370 88 Q 385 75 400 105 L 440 105 L 465 105 Q 475 91 485 105 L 490 110 L 505 110 L 508 114 L 516 35 L 523 118 L 526 90 Q 545 98 565 88 Q 580 75 595 105 L 635 105`,
+        annotations: `<line x1="98" y1="110" x2="115" y2="110" stroke="#2563eb" stroke-width="2"/><text x="80" y="130" font-size="10" font-weight="bold" fill="#2563eb">PR 段压低 (心房受损)</text><circle cx="155" cy="98" r="3" fill="#dc2626"/><line x1="155" y1="98" x2="135" y2="65" stroke="#dc2626" stroke-width="1.5"/><text x="105" y="60" font-size="11" font-weight="bold" fill="#dc2626">ST 弓背向下 (凹面向上) 抬高</text><text x="210" y="80" font-size="10" fill="#16a34a">T波直立，无病理性Q波</text>`,
+        features: "① 除 aVR 和 V1 导联外，全导联普遍性 ST 段【弓背向下（凹面向上）】抬高；② PR 段普遍压低；③ 无病理性 Q 波，无镜像对应导联压低。",
+        mechanism: "心包脏层下广泛浅层心肌受炎症累及，产生普遍性心房与心室损伤电流，但无透壁坏死，故无坏死 Q 波。",
+        exam: "【306 秒杀对比】心梗是【局部导联弓背向上】+【镜像压低】+【病理性 Q 波】；心包炎是【全导联弓背向下】+【PR 压低】+【无 Q 波】。"
+      },
+      stemi: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 135 L 126 135 L 132 55 Q 150 40 170 50 Q 190 70 205 105 L 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 135 L 321 135 L 327 55 Q 345 40 365 50 Q 385 70 400 105 L 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 135 L 516 135 L 522 55 Q 540 40 560 50 Q 580 70 595 105 L 635 105`,
+        annotations: `<line x1="118" y1="105" x2="118" y2="135" stroke="#2563eb" stroke-width="1.5"/><line x1="126" y1="105" x2="126" y2="135" stroke="#2563eb" stroke-width="1.5"/><text x="80" y="145" font-size="10" font-weight="bold" fill="#2563eb">病理性 Q 波 (>0.04s, 深度>1/4R)</text><circle cx="160" cy="42" r="3.5" fill="#dc2626"/><line x1="160" y1="42" x2="185" y2="25" stroke="#dc2626" stroke-width="1.5"/><text x="180" y="20" font-size="11" font-weight="bold" fill="#dc2626">ST 段弓背向上 (凸面向上) 抬高</text><text x="180" y="35" font-size="10" fill="#dc2626">与 T 波融合为单相曲线</text>`,
+        features: "① 缺血相关对应导联 ST 段【弓背向上（凸面向上）】显著抬高；② 出现坏死型【病理性 Q 波】；③ 对侧导联出现镜像性 ST 段压低。",
+        mechanism: "冠状动脉急性完全性闭塞引起透壁性心肌严重缺血、坏死与电空洞，除极与复极向量骤变。",
+        exam: "【动态演变三部曲】早期高尖 T 波 -> 急性期弓背向上 ST 抬高 + 病理 Q -> 亚急性期 ST 回落倒置 T。“若心梗半年后 ST 仍抬高 = 室壁瘤”。"
+      },
+      pe: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 110 105 L 113 110 L 122 45 L 132 140 L 138 105 L 160 105 Q 180 80 200 105 L 230 105 L 255 105 L 280 105 Q 290 91 300 105 L 315 105 L 318 132 L 325 132 L 332 55 L 338 105 L 350 105 Q 365 125 380 105 L 420 105 L 445 105 L 470 105 Q 480 91 490 105 L 505 105 L 508 132 L 515 132 L 522 55 L 528 105 L 540 105 Q 555 125 570 105 L 610 105`,
+        annotations: `<rect x="50" y="20" width="170" height="18" rx="3" fill="#3b82f6" opacity="0.15"/><text x="55" y="33" font-size="10" font-weight="bold" fill="#1d4ed8">Ⅰ 导联：深 S 波 (SⅠ加深)</text><line x1="132" y1="140" x2="155" y2="155" stroke="#1d4ed8" stroke-width="1.5"/><text x="160" y="160" font-size="10" font-weight="bold" fill="#1d4ed8">SⅠ 明显加深</text><rect x="270" y="20" width="200" height="18" rx="3" fill="#dc2626" opacity="0.15"/><text x="275" y="33" font-size="10" font-weight="bold" fill="#b91c1c">Ⅲ 导联：病理 Q 波 + T 波倒置</text><line x1="322" y1="132" x2="310" y2="150" stroke="#b91c1c" stroke-width="1.5"/><text x="280" y="160" font-size="10" font-weight="bold" fill="#b91c1c">QⅢ 明显</text><line x1="365" y1="125" x2="385" y2="145" stroke="#b91c1c" stroke-width="1.5"/><text x="390" y="152" font-size="10" font-weight="bold" fill="#b91c1c">TⅢ 倒置</text>`,
+        features: "① Ⅰ导联 S 波变深增宽（> 0.15mV）；② Ⅲ导联出现异常 Q 波并伴 T 波倒置；③ 简写为 SⅠQⅢTⅢ 征；常伴右胸导联（V1~V3）T波倒置与窦速。",
+        mechanism: "大块肺栓塞致急性肺动脉高压，右心室急剧负荷过重扩张，心电向量瞬间右偏并顺钟向转位。",
+        exam: "【题眼搭配】下肢深静脉血栓（DVT）或骨折术后突发呼吸困难、胸痛、低氧血症，心电图见 SⅠQⅢTⅢ，首选确诊检查为 CTPA（CT肺动脉造影）。"
+      },
+      brugada: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 113 L 126 35 L 132 70 C 142 65, 155 78, 168 115 Q 185 130 200 105 L 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 113 L 321 35 L 327 70 C 337 65, 350 78, 363 115 Q 380 130 395 105 L 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 113 L 516 35 L 522 70 C 532 65, 545 78, 558 115 Q 575 130 590 105 L 635 105`,
+        annotations: `<circle cx="138" cy="65" r="3.5" fill="#dc2626"/><line x1="138" y1="65" x2="165" y2="40" stroke="#dc2626" stroke-width="1.5"/><text x="170" y="42" font-size="11" font-weight="bold" fill="#dc2626">V1/V2 穹窿型抬高 (J点抬高 >= 0.2mV)</text><line x1="185" y1="130" x2="205" y2="150" stroke="#2563eb" stroke-width="1.5"/><text x="210" y="155" font-size="10" font-weight="bold" fill="#2563eb">继发性 T 波倒置</text>`,
+        features: "① 右胸导联（V1、V2）ST 段下斜型（穹窿型）或马鞍型抬高 ≥ 0.2mV（2小格）；② 伴 T 波倒置；③ 类似右束支阻滞形态但无真正完全束支阻滞延搁。",
+        mechanism: "心肌细胞钠通道突变（如 SCN5A 基因缺失），导致右室外膜瞬时外向钾电流（I_to）失平衡，心外膜与心内膜复极离散度剧增。",
+        exam: "【临床题眼】年轻健康男性、既往无器质性心脏病，夜间睡眠中突然晕厥或抽搐猝死，心电图见 V1/V2 穹窿抬高；首选预防猝死手段为植入 ICD。"
+      },
+      tdp: {
+        trace: `M 50 105 L 65 105 L 75 15 L 85 145 L 98 25 L 110 135 L 125 45 L 140 120 L 155 70 L 170 105 L 185 145 L 198 25 L 210 135 L 225 35 L 240 125 L 255 60 L 270 115 L 285 85 L 300 105 L 315 20 L 328 148 L 340 30 L 355 135 L 370 45 L 385 120 L 400 70 L 415 105 L 430 145 L 445 25 L 460 135 L 475 35 L 490 125 L 505 60 L 520 115 L 535 85 L 550 105 L 565 20 L 580 148 L 595 30 L 610 135 L 635 105`,
+        annotations: `<line x1="60" y1="105" x2="620" y2="105" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3 3"/><text x="70" y="162" font-size="11" font-weight="bold" fill="#dc2626">QRS 主波振幅与极性每隔 3~5 次围绕基线扭转 180°</text><text x="210" y="18" font-size="10" fill="#2563eb">基线前驱有 QT 间期显著延长</text>`,
+        features: "① QRS 波群宽大畸形，频率常达 200~250 次/分；② QRS 波群主波方向与振幅围绕等电位基线呈规律性螺旋形扭转（类似麻花状）。",
+        mechanism: "长 QT 间期导致心室肌复极严重不均一并引发早期后除极（EAD），多源性折返形成特殊扭转波形，极易恶化为心室颤动。",
+        exam: "【用药秒杀】发作首选【静注硫酸镁】；若严重血流动力学障碍立即【非同步直流电除颤】；【绝对禁用胺碘酮】（会进一步延长 QT 导致猝死）。"
+      },
+      alternans: {
+        trace: `M 50 105 L 65 105 Q 72 98 80 105 L 92 105 L 95 110 L 102 55 L 108 116 L 112 105 L 125 105 Q 138 92 150 105 L 175 105 L 190 105 Q 197 98 205 105 L 217 105 L 220 108 L 225 78 L 230 112 L 234 105 L 247 105 Q 258 95 270 105 L 295 105 L 310 105 Q 317 98 325 105 L 337 105 L 340 110 L 347 55 L 353 116 L 357 105 L 370 105 Q 383 92 395 105 L 420 105 L 435 105 Q 442 98 450 105 L 462 105 L 465 108 L 470 78 L 475 112 L 479 105 L 492 105 Q 503 95 515 105 L 540 105 L 555 105 Q 562 98 570 105 L 582 105 L 585 110 L 592 55 L 598 116 L 602 105 L 615 105 Q 628 92 640 105 L 665 105`,
+        annotations: `<line x1="102" y1="55" x2="102" y2="40" stroke="#dc2626" stroke-width="1.5"/><text x="85" y="35" font-size="10" font-weight="bold" fill="#dc2626">高波 (R1)</text><line x1="225" y1="78" x2="225" y2="65" stroke="#2563eb" stroke-width="1.5"/><text x="210" y="60" font-size="10" fill="#2563eb">低波 (R2)</text><line x1="347" y1="55" x2="347" y2="40" stroke="#dc2626" stroke-width="1.5"/><text x="330" y="35" font-size="10" font-weight="bold" fill="#dc2626">高波 (R3)</text><text x="390" y="150" font-size="11" font-weight="bold" fill="#d97706">电交替：振幅一大一小规律交替 + 肢导联低电压(<0.5mV)</text>`,
+        features: "① QRS 波群振幅呈现一大一小规律性交替（电交替）；② 全导联肢体导联低电压（QRS 各波代数和 < 0.5mV），胸导 < 1.0mV。",
+        mechanism: "心包腔内大量液体积聚，心脏在液体充盈的心包囊中如同钟摆样前后摇摆（摆动心 Swinging Heart），导致空间电轴随心跳周期性摇摆改变。",
+        exam: "【临床三联征】Beck 三联征（低血压、心音遥远、颈静脉怒张）；合并奇脉（吸气时收缩压下降 > 10mmHg）；首选抢救为心包穿刺引流。"
+      },
+      apical_hcm: {
+        trace: `M 50 105 L 75 105 Q 85 91 95 105 L 115 105 L 118 113 L 126 15 L 134 116 L 138 105 L 145 105 L 165 160 L 185 105 L 245 105 L 270 105 Q 280 91 290 105 L 310 105 L 313 113 L 321 15 L 329 116 L 333 105 L 340 105 L 360 160 L 380 105 L 440 105 L 465 105 Q 475 91 485 105 L 505 105 L 508 113 L 516 15 L 524 116 L 528 105 L 535 105 L 555 160 L 575 105 L 635 105`,
+        annotations: `<text x="95" y="20" font-size="10" fill="#2563eb">左室高电压 (高大 R 波)</text><circle cx="165" cy="160" r="3.5" fill="#dc2626"/><line x1="165" y1="160" x2="200" y2="155" stroke="#dc2626" stroke-width="1.5"/><text x="205" y="158" font-size="11" font-weight="bold" fill="#dc2626">巨大深倒置“黑桃 T” (倒置 >= 1.0mV)</text><text x="390" y="80" font-size="10" fill="#16a34a">无冠心病心绞痛典型坏死 Q 波</text>`,
+        features: "① 胸前导联（V3~V5）出现巨大深倒置、尖锐对称的 T 波（深度常常 ≥ 1.0mV，甚至达 2.0mV）；② 左室高电压（Rv5 > 2.5mV）；③ 无病理性 Q 波。",
+        mechanism: "心尖部心肌异常向心性过度肥厚，导致心尖部动作电位时程极度延长，心内膜除极与复极向量剧烈后撤扭曲。",
+        exam: "【306 秒杀】青年人晕厥、心电图左胸导联见“巨大倒置黑桃 T”，超声心动图舒张期心尖“黑桃样”充盈缺损，诊断心尖肥厚型心肌病。"
+      }
+    };
+
+    function switchECG(key) {
+      const data = ecgData[key];
+      if (!data) return;
+      document.querySelectorAll('#tabBar button').forEach(btn => {
+        if (btn.dataset.id === key) btn.classList.add('active');
+        else btn.classList.remove('active');
+      });
+      document.getElementById('pathologicalTrace').setAttribute('d', data.trace.trim());
+      document.getElementById('annotationsGroup').innerHTML = data.annotations;
+      document.getElementById('featureText').innerText = data.features;
+      document.getElementById('mechanismText').innerText = data.mechanism;
+      document.getElementById('examText').innerText = data.exam;
+    }
+
+    document.getElementById('toggleNormalRef').addEventListener('change', (e) => {
+      document.getElementById('normalRefGroup').style.display = e.target.checked ? 'block' : 'none';
+    });
+    switchECG('wpw');
+  </script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+{
+  "id": "anemia-basics-v1",
+  "title": "贫血基础与鉴别",
+  "edition": "天天师兄讲义整理版（按讲义选项顺序）",
+  "questions": [
+    {
+      "id": "2012N72",
+      "type": "A",
+      "stem": "女性，25岁，头晕、乏力半年门诊就诊，诊断为”缺铁性贫血”，当时化验Hb 78g/L，RBC 3.5×10¹²/L，网织红细胞1.5%，门诊给予口服琥珀酸亚铁 0.1g，3次/日，1周后门诊复查 Hb和RBC未上升，网织红细胞 4%，该患者Hb和RBC 未上升的最可能原因是",
+      "options": [
+        "A.未按时服药",
+        "B.诊断错误",
+        "C.药物吸收不良",
+        "D.服药时间短"
+      ],
+      "answer": "D",
+      "topic": "补铁后指标变化",
+      "explanation": "讲义列出网织红细胞先变化，血红蛋白随后变化；本题只服药一周，选择“服药时间短”。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2012N72",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "网织红细胞"
+    },
+    {
+      "id": "2012N173",
+      "type": "X",
+      "stem": "外周血中全血细胞减少可见于",
+      "options": [
+        "A.再生障碍性贫血",
+        "B.巨幼细胞贫血",
+        "C.阵发性睡眠性血红蛋白尿",
+        "D.自身免疫性溶血性贫血"
+      ],
+      "answer": "ABC",
+      "topic": "全血细胞减少的鉴别",
+      "explanation": "按本题讲义答案选择再生障碍性贫血、巨幼细胞贫血、阵发性睡眠性血红蛋白尿。注意题目问“可见于”。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2012N173",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "全血细胞"
+    },
+    {
+      "id": "2013N71",
+      "type": "A",
+      "stem": "正常人体，铁在消化道吸收的主要部位是",
+      "options": [
+        "A.胃",
+        "B.十二指肠",
+        "C.空肠下段",
+        "D.回肠"
+      ],
+      "answer": "B",
+      "topic": "铁吸收部位",
+      "explanation": "本题在给定选项中选择十二指肠；讲义正文写十二指肠及空肠上段。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2013N71",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "铁吸收"
+    },
+    {
+      "id": "2016N71",
+      "type": "A",
+      "stem": "以下外周血化验检查中，最有助于判断骨髓增生程度的是",
+      "options": [
+        "A.血红蛋白测定",
+        "B.红细胞计数",
+        "C.网织红细胞计数",
+        "D.血细胞比容测定"
+      ],
+      "answer": "C",
+      "topic": "网织红细胞的意义",
+      "explanation": "本题选择网织红细胞计数，不能把红细胞计数与骨髓红系增生程度混为一谈。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2016N71",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "网织红细胞"
+    },
+    {
+      "id": "2018N41",
+      "type": "A",
+      "stem": "巨幼细胞贫血患者的外周血红细胞的形态特点为",
+      "options": [
+        "A.大椭圆形",
+        "B.镰刀形",
+        "C.靶形",
+        "D.球形"
+      ],
+      "answer": "A",
+      "topic": "红细胞形态鉴别",
+      "explanation": "本题讲义答案为“大椭圆形”。球形、靶形、镰刀形要结合各自病因区分。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2018N41",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "巨幼"
+    },
+    {
+      "id": "2019N41",
+      "type": "A",
+      "stem": "外周血网织红细胞检测的意义是",
+      "options": [
+        "A.可反映骨髓整体造血功能",
+        "B.可反映骨髓造血原料利用程度",
+        "C.可反映早期红细胞生成过程",
+        "D.可反映某些贫血患者的治疗效果"
+      ],
+      "answer": "D",
+      "topic": "网织红细胞的意义",
+      "explanation": "本题问检测意义；讲义选“可反映某些贫血患者的治疗效果”，不等于反映骨髓整体造血功能。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2019N41",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "网织红细胞"
+    },
+    {
+      "id": "2021N53",
+      "type": "A",
+      "stem": "女性，26 岁。乏力，头晕 2 个月。既往月经过多 2 年。化验血：Hb 65g/L，RBC 2.8×10¹²/L，MCV69fl，MCHC 28%，Ret 1.2%，WBC 4.5×10⁹/L，Plt 350×10⁹/L 。采用铁剂治疗，最早上升的化验项目是",
+      "options": [
+        "A.Hb",
+        "B.RBC",
+        "C.MCV",
+        "D.Ret"
+      ],
+      "answer": "D",
+      "topic": "补铁后指标变化",
+      "explanation": "本题讲义选择 Ret（网织红细胞）；与 2012N72 属于同一组先后变化问题。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2021N53",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "补铁"
+    },
+    {
+      "id": "2022N158",
+      "type": "X",
+      "stem": "缺铁性贫血患者的铁代谢异常有",
+      "options": [
+        "A.血清铁降低",
+        "B.血清铁蛋白降低",
+        "C.血清总铁结合力降低",
+        "D.血清转铁蛋白饱和度降低"
+      ],
+      "answer": "ABD",
+      "topic": "缺铁时铁代谢变化",
+      "explanation": "本题 A、B、D 降低；总铁结合力升高，因此不选 C。",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "locator": "2022N158",
+      "source_sha256": "e89a43eecacb9cae456fae8446650f32a97c5419c84ed31d6ea6b5b784570513",
+      "verified": true,
+      "anki_search": "总铁结合力"
+    }
+  ]
+}

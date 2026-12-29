@@ -1,0 +1,27 @@
+# macOS & Obsidian cache
+.DS_Store
+.obsidian/
+.trash/
+*.bak
+Thumbs.db
+
+# Large binary assets (kept locally in iCloud only)
+*.pdf
+*.PDF
+*.apkg
+
+# SQLite temporary journal files
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key

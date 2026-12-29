@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>以三羧酸循环为中心的生化代谢全景大导图</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    .node-rect { transition: all 0.2s ease; cursor: pointer; }
+    .node-rect:hover { filter: brightness(1.15); stroke-width: 3px; }
+    .edge-line { transition: all 0.3s ease; }
+    .active-edge { stroke-width: 3.5px !important; filter: drop-shadow(0 0 4px currentColor); }
+    .dimmed { opacity: 0.2; }
+    .tca-core { filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.25)); }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen p-4 font-sans antialiased">
+  <div class="max-w-[1400px] mx-auto flex flex-col gap-4">
+    
+    <!-- 顶部标题与控制栏 -->
+    <header class="bg-slate-800/90 border border-slate-700 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-4 shadow-xl backdrop-blur">
+      <div>
+        <div class="flex items-center gap-2">
+          <span class="px-2.5 py-0.5 text-xs font-bold rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">核心枢纽总图</span>
+          <h1 class="text-xl md:text-2xl font-black tracking-tight text-white flex items-center gap-2">
+            🧬 生物化学代谢全景图谱 · 以 TCA 循环为中心
+          </h1>
+        </div>
+        <p class="text-xs text-slate-400 mt-1">
+          全网覆盖糖、脂、蛋白质氨基酸、核苷酸、血红素与尿素循环全部交汇反应及关键限速酶（⭐标注）
+        </p>
+      </div>
+
+      <!-- 筛选与高亮按钮组 -->
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+        <button onclick="setFilter('all')" id="btn-all" class="filter-btn px-3 py-1.5 rounded-lg bg-indigo-600 text-white shadow-sm border border-indigo-400/30">全部展示</button>
+        <button onclick="setFilter('carb')" id="btn-carb" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-sky-300 border border-sky-500/30">🍞 糖代谢主线</button>
+        <button onclick="setFilter('lipid')" id="btn-lipid" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-emerald-300 border border-emerald-500/30">🧈 脂类代谢主线</button>
+        <button onclick="setFilter('aa')" id="btn-aa" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-rose-300 border border-rose-500/30">🥩 氨基酸与尿素循环</button>
+        <button onclick="setFilter('key')" id="btn-key" class="filter-btn px-3 py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-amber-300 border border-amber-500/30">⭐ 只看限速酶</button>
+      </div>
+    </header>
+
+    <!-- 主体：可视化画布与侧边说明联动 -->
+    <div class="grid grid-cols-1 xl:grid-cols-4 gap-4">
+      
+      <!-- 左/中：超大 SVG 画布 (3 列宽) -->
+      <div class="xl:col-span-3 bg-slate-950/80 border border-slate-800 rounded-2xl p-2 relative overflow-auto shadow-2xl flex items-center justify-center">
+        <svg id="metabolism-svg" viewBox="0 0 1200 980" class="w-full h-auto min-w-[950px] select-none">
+          <defs>
+            <!-- 箭头标记 -->
+            <marker id="arrow-gray" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#64748b" />
+            </marker>
+            <marker id="arrow-sky" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#38bdf8" />
+            </marker>
+            <marker id="arrow-emerald" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#34d399" />
+            </marker>
+            <marker id="arrow-amber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#fbbf24" />
+            </marker>
+            <marker id="arrow-rose" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#fb7185" />
+            </marker>
+            <marker id="arrow-purple" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#c084fc" />
+            </marker>
+
+            <!-- 区域背景渐变 -->
+            <radialGradient id="tca-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.12" />
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+
+          <!-- 背景光晕：TCA 中心 -->
+          <circle cx="600" cy="530" r="230" fill="url(#tca-glow)" />
+
+          <!-- ==================== 1. 区域外框与水印标签 ==================== -->
+          <!-- 糖代谢区 -->
+          <rect x="400" y="20" width="400" height="300" rx="16" fill="#0f172a" fill-opacity="0.5" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="415" y="45" fill="#38bdf8" font-size="13" font-weight="bold">🍞 糖代谢与糖酵解通道</text>
+
+          <!-- 脂代谢区 -->
+          <rect x="25" y="150" width="345" height="520" rx="16" fill="#0f172a" fill-opacity="0.5" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="40" y="175" fill="#34d399" font-size="13" font-weight="bold">🧈 脂类代谢与胆固醇/酮体通道</text>
+
+          <!-- 氨基酸与尿素区 -->
+          <rect x="830" y="320" width="345" height="580" rx="16" fill="#0f172a" fill-opacity="0.5" stroke="#e11d48" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="845" y="345" fill="#fb7185" font-size="13" font-weight="bold">🥩 氨基酸代谢与尿素循环 (Krebs 双环)</text>
+
+          <!-- ==================== 2. 连接线（反应流动路径） ==================== -->
+          <g id="reaction-paths">
+            <!-- 糖酵解垂直流向 -->
+            <path d="M 600,80 L 600,105" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            <path d="M 600,145 L 600,170" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            <path d="M 600,210 L 600,235" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            
+            <!-- G6P 分流 -->
+            <path d="M 540,125 L 475,125" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            <path d="M 660,125 L 720,125" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+
+            <!-- F-1,6-BP 分流到 DHAP -->
+            <path d="M 540,190 L 460,250" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            <path d="M 460,250 L 540,250" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            
+            <!-- DHAP 与 甘油三酯 的桥梁（极高频） -->
+            <path d="M 360,255 L 280,255" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrow-emerald)" class="edge-line cat-carb cat-lipid" />
+            <path d="M 200,255 L 140,255" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid" />
+
+            <!-- 糖酵解下半程到丙酮酸 -->
+            <path d="M 600,270 L 600,290" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-sky)" class="edge-line cat-carb" />
+            
+            <!-- 丙酮酸的三大去路 -->
+            <path d="M 540,305 L 470,305" stroke="#64748b" stroke-width="2" marker-end="url(#arrow-gray)" class="edge-line cat-carb" />
+            <path d="M 660,305 L 850,305" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+            <path d="M 600,325 L 600,380" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-carb cat-key" />
+            <path d="M 560,325 C 500,360 480,390 480,440" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrow-sky)" class="edge-line cat-carb cat-key" />
+            <path d="M 460,440 C 460,370 510,300 550,265" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-sky)" class="edge-line cat-carb cat-key" />
+
+            <!-- 脂代谢主线：TG -> 脂肪酸 -> 脂酰CoA -> 乙酰CoA -->
+            <path d="M 90,275 L 90,325" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+            <path d="M 90,365 L 90,415" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid" />
+            <path d="M 140,435 C 300,435 440,410 535,405" stroke="#34d399" stroke-width="3" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+
+            <!-- 乙酰CoA分支：胆固醇与酮体 -->
+            <path d="M 540,405 C 350,420 280,470 200,485" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+            <path d="M 150,510 L 150,545" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+            <path d="M 150,585 L 150,620" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid" />
+            <path d="M 210,490 L 260,490" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+
+            <!-- ==================== TCA 环线本体通道 ==================== -->
+            <!-- 乙酰-CoA + 草酰乙酸 -> 柠檬酸 -->
+            <path d="M 600,425 C 640,425 660,435 690,450" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca cat-key" />
+            <path d="M 500,455 C 540,440 570,425 580,425" stroke="#f59e0b" stroke-width="3" class="edge-line cat-tca" />
+
+            <!-- 柠檬酸穿出线粒体合成脂肪酸 -->
+            <path d="M 720,445 C 690,380 430,340 330,350" stroke="#10b981" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid" />
+            <path d="M 240,350 L 150,350" stroke="#10b981" stroke-width="2" marker-end="url(#arrow-emerald)" class="edge-line cat-lipid cat-key" />
+
+            <!-- 柠檬酸 -> 异柠檬酸 -> α-酮戊二酸 -->
+            <path d="M 745,480 C 765,510 765,540 745,570" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca cat-key" />
+            
+            <!-- α-KG 与 氨基酸/GABA 的交互 -->
+            <path d="M 750,590 L 850,590" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrow-rose)" class="edge-line cat-aa cat-key" />
+            <path d="M 920,610 L 920,660" stroke="#c084fc" stroke-width="2" marker-end="url(#arrow-purple)" class="edge-line cat-aa" />
+            <path d="M 970,590 L 1030,590" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+
+            <!-- α-KG -> 琥珀酰-CoA -->
+            <path d="M 700,610 C 680,640 660,660 635,675" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca cat-key" />
+
+            <!-- 琥珀酰-CoA 与 支链氨基酸 / 血红素 -->
+            <path d="M 780,720 L 650,695" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+            <path d="M 600,715 L 600,775" stroke="#e11d48" stroke-width="2.5" marker-end="url(#arrow-rose)" class="edge-line cat-tca cat-key" />
+
+            <!-- 琥珀酰-CoA -> 琥珀酸 -> 延胡索酸 -->
+            <path d="M 565,690 L 525,690" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca" />
+            <path d="M 475,675 C 455,655 440,630 435,600" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca cat-key" />
+
+            <!-- 延胡索酸 与 尿素循环 / 芳香族氨基酸 -->
+            <path d="M 865,510 C 650,510 490,560 460,575" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+            <path d="M 330,620 L 410,595" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+
+            <!-- 延胡索酸 -> 苹果酸 -> 草酰乙酸 -->
+            <path d="M 435,560 C 435,530 445,505 465,485" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow-amber)" class="edge-line cat-tca" />
+
+            <!-- 天冬氨酸 与 草酰乙酸 / 尿素循环 -->
+            <path d="M 850,455 L 515,455" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+            <path d="M 910,475 L 910,505" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrow-rose)" class="edge-line cat-aa cat-key" />
+            <path d="M 960,525 L 1020,525" stroke="#fb7185" stroke-width="2.5" marker-end="url(#arrow-rose)" class="edge-line cat-aa" />
+
+          </g>
+
+          <!-- ==================== 3. 反应物质节点 (Nodes) ==================== -->
+          
+          <!-- 糖代谢节点 -->
+          <g id="nodes-carb">
+            <g class="node-rect" onclick="showDetail('glc')">
+              <rect x="540" y="45" width="120" height="35" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+              <text x="600" y="67" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">葡萄糖 (Glc)</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('g6p')">
+              <rect x="540" y="105" width="120" height="40" rx="8" fill="#0369a1" stroke="#38bdf8" stroke-width="2"/>
+              <text x="600" y="125" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">G-6-P</text>
+              <text x="600" y="139" fill="#bae6fd" font-size="9" text-anchor="middle">【四大十字路口之一】</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('glycogen')">
+              <rect x="375" y="105" width="100" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="425" y="125" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">糖原 (Glycogen)</text>
+              <text x="425" y="139" fill="#94a3b8" font-size="9" text-anchor="middle">肝/肌糖原</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('ppp')">
+              <rect x="720" y="105" width="115" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="777" y="124" fill="#38bdf8" font-size="11" font-weight="bold" text-anchor="middle">磷酸戊糖途径 (PPP)</text>
+              <text x="777" y="138" fill="#bae6fd" font-size="9" text-anchor="middle">产 NADPH + 5-P-核糖</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('f16bp')">
+              <rect x="540" y="170" width="120" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="600" y="190" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">F-1,6-BP</text>
+              <text x="600" y="203" fill="#bae6fd" font-size="9" text-anchor="middle">PFK-1 产物 / 前馈激活</text>
+            </g>
+
+            <!-- DHAP：糖脂交汇枢纽 -->
+            <g class="node-rect" onclick="showDetail('dhap')">
+              <rect x="360" y="235" width="110" height="42" rx="8" fill="#0284c7" stroke="#38bdf8" stroke-width="2.5"/>
+              <text x="415" y="254" fill="#ffffff" font-size="12" font-weight="black" text-anchor="middle">DHAP 磷酸二羟丙酮</text>
+              <text x="415" y="268" fill="#e0f2fe" font-size="9" text-anchor="middle">⭐ 糖脂唯一甘油纽带</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('glyc3p')">
+              <rect x="200" y="235" width="80" height="42" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+              <text x="240" y="254" fill="#34d399" font-size="11" font-weight="bold" text-anchor="middle">3-磷酸甘油</text>
+              <text x="240" y="268" fill="#a7f3d0" font-size="9" text-anchor="middle">甘油骨架</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('pyr')">
+              <rect x="540" y="285" width="120" height="40" rx="8" fill="#0369a1" stroke="#38bdf8" stroke-width="2"/>
+              <text x="600" y="305" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">丙酮酸 (Pyruvate)</text>
+              <text x="600" y="318" fill="#bae6fd" font-size="9" text-anchor="middle">3碳代谢汇聚中心</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('lac')">
+              <rect x="390" y="290" width="80" height="32" rx="6" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+              <text x="430" y="310" fill="#cbd5e1" font-size="11" text-anchor="middle">乳酸 (无氧)</text>
+            </g>
+          </g>
+
+          <!-- 脂代谢节点 -->
+          <g id="nodes-lipid">
+            <g class="node-rect" onclick="showDetail('tg')">
+              <rect x="40" y="235" width="100" height="40" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+              <text x="90" y="255" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">甘油三酯 (TG)</text>
+              <text x="90" y="268" fill="#a7f3d0" font-size="9" text-anchor="middle">脂肪储存</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('ffa')">
+              <rect x="40" y="325" width="100" height="40" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+              <text x="90" y="345" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">脂肪酸 (FFA)</text>
+              <text x="90" y="358" fill="#a7f3d0" font-size="9" text-anchor="middle">HSL 脂肪动员</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('acylcoa')">
+              <rect x="40" y="415" width="100" height="40" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+              <text x="90" y="435" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">脂酰-CoA</text>
+              <text x="90" y="448" fill="#a7f3d0" font-size="9" text-anchor="middle">CPT-1 肉碱穿梭</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('hmgcoa')">
+              <rect x="90" y="470" width="120" height="40" rx="8" fill="#065f46" stroke="#34d399" stroke-width="2"/>
+              <text x="150" y="490" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">HMG-CoA (6C)</text>
+              <text x="150" y="503" fill="#a7f3d0" font-size="9" text-anchor="middle">酮体/胆固醇共同前体</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('ketone')">
+              <rect x="250" y="470" width="100" height="40" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+              <text x="300" y="490" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">酮体 (Ketone)</text>
+              <text x="300" y="503" fill="#6ee7b7" font-size="9" text-anchor="middle">肝内生成肝外用</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('mva')">
+              <rect x="90" y="545" width="120" height="40" rx="8" fill="#047857" stroke="#34d399" stroke-width="2.5"/>
+              <text x="150" y="565" fill="#ffffff" font-size="12" font-weight="black" text-anchor="middle">甲羟戊酸 (MVA)</text>
+              <text x="150" y="578" fill="#d1fae5" font-size="9" text-anchor="middle">⭐ 他汀类阻断产物</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('chol')">
+              <rect x="90" y="620" width="120" height="35" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+              <text x="150" y="642" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">胆固醇 (Chol, 27C)</text>
+            </g>
+
+            <!-- 柠檬酸裂解产物：胞浆乙酰-CoA -->
+            <g class="node-rect" onclick="showDetail('cyto_acetyl')">
+              <rect x="230" y="330" width="100" height="40" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+              <text x="280" y="350" fill="#34d399" font-size="11" font-weight="bold" text-anchor="middle">胞浆乙酰-CoA</text>
+              <text x="280" y="363" fill="#a7f3d0" font-size="8" text-anchor="middle">ACC 催化脂酸合成</text>
+            </g>
+          </g>
+
+          <!-- ==================== TCA 中心环节点 ==================== -->
+          <g id="nodes-tca" class="tca-core">
+            <!-- 12点钟：乙酰-CoA -->
+            <g class="node-rect" onclick="showDetail('acetyl_coa')">
+              <rect x="535" y="380" width="130" height="45" rx="10" fill="#b45309" stroke="#fbbf24" stroke-width="3"/>
+              <text x="600" y="402" fill="#ffffff" font-size="14" font-weight="black" text-anchor="middle">乙酰-CoA (2C)</text>
+              <text x="600" y="417" fill="#fef3c7" font-size="9" text-anchor="middle">【全书万能枢纽原料】</text>
+            </g>
+
+            <!-- 2点钟：柠檬酸 -->
+            <g class="node-rect" onclick="showDetail('citrate')">
+              <rect x="690" y="435" width="120" height="45" rx="10" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+              <text x="750" y="456" fill="#fef3c7" font-size="13" font-weight="bold" text-anchor="middle">柠檬酸 (6C)</text>
+              <text x="750" y="471" fill="#fde68a" font-size="9" text-anchor="middle">可出站合成脂肪</text>
+            </g>
+
+            <!-- 4点钟：α-酮戊二酸 -->
+            <g class="node-rect" onclick="showDetail('akg')">
+              <rect x="690" y="570" width="130" height="45" rx="10" fill="#b45309" stroke="#fbbf24" stroke-width="2.5"/>
+              <text x="755" y="591" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">α-酮戊二酸 (5C)</text>
+              <text x="755" y="606" fill="#fef3c7" font-size="9" text-anchor="middle">【氨基酸交汇大站】</text>
+            </g>
+
+            <!-- 6点钟：琥珀酰-CoA -->
+            <g class="node-rect" onclick="showDetail('succinyl_coa')">
+              <rect x="560" y="670" width="125" height="45" rx="10" fill="#78350f" stroke="#fbbf24" stroke-width="2"/>
+              <text x="622" y="691" fill="#fef3c7" font-size="12" font-weight="bold" text-anchor="middle">琥珀酰-CoA (4C)</text>
+              <text x="622" y="706" fill="#fde68a" font-size="9" text-anchor="middle">造血红素原料</text>
+            </g>
+
+            <!-- 7点钟：琥珀酸 -->
+            <g class="node-rect" onclick="showDetail('succinate')">
+              <rect x="450" y="670" width="85" height="35" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="492" y="692" fill="#fef3c7" font-size="11" font-weight="bold" text-anchor="middle">琥珀酸 (4C)</text>
+            </g>
+
+            <!-- 8点钟：延胡索酸 -->
+            <g class="node-rect" onclick="showDetail('fumarate')">
+              <rect x="375" y="560" width="120" height="45" rx="10" fill="#b45309" stroke="#fbbf24" stroke-width="2.5"/>
+              <text x="435" y="581" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">延胡索酸 (4C)</text>
+              <text x="435" y="596" fill="#fef3c7" font-size="9" text-anchor="middle">Krebs 双环握手点</text>
+            </g>
+
+            <!-- 10点钟：草酰乙酸 -->
+            <g class="node-rect" onclick="showDetail('oaa')">
+              <rect x="410" y="435" width="130" height="45" rx="10" fill="#b45309" stroke="#fbbf24" stroke-width="3"/>
+              <text x="475" y="456" fill="#ffffff" font-size="13" font-weight="black" text-anchor="middle">草酰乙酸 (OAA, 4C)</text>
+              <text x="475" y="471" fill="#fef3c7" font-size="9" text-anchor="middle">【糖异生/循环底座】</text>
+            </g>
+          </g>
+
+          <!-- 氨基酸与尿素循环节点 -->
+          <g id="nodes-aa">
+            <g class="node-rect" onclick="showDetail('glu')">
+              <rect x="850" y="570" width="120" height="40" rx="8" fill="#881337" stroke="#fb7185" stroke-width="2"/>
+              <text x="910" y="590" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">谷氨酸 (Glu)</text>
+              <text x="910" y="603" fill="#fecdd3" font-size="9" text-anchor="middle">氨基转移枢纽</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('gaba')">
+              <rect x="860" y="660" width="100" height="35" rx="6" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+              <text x="910" y="682" fill="#e9d5ff" font-size="11" font-weight="bold" text-anchor="middle">GABA (抑制递质)</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('glufam')">
+              <rect x="1030" y="570" width="130" height="40" rx="6" fill="#1e293b" stroke="#fb7185" stroke-width="1"/>
+              <text x="1095" y="589" fill="#fecdd3" font-size="10" font-weight="bold" text-anchor="middle">Gln / His / Pro / Arg</text>
+              <text x="1095" y="602" fill="#fda4af" font-size="8" text-anchor="middle">全转化为 Glu 进站</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('asp')">
+              <rect x="850" y="435" width="120" height="40" rx="8" fill="#881337" stroke="#fb7185" stroke-width="2"/>
+              <text x="910" y="455" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">天冬氨酸 (Asp)</text>
+              <text x="910" y="468" fill="#fecdd3" font-size="9" text-anchor="middle">尿素第2个氮供体</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('argsuc')">
+              <rect x="850" y="505" width="120" height="40" rx="8" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+              <text x="910" y="525" fill="#f8fafc" font-size="12" font-weight="bold" text-anchor="middle">精氨酸代琥珀酸</text>
+              <text x="910" y="538" fill="#fecdd3" font-size="8" text-anchor="middle">裂解出延胡索酸</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('urea')">
+              <rect x="1020" y="505" width="100" height="40" rx="8" fill="#4c0519" stroke="#fb7185" stroke-width="2.5"/>
+              <text x="1070" y="525" fill="#ffffff" font-size="13" font-weight="black" text-anchor="middle">尿素 (Urea)</text>
+              <text x="1070" y="538" fill="#ffe4e6" font-size="9" text-anchor="middle">排出体外解毒</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('bcaa')">
+              <rect x="780" y="700" width="120" height="38" rx="8" fill="#1e293b" stroke="#fb7185" stroke-width="1.5"/>
+              <text x="840" y="719" fill="#fecdd3" font-size="10" font-weight="bold" text-anchor="middle">Val / Ile / Met / 奇数碳</text>
+              <text x="840" y="731" fill="#fda4af" font-size="8" text-anchor="middle">转变为琥珀酰-CoA</text>
+            </g>
+
+            <g class="node-rect" onclick="showDetail('phetyr')">
+              <rect x="230" y="600" width="100" height="40" rx="8" fill="#1e293b" stroke="#fb7185" stroke-width="1.5"/>
+              <text x="280" y="620" fill="#fecdd3" font-size="11" font-weight="bold" text-anchor="middle">Phe / Tyr</text>
+              <text x="280" y="633" fill="#fda4af" font-size="8" text-anchor="middle">产延胡索酸+乙酰乙酸</text>
+            </g>
+          </g>
+
+          <!-- 血红素节点 -->
+          <g id="nodes-other">
+            <g class="node-rect" onclick="showDetail('heme')">
+              <rect x="540" y="775" width="120" height="40" rx="8" fill="#831843" stroke="#f43f5e" stroke-width="2"/>
+              <text x="600" y="795" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">血红素 (Heme)</text>
+              <text x="600" y="808" fill="#fecdd3" font-size="8" text-anchor="middle">ALAS 限速合成</text>
+            </g>
+          </g>
+
+          <!-- ==================== 4. 关键限速酶徽章（黄色标签） ==================== -->
+          <g id="badges-enzymes" class="font-sans">
+            <!-- 糖酵解三大限速酶 -->
+            <rect x="610" y="85" width="115" height="18" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+            <text x="667" y="98" fill="#38bdf8" font-size="9" text-anchor="middle">⭐ 己糖激酶 / GK</text>
+
+            <rect x="610" y="150" width="85" height="18" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+            <text x="652" y="163" fill="#38bdf8" font-size="9" text-anchor="middle">⭐ PFK-1 (最主)</text>
+
+            <rect x="610" y="270" width="80" height="18" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+            <text x="650" y="283" fill="#38bdf8" font-size="9" text-anchor="middle">⭐ 丙酮酸激酶</text>
+
+            <!-- 进入 TCA 入口酶 -->
+            <rect x="615" y="345" width="110" height="20" rx="4" fill="#78350f" stroke="#fbbf24" stroke-width="1"/>
+            <text x="670" y="359" fill="#fef3c7" font-size="9.5" font-weight="bold" text-anchor="middle">⭐ PDHC (不可逆)</text>
+
+            <!-- 丙酮酸羧化酶 -->
+            <rect x="440" y="355" width="105" height="18" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+            <text x="492" y="368" fill="#bae6fd" font-size="8.5" text-anchor="middle">⭐ 丙酮酸羧化酶 (PC)</text>
+
+            <!-- PEPCK 糖异生 -->
+            <rect x="490" y="325" width="80" height="18" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1"/>
+            <text x="530" y="338" fill="#bae6fd" font-size="8.5" text-anchor="middle">⭐ PEPCK (糖异生)</text>
+
+            <!-- 脂代谢限速酶 -->
+            <rect x="25" y="295" width="130" height="18" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+            <text x="90" y="308" fill="#a7f3d0" font-size="9" text-anchor="middle">⭐ 激素敏感脂酶 HSL</text>
+
+            <rect x="25" y="385" width="130" height="18" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+            <text x="90" y="398" fill="#a7f3d0" font-size="9" text-anchor="middle">⭐ 肉碱脂酰转移酶 CPT-1</text>
+
+            <rect x="180" y="380" width="120" height="18" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+            <text x="240" y="393" fill="#a7f3d0" font-size="9" text-anchor="middle">⭐ 乙酰-CoA 羧化酶 ACC</text>
+
+            <rect x="40" y="520" width="125" height="18" rx="4" fill="#064e3b" stroke="#34d399" stroke-width="1"/>
+            <text x="102" y="533" fill="#a7f3d0" font-size="9" text-anchor="middle">⭐ HMG-CoA 还原酶</text>
+
+            <!-- TCA 内部三大限速酶 -->
+            <rect x="635" y="445" width="75" height="18" rx="4" fill="#78350f" stroke="#fbbf24" stroke-width="1"/>
+            <text x="672" y="458" fill="#fde68a" font-size="8.5" text-anchor="middle">⭐ 柠檬酸合酶</text>
+
+            <rect x="760" y="525" width="95" height="18" rx="4" fill="#78350f" stroke="#fbbf24" stroke-width="1.2"/>
+            <text x="807" y="538" fill="#fde68a" font-size="8.5" font-weight="bold" text-anchor="middle">⭐ 异柠檬酸脱氢酶</text>
+
+            <rect x="685" y="640" width="105" height="18" rx="4" fill="#78350f" stroke="#fbbf24" stroke-width="1"/>
+            <text x="737" y="653" fill="#fde68a" font-size="8.5" text-anchor="middle">⭐ α-酮戊二酸脱氢酶</text>
+
+            <!-- 血红素限速酶 -->
+            <rect x="615" y="740" width="95" height="18" rx="4" fill="#881337" stroke="#f43f5e" stroke-width="1"/>
+            <text x="662" y="753" fill="#fecdd3" font-size="8.5" text-anchor="middle">⭐ ALA 合成酶</text>
+
+            <!-- 尿素循环限速步 -->
+            <rect x="915" y="480" width="125" height="18" rx="4" fill="#881337" stroke="#fb7185" stroke-width="1"/>
+            <text x="977" y="493" fill="#fecdd3" font-size="8.5" text-anchor="middle">⭐ 精氨酸代琥珀酸合酶</text>
+          </g>
+        </svg>
+
+        <!-- 画布底部操作提示 -->
+        <div class="absolute bottom-3 right-3 bg-slate-900/90 border border-slate-700 px-3 py-1.5 rounded-lg text-xs text-slate-400 pointer-events-none flex items-center gap-1.5">
+          <span>💡 提示：点击任意代谢节点查看来源、去路及考点</span>
+        </div>
+      </div>
+
+      <!-- 右侧：点击物质深度交互详情卡片 (1 列宽) -->
+      <div class="xl:col-span-1 flex flex-col gap-3">
+        <div id="detail-card" class="bg-slate-800/90 border border-slate-700 rounded-2xl p-5 shadow-xl flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+              <span id="detail-tag" class="px-2 py-0.5 text-xs font-bold rounded bg-amber-500/20 text-amber-400 border border-amber-500/30">TCA 核心</span>
+              <span id="detail-formula" class="text-xs font-mono text-slate-400">2C 化合物</span>
+            </div>
+            <h2 id="detail-title" class="text-xl font-black text-white mt-2 mb-3">乙酰-CoA (Acetyl-CoA)</h2>
+            
+            <div class="space-y-3 text-xs">
+              <div>
+                <h3 class="font-bold text-slate-400 uppercase tracking-wider mb-1 flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> 主要来源 (上车点)
+                </h3>
+                <p id="detail-sources" class="text-slate-200 bg-slate-900/60 p-2.5 rounded-lg leading-relaxed border border-slate-800">
+                  ① 糖有氧氧化（丙酮酸经 PDHC 氧化脱羧）；② 脂肪酸 β-氧化；③ 酮体分解；④ 纯生酮氨基酸（Lys, Leu）及生糖兼生酮氨基酸分解。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-slate-400 uppercase tracking-wider mb-1 flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-rose-400"></span> 主要去路 (下车点)
+                </h3>
+                <p id="detail-destinations" class="text-slate-200 bg-slate-900/60 p-2.5 rounded-lg leading-relaxed border border-slate-800">
+                  ① 进入 TCA 循环彻底氧化供能（产 10 ATP）；② 合成胆固醇（生成 HMG-CoA -> MVA）；③ 肝内合成酮体；④ 缩合成柠檬酸出线粒体合成脂肪酸。
+                </p>
+              </div>
+
+              <div>
+                <h3 class="font-bold text-slate-400 uppercase tracking-wider mb-1 flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span> 天天师兄核心避坑点
+                </h3>
+                <p id="detail-traps" class="text-amber-200/90 bg-amber-950/30 p-2.5 rounded-lg leading-relaxed border border-amber-800/40 font-medium">
+                  ⚠️ 绝对铁律：乙酰-CoA 绝不能在人体内净合成葡萄糖！PDHC 反应不可逆，脂肪酸绝不能净变成糖。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-700/80 text-[11px] text-slate-400 flex items-center justify-between">
+            <span>点击图上节点自动刷新</span>
+            <span class="text-amber-400 font-semibold">高频考点速记</span>
+          </div>
+        </div>
+
+        <!-- 极简色块图例 -->
+        <div class="bg-slate-800/90 border border-slate-700 rounded-xl p-3 text-xs grid grid-cols-2 gap-2 text-slate-300">
+          <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-sky-500"></span> 糖代谢通路</div>
+          <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-emerald-500"></span> 脂类代谢通路</div>
+          <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-500"></span> TCA 循环中枢</div>
+          <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-rose-500"></span> 氨基酸与尿素</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // 详细知识库数据
+    const details = {
+      acetyl_coa: {
+        title: "乙酰-CoA (Acetyl-CoA)",
+        tag: "TCA 核心总枢纽",
+        formula: "2C 化合物",
+        sources: "① 葡萄糖走糖酵解经丙酮酸脱氢酶复合体（PDHC）氧化脱羧；② 脂肪酸 β-氧化大量产生；③ 酮体分解；④ 生酮/生糖兼生酮氨基酸分解。",
+        destinations: "① 与草酰乙酸缩合进 TCA 循环彻底氧化供能（净产 10 ATP）；② 经 HMG-CoA 还原酶合成胆固醇；③ 肝内合成酮体；④ 变身柠檬酸出线粒体合成脂肪酸。",
+        traps: "⚠️ 全书第一铁律：乙酰-CoA 绝不能在人体内净转化回葡萄糖！PDHC 催化氧化脱羧不可逆，脂肪酸不能净变成糖。"
+      },
+      dhap: {
+        title: "磷酸二羟丙酮 (DHAP)",
+        tag: "糖脂唯二桥梁",
+        formula: "3C 磷酸丙糖",
+        sources: "糖酵解中间物 1,6-二磷酸果糖（F-1,6-BP）在醛缩酶催化下裂解产生；或甘油动员后磷酸化氧化产生。",
+        destinations: "① 异构化为 3-磷酸甘油醛继续走糖酵解；② 经 3-磷酸甘油脱氢酶还原为 3-磷酸甘油，提供甘油骨架合成脂肪。",
+        traps: "⭐ 模考 Q20 考点：脂肪组织缺乏甘油激酶，合成脂肪所需的甘油骨架只能由葡萄糖 -> DHAP 提供，因此 DHAP 是联系糖与脂肪的关键枢纽。"
+      },
+      citrate: {
+        title: "柠檬酸 (Citrate)",
+        tag: "TCA 环线出站口",
+        formula: "6C 三羧酸",
+        sources: "线粒体内由草酰乙酸（4C）与乙酰-CoA（2C）在柠檬酸合酶催化下缩合生成（耗 1 分子水）。",
+        destinations: "① 顺乌头酸酶催化异构化为异柠檬酸继续循环；② 穿出线粒体，在胞浆由柠檬酸裂解酶释放乙酰-CoA，专供脂肪酸合成。",
+        traps: "吃了过量的糖会长胖的根本原因：过量葡萄糖转化为柠檬酸出线粒体，激活乙酰-CoA 羧化酶（ACC）合成脂肪。"
+      },
+      akg: {
+        title: "α-酮戊二酸 (α-KG)",
+        tag: "氨基酸交汇大枢纽",
+        formula: "5C 二羧酸",
+        sources: "① 异柠檬酸在异柠檬酸脱氢酶催化下氧化脱羧；② 谷氨酸经 L-谷氨酸脱氢酶氧化脱氨或转氨酶（ALT/AST）脱氨产生。",
+        destinations: "① 经 α-酮戊二酸脱氢酶复合体氧化脱羧生成琥珀酰-CoA；② 转氨生成谷氨酸，脱羧合成中枢抑制性神经递质 GABA。",
+        traps: "高氨血症昏迷机制：脑内过量游离氨大量消耗 α-KG 生成谷氨酸与谷氨酰胺，导致脑内 TCA 循环被抽空，ATP 生成衰竭。"
+      },
+      succinyl_coa: {
+        title: "琥珀酰-CoA (Succinyl-CoA)",
+        tag: "造血原件出口",
+        formula: "4C 硫酯化合物",
+        sources: "① α-酮戊二酸氧化脱羧；② 支链氨基酸（Val, Ile）、Met、Thr 降解；③ 奇数碳脂肪酸氧化末端产物（丙酰-CoA 转变成）。",
+        destinations: "① 经琥珀酰-CoA 合成酶底物水平磷酸化生成琥珀酸与 GTP；② 与甘氨酸结合，在 ALA 合成酶催化下启动血红素（Heme）合成。",
+        traps: "全书唯一的两处底物水平磷酸化硫酯键利用：生成 GTP；以及肝外组织利用酮体时琥珀酰-CoA 转硫酶反应。"
+      },
+      fumarate: {
+        title: "延胡索酸 (Fumarate)",
+        tag: "Krebs 双环握手点",
+        formula: "4C 不饱和二羧酸",
+        sources: "① 琥珀酸在琥珀酸脱氢酶（复合体Ⅱ）催化下脱氢生成；② 尿素循环中精氨酸代琥珀酸裂解生成；③ Phe 和 Tyr 分解。",
+        destinations: "经延胡索酸酶加水生成苹果酸（Malate）。",
+        traps: "⭐ Krebs 双环核心：尿素循环生成的延胡索酸流回 TCA 循环，转变为苹果酸和草酰乙酸，再转氨生成 Asp 回到尿素循环供氮。"
+      },
+      oaa: {
+        title: "草酰乙酸 (OAA)",
+        tag: "糖异生总调度站",
+        formula: "4C 二羧酸",
+        sources: "① 苹果酸脱氢酶催化生成；② 丙酮酸经丙酮酸羧化酶（PC，需生物素）羧化回补；③ 天冬氨酸（Asp）转氨基生成。",
+        destinations: "① 与乙酰-CoA 缩合开启 TCA；② 经 PEPCK 脱羧磷酸化生成 PEP 启动糖异生；③ 转氨生成 Asp 为尿素循环提供第 2 个氮。",
+        traps: "不能自由通过线粒体内膜（模考 Q143）：必须转成苹果酸或天冬氨酸经穿梭系统跨膜。"
+      },
+      mva: {
+        title: "甲羟戊酸 (MVA)",
+        tag: "降脂药物靶点产物",
+        formula: "6C 羟基酸",
+        sources: "在滑面内质网由 HMG-CoA 在 HMG-CoA 还原酶催化下消耗 2 分子 NADPH 还原生成。",
+        destinations: "经焦磷酸化、脱羧缩合成 5C 异戊二烯单位，最终合成胆固醇、辅酶 Q、多萜醇。",
+        traps: "他汀类药物是 HMG-CoA 还原酶的竞争性抑制剂，特异性阻断甲羟戊酸的合成，从而降低内源性胆固醇。"
+      },
+      g6p: {
+        title: "6-磷酸葡萄糖 (G-6-P)",
+        tag: "糖代谢总开关",
+        formula: "6C 磷酸己糖",
+        sources: "葡萄糖进入细胞后被己糖激酶（或肝/胰岛B细胞葡萄糖激酶 GK）磷酸化捕获；或糖原分解生成 G-1-P 异构化而来。",
+        destinations: "① 走糖酵解供能；② 变 G-1-P 经 UDPG 合成糖原；③ 走磷酸戊糖途径产生 NADPH；④ 肝肾经 G-6-Pase 水解释放入血。",
+        traps: "肌肉细胞绝对缺乏葡萄糖-6-磷酸酶！肌糖原绝不能直接分解补充血糖，必须走乳酸循环（Cori 循环）。"
+      },
+      pyr: {
+        title: "丙酮酸 (Pyruvate)",
+        tag: "3碳分水岭",
+        formula: "3C 酮酸",
+        sources: "糖酵解终产物；或丙氨酸脱氨生成；或乳酸脱氢生成。",
+        destinations: "① 氧化脱羧变乙酰-CoA（PDHC⭐，不可逆）；② 还原成乳酸（缺氧）；③ 羧化生成草酰乙酸（糖异生回补）；④ 转氨成丙氨酸。",
+        traps: "丙酮酸脱氢酶复合体需要 5 种辅酶（TPP, 硫辛酸, FAD, NAD+, CoA-SH），缺乏 Vit B1 引起丙酮酸堆积与脚气病。"
+      }
+    };
+
+    function showDetail(key) {
+      const data = details[key];
+      if (!data) return;
+      document.getElementById('detail-title').innerText = data.title;
+      document.getElementById('detail-tag').innerText = data.tag;
+      document.getElementById('detail-formula').innerText = data.formula;
+      document.getElementById('detail-sources').innerText = data.sources;
+      document.getElementById('detail-destinations').innerText = data.destinations;
+      document.getElementById('detail-traps').innerText = data.traps;
+    }
+
+    function setFilter(type) {
+      // 样式按钮切换
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-indigo-600', 'text-white');
+        btn.classList.add('bg-slate-700', 'text-slate-300');
+      });
+      document.getElementById('btn-' + type).classList.add('bg-indigo-600', 'text-white');
+
+      const edges = document.querySelectorAll('.edge-line');
+      if (type === 'all') {
+        edges.forEach(e => {
+          e.classList.remove('dimmed', 'active-edge');
+        });
+      } else {
+        edges.forEach(e => {
+          if (e.classList.contains('cat-' + type)) {
+            e.classList.remove('dimmed');
+            e.classList.add('active-edge');
+          } else {
+            e.classList.add('dimmed');
+            e.classList.remove('active-edge');
+          }
+        });
+      }
+    }
+  </script>
+</body>
+</html>

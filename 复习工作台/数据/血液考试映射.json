@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "updated_at": "2026-10-19T10:59:06+08:00",
+  "purpose": "以考试题中的正确选择为目标，连接讲义、真实练习和新Anki记忆任务",
+  "legacy_anki_policy": "用户2026-10-19明确要求忽略旧卡；不纳入新入口、不改动其内容和调度",
+  "scope": "内科学讲义28–35；仅白血病检查与分型已接通首批4张新卡。未声称覆盖最新大纲全部考点。",
+  "anki_links": {
+    "leukemia": {
+      "note_ids": [
+        1792378169690,
+        1792378169759,
+        1792378169852,
+        1792378169932
+      ],
+      "deck": "西综306::考试复习::血液::白血病检查与分型"
+    },
+    "2013N105": {
+      "note_ids": [
+        1792378169690
+      ],
+      "deck": "西综306::考试复习::血液::白血病检查与分型"
+    },
+    "2025N85": {
+      "note_ids": [
+        1792378169759
+      ],
+      "deck": "西综306::考试复习::血液::白血病检查与分型"
+    },
+    "2016N106": {
+      "note_ids": [
+        1792378169852
+      ],
+      "deck": "西综306::考试复习::血液::白血病检查与分型"
+    },
+    "2020N54": {
+      "note_ids": [
+        1792378169932
+      ],
+      "deck": "西综306::考试复习::血液::白血病检查与分型"
+    }
+  },
+  "topics": [
+    {
+      "name": "贫血概述与缺铁",
+      "source": "内科学/28_缺铁性贫血（含贫血概述）.md",
+      "question_tasks": "血象与铁代谢鉴别、补铁反应",
+      "history_session": "20261018-hematology-01",
+      "new_cards": 0
+    },
+    {
+      "name": "再生障碍性贫血",
+      "source": "内科学/29_再生障碍性贫血.md",
+      "question_tasks": "骨髓检查、重型标准及题目中的治疗条件",
+      "history_session": "20261018-hematology-01",
+      "new_cards": 0
+    },
+    {
+      "name": "溶血性贫血",
+      "source": "内科学/30_溶血性贫血.md",
+      "question_tasks": "溶血证据、病因检查和相近病因的区分",
+      "history_session": "20261018-hematology-04",
+      "new_cards": 0
+    },
+    {
+      "name": "出血性疾病",
+      "source": "内科学/31_出血性疾病.md",
+      "question_tasks": "ITP、凝血检查覆盖范围、检查结果组合",
+      "history_session": "20261018-hematology-03",
+      "new_cards": 0
+    },
+    {
+      "name": "骨髓瘤",
+      "source": "内科学/32_骨髓瘤.md",
+      "question_tasks": "病例识别、题干指定分期体系、移植阶段",
+      "history_session": "20261018-hematology-03",
+      "new_cards": 0
+    },
+    {
+      "name": "MDS",
+      "source": "内科学/33_MDS.md",
+      "question_tasks": "病态造血与鉴别、题干指定的分类标准",
+      "history_session": "20261018-hematology-01",
+      "new_cards": 0
+    },
+    {
+      "name": "白血病",
+      "source": "内科学/34_白血病.md",
+      "question_tasks": "细胞化学、免疫表型、FAB题目与病例判断",
+      "history_session": "20261018-hematology-02",
+      "new_cards": 4,
+      "active_new_cards": 0,
+      "trial_cards_suspended": 4
+    },
+    {
+      "name": "淋巴瘤",
+      "source": "内科学/35_淋巴瘤.md",
+      "question_tasks": "病理类型、分期、B症状及题目中的治疗条件",
+      "history_session": "20261018-hematology-03",
+      "new_cards": 0
+    }
+  ],
+  "cards": [
+    {
+      "question_id": "2013N105",
+      "point": "细胞化学组合识别急淋",
+      "note_id": 1792378169690,
+      "card_ids": [
+        1792378169697
+      ],
+      "status": "suspended_trial_rejected"
+    },
+    {
+      "question_id": "2025N85",
+      "point": "单核系分化线索",
+      "note_id": 1792378169759,
+      "card_ids": [
+        1792378169760
+      ],
+      "status": "suspended_trial_rejected"
+    },
+    {
+      "question_id": "2016N106",
+      "point": "形态与免疫表型相互印证",
+      "note_id": 1792378169852,
+      "card_ids": [
+        1792378169853
+      ],
+      "status": "suspended_trial_rejected"
+    },
+    {
+      "question_id": "2020N54",
+      "point": "按题干指定FAB体系判断",
+      "note_id": 1792378169932,
+      "card_ids": [
+        1792378169932
+      ],
+      "status": "suspended_trial_rejected"
+    }
+  ],
+  "verified_sources": [
+    {
+      "question_id": "2013N105",
+      "source": "内科学/34_白血病.md",
+      "sha256": "e4f668dbeda635794805b51ee5d0db22462097864505d4bf644d794d48dc0a98",
+      "verification": "markdown题干/共用病例/选项/答案逐项核对；未声称已核原PDF"
+    },
+    {
+      "question_id": "2025N85",
+      "source": "内科学/34_白血病.md",
+      "sha256": "e4f668dbeda635794805b51ee5d0db22462097864505d4bf644d794d48dc0a98",
+      "verification": "markdown题干/共用病例/选项/答案逐项核对；未声称已核原PDF"
+    },
+    {
+      "question_id": "2016N106",
+      "source": "内科学/34_白血病.md",
+      "sha256": "e4f668dbeda635794805b51ee5d0db22462097864505d4bf644d794d48dc0a98",
+      "verification": "markdown题干/共用病例/选项/答案逐项核对；未声称已核原PDF"
+    },
+    {
+      "question_id": "2020N54",
+      "source": "内科学/34_白血病.md",
+      "sha256": "e4f668dbeda635794805b51ee5d0db22462097864505d4bf644d794d48dc0a98",
+      "verification": "markdown题干/共用病例/选项/答案逐项核对；未声称已核原PDF"
+    }
+  ],
+  "excluded_questions": [
+    "2014N173",
+    "2021N85"
+  ],
+  "score_policy": "卡片评分不写入真题作答统计；未给理由不扣分、不要求补写理由；新情境选择表现另行检验",
+  "trial_status": "原题搬运试作未获用户认可，四张已暂停，待重新设计"
+}

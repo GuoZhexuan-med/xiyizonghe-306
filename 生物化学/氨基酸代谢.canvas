@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"aa","type":"text","text":"# 氨基酸\n\n蛋白质基本单位 · 20 种常见氨基酸\n\n**来源:** 食物蛋白(必需) · 组织蛋白降解 · 自身合成(非必需)\n\n**去路:** 脱羧基 → 胺 | 脱氨基 → 碳骨架 + NH₃","x":180,"y":-1400,"width":400,"height":240,"color":"5"},
+		{"id":"digest","type":"text","text":"## 蛋白质消化吸收\n\n**内肽酶:** 胃蛋白酶 · 胰蛋白酶 · 糜蛋白酶\n\n**口诀: 芳香四溢**\n→ 水解**芳香族氨基酸**的内肽酶 = **糜蛋白酶/胰凝乳蛋白酶**\n\n**外肽酶:** 羧肽酶 (C端) · 氨肽酶 (N端)","x":780,"y":-1990,"width":420,"height":380,"color":"2"},
+		{"id":"decarb","type":"text","text":"## 脱羧基 (氨基酸脱羧酶 ★)\n\n**辅因子: 磷酸吡哆醛 PLP (VitB6)**\n酮酸脱羧 → TPP (VitB1)，别混淆\n\n**PLP 小结 (4 酶):**\n① 磷酸化酶 (糖原分解关键酶)\n② 转氨酶\n③ 氨基酸脱羧酶 (脱羧基关键酶)\n④ ALA 合酶 (血红素合成)\n\n**脱羧产物:**\n| 氨基酸 | 产物 |\n|---|---|\n| 谷氨酸 | GABA 抑制性递质 |\n| 半胱氨酸 | 牛磺酸 (结合型胆汁酸) |\n| 鸟氨酸 | 多胺 (肿瘤辅助诊断) |\n| 组氨酸 | 组胺 (胃酸↑) |\n| 色氨酸 | 5-HT |\n| 丝氨酸 | 乙醇胺 (脑磷脂/胆碱) |","x":780,"y":-1535,"width":440,"height":510,"color":"4"},
+		{"id":"met","type":"text","text":"## 甲硫氨酸循环 & 一碳单位\n\n**SAM = 活性甲基供体 (一荤一素一鸡一蛋)**\n→ 肉碱 · 肾上腺素 · 肌酸 · 胆碱\n· 一碳单位转变\n\n> 📝 2017N144\n\n**一碳单位来源: 施舍竹树干**\n丝氨酸 Ser · 色氨酸 Trp · 组氨酸 His\n苏氨酸 Thr · 甘氨酸 Gly\n· 依赖: **叶酸 + VitB12**\n· VitB12: N⁵-甲基FH₄ 转甲基\n\n> 📝 2013N31 · 2019N122 · 2022N22 · 2025N144\n\nMet + ATP → SAM → 同型半胱氨酸\n→(VitB12/叶酸)→ Met (循环)","x":770,"y":-900,"width":460,"height":420,"color":"4"},
+		{"id":"trans","type":"text","text":"## 转氨基\n\n· **不能脱氨基** — 只转移氨基\n· 调节**非必需氨基酸**浓度\n\n**Glu 代谢最活跃:**\n\n| 反应 | 酶 |\n|---|---|\n| 谷氨酸+丙酮酸 → α-酮戊二酸+丙氨酸 | **ALT** 谷丙 (肝损伤↑) |\n| 谷氨酸+草酰乙酸 → α-酮戊二酸+天冬氨酸 | **AST** 谷草 (心肌/肝↑) |\n\n**不能转氨基: 不服输来** — Pro·Thr·Lys","x":160,"y":-960,"width":440,"height":400,"color":"2"},
+		{"id":"deam","type":"text","text":"## 脱氨基\n\n**① 肝/肾/脑: 联合脱氨基**\n转氨基 + **L-谷氨酸脱氢酶** (氧化脱氨基)\n· 活性高、分布广\n· **唯一** 既用 NAD 又用 NADP (VitPP)\n\n**② 心肌/骨骼肌: 联合脱氨基**\n转氨基 + **嘌呤核苷酸循环** (非氧化脱氨基)\n\n> 📝 2014N33 · 2015N130 · 2021N20 肌肉脱氨基方式","x":160,"y":-300,"width":450,"height":460,"color":"4"},
+		{"id":"pku","type":"text","text":"## 苯丙酮尿症 PKU ⚠\n\n**病因: 苯丙氨酸羟化酶缺陷**\n苯丙氨酸 → 酪氨酸 受阻\n→ 苯丙氨酸堆积 → 苯丙酮酸 (尿)\n\n> 📝 2024N24\n> 注意: 不是转氨酶缺陷!","x":-410,"y":-40,"width":380,"height":320,"color":"1"},
+		{"id":"class","type":"text","text":"# 氨基酸分类 & 等电点\n\n**非极性(疏水): 携一两饼干奔复旦**\n缬·异亮·亮·丙·甘·苯丙·脯·甲硫\n\n**极性中性:** 丝·半胱·天冬酰胺·谷氨酰胺·苏\n**芳香族: 老本色** — 酪·苯丙·色\n**酸性: 酸谷天** — 谷 Glu · 天冬 Asp\n**碱性: 捡来金猪** — 赖 Lys · 精 Arg · 组 His\n\n**支链: 只借一两** — 缬·异亮·亮\n\n**特例:**\n· 无旋光性: 甘氨酸 (甘氨酸干净的连旋光性都没有了)\n· 亚氨基酸: 脯氨酸 Pro (葡萄牙)\n· 赖氨酸含 2 个氨基 (耍赖)\n\n**等电点 pI:** 两性解离 → 兼性离子(电中性)时的 pH\n· 小阿姨酸水: 酸性 pI 小 → 生理 pH 带负电\n· 大正爱跑步: 碱性 pI 大 → 生理 pH 带正电","x":-420,"y":-1100,"width":400,"height":640,"color":"5"},
+		{"id":"prot","type":"text","text":"# 蛋白质串联 (跨章节口诀)\n\n**分子病: 镰刀割谷子**\n镰形红细胞贫血: Hbβ 第6位 **Glu→Val** (点突变)\n\n**构象病: 阿哲 / 海默和亨廷顿吃牛脊髓**\n疯牛病 (α螺旋→β折叠) · 阿尔兹海默病\n亨廷顿舞蹈病 · 人纹状体脊髓变性病\n\n**超二级结构/模体: 超模新娘改签**\n锌指 · 亮氨酸拉链 · 钙结合蛋白\n纤连蛋白受体结合肽\n\n**蛋白质降解: 蛋异常的短**\n蛋白酶体 → 降解异常蛋白·短寿蛋白\n\n**理化性质:**\n· 一清二白: 白蛋白/清蛋白不是糖蛋白\n· 您一定行: 凝固一定沉淀 · 凝固一定变性","x":-430,"y":380,"width":420,"height":460,"color":"6"},
+		{"id":"urea","type":"text","text":"## 尿素循环 (鸟氨酸循环) ★\n\n**部位:** 肝 (线粒体: 瓜氨酸生成 · 胞浆: 其余)\n\n**总反应:** 2NH₃ + CO₂ → 尿素 (耗 3 ATP)\n\n鸟氨酸 → 瓜氨酸 → 精氨酸代琥珀酸 → 精氨酸 → 尿素 + 鸟氨酸\n\n**★ 直接提供氨基: 天冬氨酸**\n> 📝 2015N33 · 2019N123\n\n**★ 限速酶: 精氨酸代琥珀酸合成酶**\n> 📝 2015N129 · 2023N23\n\n**★ AGA 激活剂: 精氨酸** → 加快尿素合成\n> 📝 2016N33\n\n**中间产物不组成蛋白质: 鸟瓜同性惊呆虎**\n鸟氨酸 · 瓜氨酸 · 精氨酸代琥珀酸 · 同型半胱氨酸\n\n> 胞质 + 线粒体均参与 → 📝 2021N142","x":145,"y":820,"width":480,"height":560,"color":"4"},
+		{"id":"cross","type":"text","text":"## [[糖代谢与高能化合物.canvas]]\n\n**碳骨架去路:**\n· **生酮 (同亮来):** Leu·Lys → 乙酰CoA → 酮体\n· **生糖兼生酮 (一本落色书):** Ile·Phe·Tyr·Trp·Thr\n· 其余生糖 → 丙酮酸/α-酮戊二酸/草酰乙酸 → 糖异生·TCA\n\n> 乙酰CoA 枢纽 → [[脂肪代谢.canvas]]","x":840,"y":-185,"width":400,"height":245,"color":"4"},
+		{"id":"ea","type":"text","text":"# 必需氨基酸\n\n**口诀: 组甲携来一本亮色书 (9 种)**\n\n组氨酸 · 甲硫氨酸 · 缬氨酸 · 赖氨酸\n异亮氨酸 · 苯丙氨酸 · 亮氨酸\n色氨酸 · 苏氨酸\n\n**半必需/条件: 老精光**\n酪氨酸 Tyr · 精氨酸 Arg · 半胱氨酸 Cys\n\n> 📝 2021N143","x":-420,"y":-1540,"width":400,"height":300,"color":"5"},
+		{"id":"nh3","type":"text","text":"## 氨的运输 (NH₃ 有毒)\n\n**① 肌肉 → 肝: 丙氨酸-葡萄糖循环**\n肌肉: AA → 丙酮酸 + NH₃ → 丙氨酸 → 血 → 肝\n肝: 丙氨酸 → 丙酮酸 + NH₃ → 尿素循环\n\n> 📝 2016N132 · 2020N23 血氨运输机制\n\n**② 脑/肌肉 → 肾: 谷氨酰胺**\n\n> 📝 2018N142 血氨运输: 丙氨酸·谷氨酰胺\n\n**谷氨酰胺小结:**\n· NH₃ 储存/解毒/运输形式\n· 肾小管分泌 NH₃ → 酸碱平衡\n· 肠上皮细胞能源物质\n· 天冬酰胺酶 → 治白血病 (ALL 不能自合成天冬酰胺)","x":160,"y":240,"width":450,"height":420,"color":"2"}
+	],
+	"edges":[
+		{"id":"e_aa_trans","fromNode":"aa","fromSide":"bottom","toNode":"trans","toSide":"top","label":"转氨基"},
+		{"id":"e_trans_deam","fromNode":"trans","fromSide":"bottom","toNode":"deam","toSide":"top","label":"联合脱氨基"},
+		{"id":"e_deam_nh3","fromNode":"deam","fromSide":"bottom","toNode":"nh3","toSide":"top","label":"NH₃"},
+		{"id":"e_nh3_urea","fromNode":"nh3","fromSide":"bottom","toNode":"urea","toSide":"top","label":"NH₃ 去路 → 尿素循环"},
+		{"id":"e_aa_decarb","fromNode":"aa","fromSide":"right","toNode":"decarb","toSide":"left","label":"脱羧基 (PLP)"},
+		{"id":"e_decarb_met","fromNode":"decarb","fromSide":"bottom","toNode":"met","toSide":"top","label":"一碳单位: 施舍竹树干"},
+		{"id":"e_deam_cross","fromNode":"deam","fromSide":"right","toNode":"cross","toSide":"left","label":"碳骨架去路"},
+		{"id":"e_aa_ea","fromNode":"aa","fromSide":"left","toNode":"ea","toSide":"right","label":"食物来源"},
+		{"id":"e_aa_class","fromNode":"aa","fromSide":"left","toNode":"class","toSide":"right","label":"分类"},
+		{"id":"e_class_pku","fromNode":"class","fromSide":"bottom","toNode":"pku","toSide":"top","label":"Phe → Tyr 受阻"},
+		{"id":"e_aa_digest","fromNode":"aa","fromSide":"top","toNode":"digest","toSide":"left","label":"消化吸收"},
+		{"id":"e_pku_prot","fromNode":"pku","fromSide":"bottom","toNode":"prot","toSide":"top","label":"蛋白质串联"}
+	]
+}

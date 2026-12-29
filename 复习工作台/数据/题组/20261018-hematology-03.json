@@ -1,0 +1,258 @@
+{
+  "session_id": "20261018-hematology-03",
+  "created_at": "2026-10-18T15:41:01+08:00",
+  "pack": {
+    "id": "hematology-03-lymphoma-mm-bleeding",
+    "title": "血液系统03 · 淋巴瘤、骨髓瘤与出凝血疾病错题集结",
+    "edition": "天天师兄讲义整理版（按讲义选项顺序，补全完整共用题干）",
+    "questions": [
+      {
+        "id": "2014N173",
+        "type": "X",
+        "stem": "以下临床表现中，可支持淋巴瘤分期为B 组的有",
+        "options": [
+          "A.盗汗",
+          "B.皮肤瘙痒",
+          "C.3个月内体重减轻≥10％",
+          "D.连续 3天发热38℃以上"
+        ],
+        "answer": "AD",
+        "topic": "淋巴瘤B组全身症状",
+        "explanation": "B组全身症状包括：①不明原因发热（连续3天体温＞38℃）；②盗汗；③半年（6个月）内不明原因体重减轻＞10%。皮肤瘙痒不计入B症状。",
+        "source": "内科学/35_淋巴瘤.md",
+        "locator": "2014N173",
+        "source_sha256": "1afa16c38a81009146de717a4f9b795e5717768979376fc5fdc2a35ae01fea89",
+        "verified": true,
+        "anki_search": "淋巴瘤B组症状"
+      },
+      {
+        "id": "2019N85",
+        "type": "A",
+        "stem": "男性，36岁。左侧颈部淋巴结肿大 1个月，在外院诊断为颈淋巴结结核，抗结核治疗半个月，效果不明显，自觉低热、盗汗。查体：T 38.1℃，双侧颈部和右侧腹股沟淋巴结肿大，最大者 2×3cm，均活动，无压痛，心肺(-)，腹平软，肝脾肋下未及。化验血 Hb 126g/L，WBC 5.5×10⁹/L，Plt 175×10⁹/L。左侧颈部淋巴结活检发现 R-S细胞，诊断为霍奇金淋巴瘤。根据上述临床资料，该患者最可能的临床分期为",
+        "options": [
+          "A.Ⅰ期",
+          "B.Ⅱ期",
+          "C.Ⅲ期",
+          "D.Ⅳ期"
+        ],
+        "answer": "C",
+        "topic": "霍奇金淋巴瘤临床分期",
+        "explanation": "累及横膈两侧淋巴结区（横膈上颈部 + 横膈下右侧腹股沟），属于 Ann Arbor Ⅲ期；伴发热盗汗，完整分期为 ⅢB 期。",
+        "source": "内科学/35_淋巴瘤.md",
+        "locator": "2019N85-87",
+        "source_sha256": "1afa16c38a81009146de717a4f9b795e5717768979376fc5fdc2a35ae01fea89",
+        "verified": true,
+        "anki_search": "淋巴瘤分期"
+      },
+      {
+        "id": "2019N86",
+        "type": "A",
+        "stem": "（接上题病例）根据目前的全身症状，确定为 B组，还应询问的病史是",
+        "options": [
+          "A.有无食欲减退",
+          "B.有无皮肤瘙痒",
+          "C.有无体重减轻",
+          "D.有无腹痛腹泻"
+        ],
+        "answer": "C",
+        "topic": "淋巴瘤B组全身症状核实",
+        "explanation": "B组全身症状包括发热、盗汗和半年内体重减轻＞10%；患者已有发热与盗汗，还应补充询问有无半年内体重减轻。",
+        "source": "内科学/35_淋巴瘤.md",
+        "locator": "2019N85-87",
+        "source_sha256": "1afa16c38a81009146de717a4f9b795e5717768979376fc5fdc2a35ae01fea89",
+        "verified": true,
+        "anki_search": "淋巴瘤B组症状"
+      },
+      {
+        "id": "2019N87",
+        "type": "A",
+        "stem": "（接上题病例）对该患者首选的治疗方案是",
+        "options": [
+          "A.放射治疗",
+          "B.CHOP 方案化疗",
+          "C.MOPP 方案化疗",
+          "D.ABVD 方案化疗"
+        ],
+        "answer": "D",
+        "topic": "霍奇金淋巴瘤首选化疗方案",
+        "explanation": "霍奇金淋巴瘤（HL）首选标准一线联合化疗方案为 ABVD 方案；CHOP 用于非霍奇金淋巴瘤（NHL）。",
+        "source": "内科学/35_淋巴瘤.md",
+        "locator": "2019N85-87",
+        "source_sha256": "1afa16c38a81009146de717a4f9b795e5717768979376fc5fdc2a35ae01fea89",
+        "verified": true,
+        "anki_search": "ABVD"
+      },
+      {
+        "id": "2024N85",
+        "type": "A",
+        "stem": "男性，60 岁。乏力、腰痛 1 个月。既往体健。血常规：Hb 80g/L，WBC 6.8×10⁹/L，Plt 176×10⁹/L；血清总蛋白 105g/L，白蛋白 30g/L，血清蛋白电泳可见一染色浓而密集、单峰突起的 M 蛋白，血 Cr 134μmol/L。初步诊断为多发性骨髓瘤。根据目前的临床资料，该患者最可能的免疫学类型是",
+        "options": [
+          "A.IgG 型",
+          "B.IgE 型",
+          "C.IgD 型",
+          "D.轻链型"
+        ],
+        "answer": "A",
+        "topic": "多发性骨髓瘤常见免疫分型",
+        "explanation": "多发性骨髓瘤中以 IgG 型最常见（约占 50%），其次为 IgA 型；IgD 型少见但肾损较重。",
+        "source": "内科学/32_骨髓瘤.md",
+        "locator": "2024N85-87",
+        "source_sha256": "ff21a4a98c91c6de5b27d34840243e3be00adcf0070a1eb93a49eab52fa5bac2",
+        "verified": true,
+        "anki_search": "骨髓瘤分型"
+      },
+      {
+        "id": "2024N86",
+        "type": "A",
+        "stem": "（接上题病例）根据 Durie-Salmon 临床分期标准，该患者的分期和亚型是",
+        "options": [
+          "A.Ⅱ期 A 亚型",
+          "B.Ⅱ期 B 亚型",
+          "C.Ⅲ期 A 亚型",
+          "D.Ⅲ期 B 亚型"
+        ],
+        "answer": "C",
+        "topic": "多发性骨髓瘤Durie-Salmon分期",
+        "explanation": "患者 Hb 80g/L（＜85g/L）符合 Ⅲ期标准；血肌酐 134μmol/L（＜177μmol/L）提示肾功能正常，归为 A 亚型，故为 Ⅲ期 A 亚型。",
+        "source": "内科学/32_骨髓瘤.md",
+        "locator": "2024N85-87",
+        "source_sha256": "ff21a4a98c91c6de5b27d34840243e3be00adcf0070a1eb93a49eab52fa5bac2",
+        "verified": true,
+        "anki_search": "骨髓瘤DS分期"
+      },
+      {
+        "id": "2024N87",
+        "type": "A",
+        "stem": "（接上题病例）该患者宜选用自体造血干细胞移植，目前诱导治疗不宜选用的药物是",
+        "options": [
+          "A.硼替佐米",
+          "B.美法仑",
+          "C.来那度胺",
+          "D.地塞米松"
+        ],
+        "answer": "B",
+        "topic": "骨髓瘤自体移植诱导禁忌药物",
+        "explanation": "美法仑为烷化剂，具有骨髓干细胞毒性，拟行自体干细胞移植者诱导期禁用，以免破坏造血干细胞采集。",
+        "source": "内科学/32_骨髓瘤.md",
+        "locator": "2024N85-87",
+        "source_sha256": "ff21a4a98c91c6de5b27d34840243e3be00adcf0070a1eb93a49eab52fa5bac2",
+        "verified": true,
+        "anki_search": "美法仑"
+      },
+      {
+        "id": "2015N173",
+        "type": "X",
+        "stem": "以下凝血因子中，如缺陷可引起 APTT 延长的有",
+        "options": [
+          "A.凝血酶原",
+          "B.纤维蛋白原",
+          "C.凝血因子Ⅶ",
+          "D.凝血因子Ⅹ"
+        ],
+        "answer": "ABD",
+        "topic": "凝血途径与APTT延长因子",
+        "explanation": "APTT 反映内源性途径及共同途径。因子Ⅷ、Ⅸ、Ⅺ、Ⅻ（内源），以及共同途径的因子Ⅹ、Ⅴ、凝血酶原（Ⅱ）、纤维蛋白原（Ⅰ）缺乏均可引起 APTT 延长；因子Ⅶ为外源性特有，仅影响 PT。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2015N173",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "APTT"
+      },
+      {
+        "id": "2016N72",
+        "type": "A",
+        "stem": "男性，15岁。左膝外伤后关节肿胀、疼痛 2天。自幼外伤后易出血不止。查体：左膝关节处皮肤见一瘀斑，左膝关节肿胀，局部有压痛。该患者在以下实验室检查中，最可能出现异常的是",
+        "options": [
+          "A.凝血酶原时间（PT）",
+          "B.活化部分凝血活酶时间（APTT）",
+          "C.凝血酶时间（TT）",
+          "D.血纤维蛋白原测定"
+        ],
+        "answer": "B",
+        "topic": "血友病实验室检查",
+        "explanation": "青年男性自幼外伤出血不止伴负重关节（左膝）深部血肿，为典型血友病（因子Ⅷ或Ⅸ缺乏，内源性途径受损），表现为 APTT 特征性延长，PT、TT 均正常。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2016N72",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "血友病"
+      },
+      {
+        "id": "2018N85",
+        "type": "A",
+        "stem": "女性，31 岁。5 天来无明显原因发现四肢皮肤出血点和牙龈出血，1 天来间断鼻出血。查体：口腔黏膜血疱，急诊化验血 Plt 8×10⁹/L，临床诊断为特发性血小板减少性紫癜（ITP）。该患者应首选的紧急治疗不包括",
+        "options": [
+          "A.静滴地塞米松",
+          "B.静滴长春新碱",
+          "C.静滴免疫球蛋白",
+          "D.血小板成分输注"
+        ],
+        "answer": "B",
+        "topic": "ITP危象急症止血抢救",
+        "explanation": "ITP 血小板＜20×10⁹/L 伴广泛严重出血时，急诊首选大剂量糖皮质激素、IVIG 及输注血小板悬液；长春新碱为二线药物，起效缓慢，不用于紧急止血。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2018N85-87",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "ITP急症治疗"
+      },
+      {
+        "id": "2018N86",
+        "type": "A",
+        "stem": "（接上题病例）目前的临床症状中，提示该患者颅内出血风险最大的表现是",
+        "options": [
+          "A.牙龈出血",
+          "B.间断鼻出血",
+          "C.四肢皮肤出血点",
+          "D.口腔黏膜血疱"
+        ],
+        "answer": "D",
+        "topic": "ITP严重出血风险体征",
+        "explanation": "出现口腔颊黏膜血疱，提示微血管极度脆弱伴血小板重度消耗（多＜10×10⁹/L），是并发自发性颅内出血的最危险预警征象。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2018N85-87",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "血小板减少颅内出血"
+      },
+      {
+        "id": "2018N87",
+        "type": "A",
+        "stem": "（接上题病例）下列实验室检查结果支持该诊断的是",
+        "options": [
+          "A.血白细胞减少，血红蛋白正常",
+          "B.抗核抗体阳性，抗磷脂抗体阳性",
+          "C.凝血时间延长，血块回缩良好",
+          "D.骨髓巨核细胞增多，产板型减少"
+        ],
+        "answer": "D",
+        "topic": "ITP骨髓巨核细胞改变",
+        "explanation": "ITP 是自身抗体破坏血小板所致，骨髓代偿性增生表现为骨髓巨核细胞数量正常或增多，伴成熟障碍（产板型巨核细胞显著减少或缺如）。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2018N85-87",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "ITP骨髓象"
+      },
+      {
+        "id": "2024N158",
+        "type": "X",
+        "stem": "提示因血管异常而引起出血的血液实验室检查项目有",
+        "options": [
+          "A.vWF 测定",
+          "B.FDP 测定",
+          "C.t-PA 测定",
+          "D.TM 测定"
+        ],
+        "answer": "AD",
+        "topic": "血管内皮异常实验室检查",
+        "explanation": "血管内皮受损或功能异常的直接标志包括：血管性血友病因子（vWF）、血栓调节蛋白（TM）等测定；FDP 与 t-PA 属于纤溶系统指标。",
+        "source": "内科学/31_出血性疾病.md",
+        "locator": "2024N158",
+        "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+        "verified": true,
+        "anki_search": "血管异常出血"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "session_id": "20261021-respiratory-due-01",
+  "created_at": "2026-10-21T18:30:13+08:00",
+  "pack": {
+    "id": "respiratory-due-20261021",
+    "title": "呼吸系统到期错题回做",
+    "edition": "天天师兄讲义整理版；综合呼吸专题；原题巩固，答案统一在批改后查看",
+    "questions": [
+      {
+        "id": "2016N96",
+        "type": "A",
+        "stem": "男性，75岁。反复咳嗽，咳痰，喘息 30年，活动后气短2年，加重 1周。既往高血压病史 25年，吸烟史30年，平均 1包/日，已戒烟 2年。查体：R 22 次/分，双肺呼吸音低，偶闻及干啰音，双下肺可闻及少许湿啰音。\n该患者最可能的诊断是",
+        "options": [
+          "A.慢性阻塞性肺疾病",
+          "B.支气管扩张症",
+          "C.慢性心力衰竭",
+          "D.支气管哮喘"
+        ],
+        "answer": "A",
+        "topic": "COPD与哮喘鉴别",
+        "explanation": "讲义本题标注A；本次采用讲义选项顺序。",
+        "source": "内科学/01_COPD.md",
+        "locator": "2016N96-98",
+        "source_sha256": "b5d1518e10b541d5220c4e8a94c175215af2ee259ba13060a7054a0f311bb2b5",
+        "verified": true,
+        "anki_search": "COPD 哮喘"
+      },
+      {
+        "id": "2019N154",
+        "type": "X",
+        "stem": "急性呼吸窘迫综合征机械通气的治疗原则有",
+        "options": [
+          "A.保持尽量大的潮气量，维持PaCO₂在正常范围内",
+          "B.给予一定量的PEEP，使萎陷的肺泡开放",
+          "C.初始上机给予高水平的PEEP，保证PaO₂尽快达到60mmHg以上",
+          "D.吸气平台压控制在30–35cmH₂O以下，防止肺泡过度扩张"
+        ],
+        "answer": "BD",
+        "topic": "ARDS机械通气",
+        "explanation": "讲义本题标注BD。D项保留旧题表述，复盘时区分旧题数值与现行建议。",
+        "source": "内科学/10_ARDS.md",
+        "locator": "2019N154",
+        "source_sha256": "2b36f2dc94b48f17d44cbd8498b15084519a94da205a2fc655a221fe30bee59a",
+        "verified": true,
+        "anki_search": "ARDS PEEP"
+      },
+      {
+        "id": "2024N73",
+        "type": "A",
+        "stem": "女性，68岁。股骨颈骨折术后第 7天，突发呼吸困难 1小时。查体：P 90 次/分，R24 次/分，BP 120/80mmHg，神清，右肺呼吸音低，偶闻及湿啰音。临床疑诊为肺血栓栓塞症。血生化检查 Cr 366μmol/L。\n目前情况下，对确诊最适合的辅助检查是",
+        "options": [
+          "A.胸部 X 线片",
+          "B.超声心动图",
+          "C.放射性核素肺通气/血流灌注显像",
+          "D.CTPA"
+        ],
+        "answer": "C",
+        "topic": "肺栓塞检查选择",
+        "explanation": "讲义本题标注C；须结合题干肾功能情况。",
+        "source": "内科学/09_急性肺血栓栓塞症.md",
+        "locator": "2024N73-75",
+        "source_sha256": "1f6c09d4f5224c6153a898572151f5bcb435a8e42b3b052d46ac65016ef7d7f3",
+        "verified": true,
+        "anki_search": "肺栓塞 检查"
+      }
+    ]
+  }
+}

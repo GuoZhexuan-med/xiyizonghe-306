@@ -1,0 +1,36 @@
+{
+	"nodes":[
+		{"id":"citrate","type":"text","text":"## 柠檬酸-丙酮酸循环\n\n乙酰CoA 从线粒体 → 胞浆\n\n· 柠檬酸裂解酶 → 乙酰CoA + OAA\n· 苹果酸酶 → NADPH\n\n> 📝 2014N30","x":-430,"y":-900,"width":330,"height":300,"color":"2"},
+		{"id":"s2","type":"text","text":"## ② HMG-CoA 合酶\n\n乙酰乙酰CoA + 乙酰CoA\n→ **HMG-CoA**\n\n> ⚠ 酮体合成也用此酶\n> 📝 2014N131-132","x":-430,"y":-190,"width":330,"height":230,"color":"2"},
+		{"id":"reg","type":"text","text":"## HMG-CoA 还原酶调控\n\n| 激活 ↑ | 抑制 ↓ |\n|---|---|\n| 胰岛素 (去磷酸化) | 胰高血糖素 (磷酸化) |\n| 午夜 (合成高峰) | 中午 (低谷) |\n| 饱食·高糖·高脂 | 饥饿 |\n| 甲状腺激素 (诱导合成) | 胆固醇 (反馈抑制) |\n| | **甲羟戊酸** (别构·2024) |\n| | 他汀 (竞争性) · AMPK |\n\n> 去磷酸化 = 有活性","x":150,"y":150,"width":440,"height":560,"color":"4"},
+		{"id":"s1","type":"text","text":"## ① 硫解酶\n\n2 乙酰CoA → **乙酰乙酰CoA**\n\n(胞浆)","x":-415,"y":-480,"width":300,"height":170,"color":"2"},
+		{"id":"link","type":"text","text":"## 临床串联\n\n**他汀类:** 抑制 HMG-CoA 还原酶\n→ 血 LDL-C ↓\n→ [[54_冠心病]]\n\n**甲亢 → 血清胆固醇↓:**\n甲状腺激素 ↑还原酶 + ↑7α羟化酶\n但分解 > 合成 → 净下降\n\n> 📝 2017N19","x":860,"y":220,"width":430,"height":420,"color":"5"},
+		{"id":"s4","type":"text","text":"## ④ MVA → 鲨烯\n\n甲羟戊酸 → 异戊烯焦磷酸 IPP\n→ 法尼基焦磷酸 FPP\n→ 鲨烯","x":-415,"y":560,"width":330,"height":220,"color":"2"},
+		{"id":"s5","type":"text","text":"## ⑤ 鲨烯 → 胆固醇\n\n**需 O₂**\n\n部位: 肝、小肠\n滑面内质网 + 胞浆","x":-415,"y":900,"width":330,"height":220,"color":"2"},
+		{"id":"chol","type":"text","text":"# 胆固醇\n\n环戊烷多氢菲骨架\n\n合成终点 · 多种物质前体","x":-410,"y":1240,"width":320,"height":200,"color":"5"},
+		{"id":"vitd","type":"text","text":"## 胆固醇 → VitD₃\n\n皮肤: 胆固醇 → 7-脱氢胆固醇\n→ 紫外线 → VitD₃\n\n肝: → 25-(OH)VitD₃\n\n肾: → **1,25-(OH)₂VitD₃**\n(钙三醇 · 升钙升磷)","x":-1040,"y":1150,"width":380,"height":380,"color":"2"},
+		{"id":"bile","type":"text","text":"## 胆汁酸 — 主要去路 (C7)\n\n**关键酶: 胆固醇7α羟化酶★**\n(肝细胞微粒体+胞浆)\n\n| 初级 (肝) | 次级 (肠道细菌) |\n|---|---|\n| 胆酸 CA | 脱氧胆酸 DCA |\n| 鹅脱氧胆酸 CDCA | 石胆酸 LCA |\n\n· 结合型: +甘氨酸/牛磺酸\n· **结合型 → 回肠主动重吸收★**\n· 游离型各段被动吸收\n· 肠肝循环 6-12 次/天 · 每次约5%随粪排出\n\n**消胆胺(考来烯胺):** 肠道螯合胆汁酸\n→ 阻断肠肝循环 → 7α羟化酶↑ → 胆固醇消耗↑\n\n**甲状腺激素 ↑ 7α羟化酶**","x":-520,"y":1720,"width":540,"height":500,"color":"4"},
+		{"id":"ester","type":"text","text":"## 胆固醇酯化 (第3号碳)\n\n| | LCAT | ACAT |\n|---|---|---|\n| 合成 | 肝 | 组织细胞 |\n| 脂酰基 | 卵磷脂 | 脂酰CoA |\n| 场所 | 血浆 | 细胞内 |\n| 对象 | HDL中CE | 储存CE |\n\n> 联系 [[04_血浆脂蛋白]]","x":400,"y":1530,"width":460,"height":380,"color":"2"},
+		{"id":"hormone","type":"text","text":"## 胆固醇 → 类固醇激素\n\n**肾上腺皮质:**\n· 醛固酮 (球状带)\n· 皮质醇 (束状带)\n· 少量性激素 (网状带)\n\n**性腺:**\n· 睾酮 · 雌二醇 · 孕激素\n\n> 1,25-(OH)₂VitD₃ 也属固醇类激素","x":420,"y":940,"width":420,"height":420,"color":"2"},
+		{"id":"stone","type":"text","text":"## 胆固醇结石\n\n胆汁中 胆固醇:胆汁酸:卵磷脂\n比例失衡 → 过饱和 → 结晶\n\n原因:\n· 胆汁酸肠肝循环减少\n· 消化道丢失胆汁酸过多\n· 肝合成胆汁酸能力降低\n· 排入胆汁胆固醇过多\n\n> 📝 2014N160","x":-450,"y":2400,"width":400,"height":400,"color":"5"},
+		{"id":"note","type":"text","text":"# ⚠ 胆固醇\"三个不能\"\n\n· 不能彻底氧化成 CO₂ + H₂O\n· 不能转变为胆色素\n  (胆色素来自血红素)\n· **不能转变为乙酰CoA** (不可逆)","x":180,"y":2100,"width":400,"height":360,"color":"5"},
+		{"id":"s3","type":"text","text":"## ③ HMG-CoA 还原酶★\n\n**关键酶 · 限速酶**\n\nHMG-CoA + 2 NADPH\n→ **甲羟戊酸 MVA**\n\n**他汀类药物靶点**\n\n> 📝 2013 · 2015 · 2023\n> 内源性胆固醇合成关键酶","x":-445,"y":150,"width":360,"height":300,"color":"4"},
+		{"id":"accoa","type":"text","text":"# 乙酰 CoA\n\n**来源:**\n葡萄糖 · 脂肪酸 · 氨基酸\n\n**去向:**\n· 胆固醇合成 (本图)\n· 脂肪酸 / 酮体\n· TCA 氧化","x":-1080,"y":-890,"width":320,"height":280,"color":"1"}
+	],
+	"edges":[
+		{"id":"e_acca_cit","fromNode":"accoa","fromSide":"right","toNode":"citrate","toSide":"left","label":"乙酰CoA 出线粒体"},
+		{"id":"e_cit_s1","fromNode":"citrate","fromSide":"bottom","toNode":"s1","toSide":"top","label":"胞浆乙酰CoA"},
+		{"id":"e_s1_s2","fromNode":"s1","fromSide":"bottom","toNode":"s2","toSide":"top","label":"乙酰乙酰CoA"},
+		{"id":"e_s2_s3","fromNode":"s2","fromSide":"bottom","toNode":"s3","toSide":"top","label":"HMG-CoA"},
+		{"id":"e_s3_s4","fromNode":"s3","fromSide":"bottom","toNode":"s4","toSide":"top","label":"甲羟戊酸 MVA"},
+		{"id":"e_s4_s5","fromNode":"s4","fromSide":"bottom","toNode":"s5","toSide":"top","label":"鲨烯"},
+		{"id":"e_s5_chol","fromNode":"s5","fromSide":"bottom","toNode":"chol","toSide":"top","label":"胆固醇"},
+		{"id":"e_reg_s3","fromNode":"reg","fromSide":"left","toNode":"s3","toSide":"right","label":"调控 ★"},
+		{"id":"e_chol_bile","fromNode":"chol","fromSide":"bottom","toNode":"bile","toSide":"top","label":"主要去路 · C7羟化"},
+		{"id":"e_chol_ester","fromNode":"chol","fromSide":"right","toNode":"ester","toSide":"left","label":"酯化 (C3)"},
+		{"id":"e_chol_vitd","fromNode":"chol","fromSide":"left","toNode":"vitd","toSide":"right","label":"VitD₃ 前体"},
+		{"id":"e_chol_hormone","fromNode":"chol","fromSide":"right","toNode":"hormone","toSide":"left","label":"类固醇激素"},
+		{"id":"e_bile_stone","fromNode":"bile","fromSide":"bottom","toNode":"stone","toSide":"top","label":"过饱和 → 结晶析出"},
+		{"id":"e_link_reg","fromNode":"link","fromSide":"left","toNode":"reg","toSide":"right","label":"他汀 → 抑制还原酶"}
+	]
+}

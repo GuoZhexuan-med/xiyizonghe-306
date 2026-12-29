@@ -1,0 +1,30 @@
+{
+  "session_id": "20261019-apl-supplement",
+  "created_at": "2026-10-19T00:41:20+08:00",
+  "pack": {
+    "id": "apl-supplement",
+    "title": "白血病 · 2016N106补答巩固",
+    "edition": "讲义整理版；原题未答但答案已在旧讲解展示，本次为补答巩固",
+    "questions": [
+      {
+        "anki_search": "APL免疫表型",
+        "answer": "C",
+        "explanation": "本题讲义版参考C（CD13阳性、HLA-DR阴性），结合共用病例中早幼粒细胞形态、POX强阳性和成堆Auer小体判断。属于APL的典型表型线索，不能把该组合单独推广为所有病例的充分诊断。",
+        "id": "2016N106",
+        "locator": "2016N105–107共用病例及2016N106",
+        "options": [
+          "A.CD10 阳性、CD19 阳性",
+          "B.CD13 阳性、HLA-DR 阳性",
+          "C.CD13 阳性、HLA-DR 阴性",
+          "D.CD41 阳性、CD61 阳性"
+        ],
+        "source": "内科学/34_白血病.md",
+        "source_sha256": "e4f668dbeda635794805b51ee5d0db22462097864505d4bf644d794d48dc0a98",
+        "stem": "男性，35岁，牙龈出血、皮肤瘀斑及间断鼻出血 10天入院，既往体健。化验血常规：Hb 64g/L，WBC 10.5×10⁹/L，Plt 26×10⁹/L。骨髓增生明显活跃，可见胞浆中有较多颗粒 POX 染色强阳性的细胞，部分可见成堆 Auer 小体，计数此种细胞占 65%。\n\n根据上述病例，支持最可能诊断的细胞免疫学表型是",
+        "topic": "APL特异免疫表型",
+        "type": "A",
+        "verified": true
+      }
+    ]
+  }
+}

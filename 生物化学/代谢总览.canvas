@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"glu","type":"text","text":"# [[糖代谢与高能化合物.canvas]]\n\n葡萄糖 → 丙酮酸 → 乙酰CoA\n无氧: → 乳酸\n有氧: → 乙酰CoA → TCA\n\n**关键酶:**\n己糖激酶 · **PFK-1★** · 丙酮酸激酶\n丙酮酸脱氢酶复合体\n\n**枢纽: G-6-P** → 糖酵解/PPP/糖原\n\n> 葡萄糖净 ≈ 30~32 ATP","x":40,"y":-1700,"width":480,"height":460,"color":"4"},
+		{"id":"ppp","type":"text","text":"## [[03_磷酸戊糖途径与糖原与糖异生]]\n\n**PPP (胞浆):**\n→ **NADPH** (还原性合成·抗氧化)\n→ 核糖-5-P (→ PRPP 核苷酸)\n\n**糖原:**\n合成: 糖原合酶\n分解: **磷酸化酶★**\n\n**糖异生 (乳酸/氨基酸/甘油 → 葡萄糖):**\n关键酶: 丙酮酸羧化酶(线粒体) · PEP羧激酶\nF-1,6-二磷酸酶 · G-6-磷酸酶","x":40,"y":-1000,"width":480,"height":560,"color":"2"},
+		{"id":"aa","type":"text","text":"# [[氨基酸代谢.canvas]]\n\n**脱氨基 → 碳骨架 + NH₃**\n· 生糖氨基酸 → 丙酮酸/α-酮戊二酸/草酰乙酸 → 糖异生·TCA\n· 生酮 (Leu·Lys) → 乙酰CoA\n\n**NH₃ → 尿素循环** (肝)\n精氨酸代琥珀酸合成酶★\n\n**一碳单位 (丝氨酸·叶酸+VitB12) → dTMP**\n\n**SAM → 肉碱·肾上腺素·肌酸·胆碱**\n\n> 糖/脂/蛋白质代谢的交叉路口","x":40,"y":-200,"width":500,"height":640,"color":"4"},
+		{"id":"nuc","type":"text","text":"## [[09_核苷酸代谢]]\n\n**从头合成: PRPP 枢纽**\n共同原料: 天冬氨酸 · 谷氨酰胺 · CO₂ · 磷酸核糖\n\n**补救合成:** HGPRT (I/G) · APRT (A)\n\n**分解:** 嘌呤 → 尿酸 (黄嘌呤氧化酶)\n别嘌呤醇治痛风\n\n**dTMP:** ← N⁵,N¹⁰-CH₂-FH₄ (一碳单位·非SAM!)\n5-FU / MTX 抑制胸苷酸合酶","x":40,"y":700,"width":480,"height":480,"color":"2"},
+		{"id":"acca","type":"text","text":"# 乙酰CoA ⚡\n\n糖 · 脂肪 · 氨基酸 **共同枢纽**\n\n→ TCA 彻底氧化 (供能)\n→ 脂肪酸合成 / 酮体 (肝)\n→ 胆固醇合成\n\n柠檬酸-丙酮酸循环:\n乙酰CoA 出线粒体 + NADPH","x":760,"y":-900,"width":400,"height":300,"color":"1"},
+		{"id":"tca","type":"text","text":"## 三羧酸循环 TCA (线粒体)\n\n乙酰CoA + OAA → 柠檬酸 → … → 草酰乙酸\n**1 乙酰CoA ≈ 10 ATP**\n\n**中间物 = 代谢枢纽:**\n· α-酮戊二酸 ← 谷氨酸 (转氨基)\n· 草酰乙酸 ← 天冬氨酸 · 糖异生原料\n· 琥珀酰CoA → 血红素 / 酮体利用\n\n关键酶: 柠檬酸合酶 · 异柠檬酸脱氢酶 · α-KG脱氢酶复合体","x":760,"y":-360,"width":420,"height":380,"color":"3"},
+		{"id":"oxphos","type":"text","text":"# [[氧化磷酸化.canvas]]\n\nNADH/FADH₂ → 呼吸链 (线粒体内膜)\n\n**复合体Ⅰ/Ⅲ/Ⅳ** 泵H⁺ → ATP合酶\n**1 NADH ≈ 2.5 ATP · 1 FADH₂ ≈ 1.5 ATP**\n\n穿梭: 苹果酸-天冬氨酸 (肝心肾)\nα-磷酸甘油 (脑肌)\n\nCoQ 是重要递氢体 (犯困就呼吸)","x":740,"y":260,"width":460,"height":460,"color":"4"},
+		{"id":"rate","type":"text","text":"## 限速酶一览 ⚡ (复习速查)\n\n| 途径 | 限速酶 |\n|---|---|\n| 糖酵解 | PFK-1 |\n| TCA | 异柠檬酸脱氢酶 |\n| 糖原分解/合成 | 磷酸化酶 / 糖原合酶 |\n| β-氧化 | CPT-Ⅰ |\n| 脂肪酸合成 | 乙酰CoA羧化酶 |\n| 胆固醇合成 | HMG-CoA还原酶 |\n| 尿素循环 | 精氨酸代琥珀酸合成酶 |\n| 血红素合成 | ALA合酶 |\n| 核苷酸合成 | PRPP合成酶 |","x":740,"y":820,"width":460,"height":400,"color":"6"},
+		{"id":"fat","type":"text","text":"# [[脂肪代谢.canvas]]\n\n**动员:** HSL★ → 甘油 + FFA (白蛋白转运)\n\n**β-氧化 (线粒体):** CPT-Ⅰ★ 限速\n→ 乙酰CoA (1轮: 1FADH₂+1NADH+1乙酰CoA)\n\n**合成 (胞浆):** 乙酰CoA羧化酶★\n乙酰CoA + NADPH → 软脂酸 16C\n\n**酮体 (肝):** HMG-CoA合酶★\n→ 肝外组织利用 (琥珀酰CoA转硫酶)","x":1480,"y":-1700,"width":480,"height":560,"color":"4"},
+		{"id":"chol","type":"text","text":"# [[胆固醇代谢.canvas]]\n\n**合成:** 乙酰CoA → HMG-CoA → 胆固醇\n**限速酶: HMG-CoA 还原酶★**\n\n**去路:**\n· 胆汁酸 (→ 乳化脂肪)\n· 类固醇激素 · 维生素D · 细胞膜\n\n**酯化:** LCAT (血浆) · ACAT (组织)\n酯化在第 3 号碳进行\n\n**转运:** 血浆脂蛋白 CM/VLDL/LDL/HDL","x":1480,"y":-900,"width":480,"height":540,"color":"4"},
+		{"id":"bil","type":"text","text":"## [[10_胆色素代谢]]\n\n**血红素合成:**\n甘氨酸 (氨基酸) + 琥珀酰CoA (TCA) + Fe²⁺\n**ALA合酶★** (限速 · PLP辅酶 · 血红素反馈)\n铅中毒 → 抑制 ALA脱水酶\n\n**分解:** 血红素 → 胆绿素 → 胆红素 (UCB → CB)\n\n黄疸: Gilbert · Crigler-Najjar · Rotor · Dubin-Johnson\n\n> 解毒结合反应: [[11_生物转化]]","x":1480,"y":600,"width":460,"height":460,"color":"2"},
+		{"id":"ldl","type":"text","text":"## [[04_血浆脂蛋白]]\n\n| 脂蛋白 | 主要转运 |\n|---|---|\n| CM | 外源性 TG |\n| VLDL | 内源性 TG |\n| LDL | 胆固醇 → 肝外 (致粥样硬化) |\n| HDL | 胆固醇逆转运 (抗粥样硬化) |\n\n**载脂蛋白 apo:** A (HDL) · B100 (LDL/VLDL) · C · E\n\nLDL 经受体介导降解","x":1490,"y":-140,"width":460,"height":460,"color":"2"}
+	],
+	"edges":[
+		{"id":"e_glu_acca","fromNode":"glu","fromSide":"right","toNode":"acca","toSide":"left","label":"丙酮酸 → 乙酰CoA"},
+		{"id":"e_ppp_glu","fromNode":"ppp","fromSide":"top","toNode":"glu","toSide":"bottom","label":"G-6-P 枢纽"},
+		{"id":"e_acca_tca","fromNode":"acca","fromSide":"bottom","toNode":"tca","toSide":"top","label":"TCA 彻底氧化"},
+		{"id":"e_tca_oxphos","fromNode":"tca","fromSide":"bottom","toNode":"oxphos","toSide":"top","label":"NADH/FADH₂ → 呼吸链"},
+		{"id":"e_fat_acca","fromNode":"fat","fromSide":"left","toNode":"acca","toSide":"right","label":"β-氧化 ⇄ 乙酰CoA (双向)"},
+		{"id":"e_acca_chol","fromNode":"acca","fromSide":"right","toNode":"chol","toSide":"left","label":"胆固醇合成"},
+		{"id":"e_chol_ldl","fromNode":"chol","fromSide":"bottom","toNode":"ldl","toSide":"top","label":"胆固醇转运 (VLDL/LDL)"},
+		{"id":"e_aa_tca","fromNode":"aa","fromSide":"right","toNode":"tca","toSide":"left","label":"生糖氨基酸回补 (α-KG/OAA)"},
+		{"id":"e_aa_acca","fromNode":"aa","fromSide":"right","toNode":"acca","toSide":"left","label":"生酮氨基酸 → 乙酰CoA"},
+		{"id":"e_aa_nuc","fromNode":"aa","fromSide":"bottom","toNode":"nuc","toSide":"top","label":"一碳单位 → dTMP"},
+		{"id":"e_tca_bil","fromNode":"tca","fromSide":"right","toNode":"bil","toSide":"left","label":"琥珀酰CoA → 血红素"}
+	]
+}

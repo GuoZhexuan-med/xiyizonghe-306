@@ -1,0 +1,64 @@
+{
+  "id": "coagulation-knowledge-sample-20261019",
+  "title": "凝血检查 · 学习后验收",
+  "edition": "天天师兄27考研讲义整理版；本流程未提交的不同真题；答案另存",
+  "questions": [
+    {
+      "id": "2017N158",
+      "type": "X",
+      "stem": "能引起PT延长而TT正常的凝血因子缺陷有",
+      "options": [
+        "A.凝血酶原",
+        "B.纤维蛋白原",
+        "C.凝血因子Ⅶ",
+        "D.凝血因子Ⅷ"
+      ],
+      "answer": "AC",
+      "topic": "PT与TT覆盖范围",
+      "explanation": "PT包括外源与共同途径，TT直接加入凝血酶；在本题因子缺陷的语境，凝血酶原与Ⅶ缺乏可延长PT而不直接影响TT。",
+      "source": "内科学/31_出血性疾病.md",
+      "locator": "2017N158",
+      "source_sha256": "cf6f19afe97aca36e90597e52fc7fc6da3d6d3e4a1ddd504d76c094ff9429afe",
+      "verified": true,
+      "anki_search": "凝血检查知识联系（新卡草稿）"
+    },
+    {
+      "id": "2023N158",
+      "type": "X",
+      "stem": "可引起 APTT 延长而 TT 正常的原因有",
+      "options": [
+        "A.Ⅴ因子缺乏",
+        "B.Ⅶ因子缺乏",
+        "C.Ⅸ因子缺乏",
+        "D.纤维蛋白原减少"
+      ],
+      "answer": "AC",
+      "topic": "APTT与TT组合",
+      "explanation": "按本题给定因子缺陷，Ⅴ属于共同途径上游，Ⅸ属于内源途径，两者可影响APTT而TT正常；Ⅶ不属于APTT覆盖的途径，纤维蛋白原减少则可影响TT。",
+      "source": "内科学/31_出血性疾病.md",
+      "locator": "2023N158",
+      "source_sha256": "cf6f19afe97aca36e90597e52fc7fc6da3d6d3e4a1ddd504d76c094ff9429afe",
+      "verified": true,
+      "anki_search": "凝血检查知识联系（新卡草稿）"
+    },
+    {
+      "id": "2014N72",
+      "type": "A",
+      "stem": "男性，18岁。2天来右膝关节肿胀。自幼外伤后易出血不止。查体：皮肤黏膜未见出血点和紫癜，右膝关节肿胀，局部有压痛。检查示APTT延长，PT正常。该患者出血最可能的原因",
+      "options": [
+        "A.凝血酶生成障碍",
+        "B.纤维蛋白溶解亢进",
+        "C.凝血活酶生成障碍",
+        "D.纤维蛋白生成障碍"
+      ],
+      "answer": "C",
+      "topic": "临床表现与检测定位",
+      "explanation": "按题目经典阶段术语，APTT延长而PT正常及病史支持内源凝血途径异常，给定选项对应凝血活酶生成障碍。其他阶段术语可能描述下游结果，本题要求选择最符合主要障碍环节的一项。",
+      "source": "内科学/31_出血性疾病.md",
+      "locator": "2014N72",
+      "source_sha256": "cf6f19afe97aca36e90597e52fc7fc6da3d6d3e4a1ddd504d76c094ff9429afe",
+      "verified": true,
+      "anki_search": "凝血检查知识联系（新卡草稿）"
+    }
+  ]
+}

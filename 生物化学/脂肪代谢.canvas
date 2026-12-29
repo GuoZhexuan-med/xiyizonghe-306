@@ -1,0 +1,40 @@
+{
+	"nodes":[
+		{"id":"mobil","type":"text","text":"## 脂肪动员\n\n**关键酶: HSL★**\n激素敏感性甘油三酯脂酶\n\n| 脂解激素 ↑ | 抗脂解激素 ↓ |\n|---|---|\n| 胰高血糖素 | 胰岛素 |\n| 儿茶酚胺 | 前列腺素 |\n\n→ 甘油 + 3 分子 FFA","x":190,"y":-780,"width":390,"height":360,"color":"4"},
+		{"id":"tg","type":"text","text":"# 甘油三酯 TG\n\n脂肪细胞储存 · 机体主要储能形式\n\n分解: 脂肪动员\n合成: 甘油二酯途径 / 甘油一酯途径","x":220,"y":-1160,"width":320,"height":180,"color":"5"},
+		{"id":"ffa","type":"text","text":"## 游离脂肪酸 FFA\n\n白蛋白转运\n\n**偶数碳:**\n软脂酸(16C) · 硬脂酸(18C) · 油酸\n\n· 肝 β-氧化最活跃\n· 脑 **不能** β-氧化\n· 成人**心肌**主要耗脂肪酸\n· 正常进食: 肝主要氧化脂肪酸供能","x":190,"y":-300,"width":380,"height":400,"color":"2"},
+		{"id":"efa","type":"text","text":"# 必需脂肪酸\n\n多不饱和脂肪酸\n\n· 亚油酸\n· 亚麻酸\n· 花生四烯酸\n\n只能从食物获取 (主要植物油脂)\n\n花生四烯酸 → PG · LT · TXA₂\n\n> 📝 2022N20 · 2025N143","x":880,"y":-270,"width":320,"height":340,"color":"5"},
+		{"id":"act","type":"text","text":"## 活化 + 肉碱穿梭 (入线粒体)\n\n**① 活化 (胞浆)**\n脂酰CoA 合成酶\nATP → AMP + PPi (耗 2 高能键)\n\n**② 转运 — 关键步骤**\n**CPT-Ⅰ★ 限速酶** (线粒体外膜)\n→ 肉碱-脂酰肉碱转位酶 (内膜)\n→ CPT-Ⅱ (内膜内侧)\n\n> 📝 2016N31 · 2023N21\n> β-氧化限速酶 = CPT-Ⅰ\n\n> 丙二酰CoA 抑制 CPT-Ⅰ\n> → 合成↑时 β-氧化↓","x":180,"y":240,"width":400,"height":520,"color":"4"},
+		{"id":"box","type":"text","text":"## β-氧化 (线粒体基质)\n\n偶数碳脂肪酸 4 步循环\n\n| 步骤 | 酶 | 产物 |\n|---|---|---|\n| ①脱氢 | 脂酰CoA 脱氢酶 | FADH₂ |\n| ②水化 | 烯脂酰CoA 水化酶 | |\n| ③脱氢 | β-羟脂酰CoA 脱氢酶 | NADH |\n| ④硫解 | β-酮脂酰CoA 硫解酶 | 乙酰CoA |\n\n**每轮: 1FADH₂ + 1NADH + 1乙酰CoA**\n\n> 肝 β-氧化活跃；脑不能 β-氧化","x":180,"y":900,"width":400,"height":560,"color":"4"},
+		{"id":"accoa","type":"text","text":"## 乙酰 CoA ⚡\n\n糖/脂肪/氨基酸代谢共同枢纽\n\n→ TCA 彻底氧化\n→ 酮体 (肝)\n→ 脂肪酸合成 (经柠檬酸-丙酮酸循环)","x":200,"y":1600,"width":360,"height":280,"color":"1"},
+		{"id":"citrate","type":"text","text":"## 柠檬酸-丙酮酸循环\n\n乙酰CoA 出线粒体 (供合成)\n\n· 柠檬酸裂解酶 → 乙酰CoA + OAA\n· 苹果酸酶 → **NADPH**\n\n> 📝 2014N30\n> 乙酰CoA 出线粒体的机制","x":920,"y":1580,"width":360,"height":320,"color":"2"},
+		{"id":"syn","type":"text","text":"## 脂肪酸合成 (胞浆)\n\n**原料:**\n乙酰CoA (糖主要) · NADPH (PPP主要) · ATP\n\n**关键酶: 乙酰CoA 羧化酶★**\n\n| 项目 | 内容 |\n|---|---|\n| 催化 | 乙酰CoA → 丙二酰CoA |\n| 辅因子 | 生物素 (VitB7) |\n| 激活 | 柠檬酸·异柠檬酸·乙酰CoA·丙二酰CoA |\n| 抑制 | 长链脂酰CoA·胰高血糖素(磷酸化) |\n\n→ **脂肪酸合酶复合体** (ACP载体 · VitB5)\n→ **软脂酸 16C**\n\n**延长碳链** (如→硬脂酸18C):\n内质网/线粒体 · CoA 载体","x":850,"y":610,"width":500,"height":680,"color":"4"},
+		{"id":"source","type":"text","text":"# [[糖代谢与高能化合物.canvas]]\n\n**合成原料来源:**\n乙酰CoA ← 糖有氧氧化\nNADPH ← 磷酸戊糖途径 (G-6-P脱氢酶)\n3-磷酸甘油 ← 糖酵解 DHAP","x":1980,"y":790,"width":340,"height":320,"color":"5"},
+		{"id":"energy","type":"text","text":"# 能量计算\n\n**软脂酸 (16C):**\n7 轮 β-氧化\n· 7 FADH₂ × 1.5 = 10.5\n· 7 NADH × 2.5 = 17.5\n· 8 乙酰CoA × 10 = 80\n· 活化 − 2\n\n**净 = 106 ATP**\n\n**1 甘油 ≈ 18.5 ATP**\n(含甘油激酶消耗 1 ATP)","x":-460,"y":950,"width":360,"height":460,"color":"5"},
+		{"id":"tca","type":"text","text":"## [[氧化磷酸化.canvas]]\n\nTCA 循环 + 呼吸链\n\n**1 乙酰CoA ≈ 10 ATP**","x":-420,"y":1620,"width":340,"height":240,"color":"4"},
+		{"id":"ketone","type":"text","text":"## 酮体 (肝线粒体合成)\n\n| 组成 | |\n|---|---|\n| 乙酰乙酸 | β-羟丁酸 |\n| 丙酮 | |\n\n**合成:**\n2乙酰CoA →(硫解酶)→ 乙酰乙酰CoA\n→(HMG-CoA 合酶★)→ HMG-CoA\n→(HMG-CoA 裂解酶)→ 乙酰乙酸\n→(β-羟丁酸脱氢酶)→ β-羟丁酸\n→(脱羧)→ 丙酮\n\n**肝能合成、不能利用**\n(缺乏琥珀酰CoA转硫酶 / 乙酰乙酸硫激酶)\n\n> 酮体水溶性小分子 → 易透过血脑屏障\n> 📝 2025N19","x":110,"y":2040,"width":540,"height":640,"color":"4"},
+		{"id":"ketone-use","type":"text","text":"## 酮体肝外利用\n\n心 · 肾 · 脑 · 骨骼肌\n\n· **琥珀酰CoA转硫酶** (心/肾/脑/肌)\n· **乙酰乙酸硫激酶** (心/肾)\n\n→ 重新生成乙酰CoA → TCA\n\n**生理意义:**\n· 长期饥饿 → 脑供能\n· 糖尿病酮症: 脂肪动员↑ → β-氧化↑\n  → 乙酰乙酸 + β-羟丁酸↑\n\n> 📝 2020N21","x":160,"y":2860,"width":440,"height":480,"color":"2"},
+		{"id":"tg2","type":"text","text":"## 甘油三酯合成\n\n**甘油二酯途径** (肝/脂肪细胞胞浆)\n\n3-磷酸甘油 + 脂酰CoA\n→ 磷脂酸 → 甘油二酯 → TG\n\n**3-磷酸甘油来源:**\n· 脂肪/骨骼肌: **仅糖酵解**\n· 肝: 糖酵解 + 甘油激酶 (脂肪动员)\n\n**甘油一酯途径** (小肠胞浆, 需CM):\n吸收食物脂肪\n\n> 转运: CM / VLDL → [[04_血浆脂蛋白]]","x":1400,"y":100,"width":440,"height":420,"color":"2"},
+		{"id":"glycerol","type":"text","text":"## 甘油\n\n**甘油激酶** → 3-磷酸甘油\n\n> ⚠ 脂肪/骨骼肌细胞缺乏甘油激酶\n> → 其合成脂肪的甘油只能来自糖酵解\n> 肝: 两者皆可\n\n**去路:**\n· 合成 TG\n· 糖异生 (耗 2 ATP)\n· 完全氧化 ≈ 18.5 ATP","x":720,"y":-810,"width":360,"height":420,"color":"2"}
+	],
+	"edges":[
+		{"id":"e_tg_mobil","fromNode":"tg","fromSide":"bottom","toNode":"mobil","toSide":"top","label":"HSL★ 脂肪动员"},
+		{"id":"e_mobil_gl","fromNode":"mobil","fromSide":"right","toNode":"glycerol","toSide":"left","label":"甘油"},
+		{"id":"e_mobil_ffa","fromNode":"mobil","fromSide":"bottom","toNode":"ffa","toSide":"top","label":"3 FFA"},
+		{"id":"e_ffa_act","fromNode":"ffa","fromSide":"bottom","toNode":"act","toSide":"top","label":"脂酰CoA 合成酶"},
+		{"id":"e_act_box","fromNode":"act","fromSide":"bottom","toNode":"box","toSide":"top","label":"肉碱穿梭 → β-氧化"},
+		{"id":"e_box_acca","fromNode":"box","fromSide":"bottom","toNode":"accoa","toSide":"top","label":"乙酰CoA"},
+		{"id":"e_acca_ket","fromNode":"accoa","fromSide":"bottom","toNode":"ketone","toSide":"top","label":"酮体 (肝)"},
+		{"id":"e_ket_use","fromNode":"ketone","fromSide":"bottom","toNode":"ketone-use","toSide":"top","label":"肝外组织利用"},
+		{"id":"e_acca_tca","fromNode":"accoa","fromSide":"left","toNode":"tca","toSide":"right","label":"TCA 彻底氧化"},
+		{"id":"e_acc_cit","fromNode":"accoa","fromSide":"right","toNode":"citrate","toSide":"left","label":"柠檬酸-丙酮酸循环"},
+		{"id":"e_cit_syn","fromNode":"citrate","fromSide":"top","toNode":"syn","toSide":"bottom","label":"乙酰CoA + NADPH"},
+		{"id":"e_syn_act","fromNode":"syn","fromSide":"top","toNode":"act","toSide":"right","label":"丙二酰CoA 抑制 CPT-Ⅰ (−)"},
+		{"id":"e_syn_tg2","fromNode":"syn","fromSide":"right","toNode":"tg2","toSide":"bottom","label":"软脂酸 → 酯化合成 TG"},
+		{"id":"e_efa_ffa","fromNode":"efa","fromSide":"left","toNode":"ffa","toSide":"right","label":"含多不饱和必需脂肪酸"},
+		{"id":"e_box_energy","fromNode":"box","fromSide":"left","toNode":"energy","toSide":"right","label":"能量计算"},
+		{"id":"e_src_syn","fromNode":"source","fromSide":"left","toNode":"syn","toSide":"right","label":"乙酰CoA · NADPH · 3-磷酸甘油"},
+		{"id":"71bf6c1758193182","fromNode":"glycerol","fromSide":"top","toNode":"tg","toSide":"right","label":"肝内"},
+		{"id":"fa782c20b701fd00","fromNode":"tg2","fromSide":"top","toNode":"tg","toSide":"right"}
+	]
+}

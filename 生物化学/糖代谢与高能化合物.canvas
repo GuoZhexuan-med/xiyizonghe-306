@@ -1,0 +1,41 @@
+{
+	"nodes":[
+		{"id":"gn-sub","type":"text","text":"## 糖异生的 3 大原料\n\n| 原料 | 特点 |\n|------|------|\n| **乳酸** | Cori循环 (肌→肝→肌) |\n| **甘油** | 耗能最少 (2ATP) |\n| **氨基酸** | 除亮/赖(生酮)均可 |\n\n### 生理意义\n· 空腹/饥饿 → **肝**补血糖\n· 长期饥饿 → **肾**维酸碱\n· 三碳途径合成糖原","x":-510,"y":748,"width":320,"height":450},
+		{"id":"pyr","type":"text","text":"## 丙酮酸\n\n有氧/无氧分水岭\n胞浆 ⇋ 线粒体","x":200,"y":1275,"width":170,"height":110,"color":"2"},
+		{"id":"lac","type":"text","text":"## 无氧氧化 → 乳酸\n\n丙酮酸 → 乳酸\n**乳酸脱氢酶 LDH**\nNAD⁺再生 → 维持酵解\n\n**巴斯德效应:**\n有氧抑制无氧酵解\n\n**意义:** 缺氧供能 / RBC\n唯一能量 / 肌肉剧烈运动","x":-320,"y":1225,"width":260,"height":320},
+		{"id":"tca","type":"text","text":"## 三羧酸循环 TCA (线粒体)\n\n| # | 反应 | 酶 | 产物 |\n|---|------|-----|------|\n| ① | 乙酰CoA+OAA→柠檬酸 | 柠檬酸合酶★ | |\n| ⑤ | 异柠檬酸→α-KG | 异柠檬酸脱氢酶★ | NADH+CO₂ |\n| ⑦ | α-KG→琥珀酰CoA | α-KG脱氢酶复合体★ | NADH+CO₂ |\n| ⑨ | 琥珀酰CoA→琥珀酸 | 琥珀酰CoA合成酶 | **GTP ⚡** |\n| ⑪ | 琥珀酸→延胡索酸 | 琥珀酸脱氢酶 | FADH₂ |\n| ⑮ | 苹果酸→OAA | 苹果酸脱氢酶 | NADH |\n\n### 每轮: 2CO₂+3NADH+1FADH₂+1GTP\n\n> 草酰乙酰成柠檬、异柠檬又成α酮\n> 琥酰琥酸延胡索、苹果落在草丛中","x":640,"y":1475,"width":540,"height":620,"color":"4"},
+		{"id":"oxphos","type":"text","text":"## [[氧化磷酸化.canvas]]\n\nNADH+FADH₂ → 呼吸链\n\n**1乙酰CoA ≈ 10 ATP**\n(3NADH×2.5+1FADH₂×1.5+1GTP)","x":765,"y":2275,"width":290,"height":180,"color":"4"},
+		{"id":"glc","type":"text","text":"# 葡萄糖\n\n糖代谢起点 & 终点","x":200,"y":-920,"width":170,"height":120,"color":"5"},
+		{"id":"f16dp","type":"text","text":"## F-1,6-DP\n\n**果糖-1,6-二磷酸**\n\n酵解: PFK-1★ → 生成\n异生: FBPase-1★ → 水解\n\nF-2,6-DP 别构调节\n→ 调控 PFK-1/FBPase-1\n\n→ 醛缩酶裂解:\n   DHAP + 3-磷酸甘油醛","x":155,"y":360,"width":260,"height":300,"color":"2"},
+		{"id":"g6p","type":"text","text":"## G-6-P\n\n**6-磷酸葡萄糖**\n\n代谢枢纽","x":180,"y":-300,"width":210,"height":130,"color":"2"},
+		{"id":"ppp","type":"text","text":"## 磷酸戊糖途径\n\n关键酶: **G-6-P 脱氢酶★**\n缺陷 → 蚕豆病\n\n产物:\n· **5-磷酸核糖** → 核苷酸\n· **NADPH** → 抗氧化/合成代谢","x":720,"y":-350,"width":260,"height":230},
+		{"id":"glycogen","type":"text","text":"## 糖原\n\n合成: 糖原合酶★\n分解: 糖原磷酸化酶★\n\n肝→补血糖 (有G-6-P酶)\n肌→自身供能 (无G-6-P酶)","x":-300,"y":-335,"width":230,"height":200},
+		{"id":"pair2","type":"text","text":"## 不可逆步骤 ③ · **核心调控点**\n\n| 糖酵解 ↓              |     | 糖异生 ↑              |\n| ------------------ | --- | ------------------ |\n| **PFK-1★** (最重要)   | ← → | **果糖双磷酸酶-1★**      |\n| F-6-P → F-1,6-DP   |     | F-1,6-DP → F-6-P   |\n| 激活: F-2,6-DP · AMP |     | 抑制: F-2,6-DP · AMP |\n| 抑制: ATP · 柠檬酸      |     | —                  |\n\n> 📝 2016N30 · 2020N19\n> F-2,6-DP 对两个酶作用**恰好相反** → 防止无效循环","x":-30,"y":-100,"width":420,"height":420,"color":"4"},
+		{"id":"reg-f26dp","type":"text","text":"## F-2,6-DP — 别构开关\n\n### 空腹 (胰高血糖素↑)\n→ PFK-2↓ / FBPase-2↑\n→ **F-2,6-DP ↓**\n\n| F-2,6-DP↓ | PFK-1 | FBPase-1 |\n|---|---|---|\n| 效应 | ❌ 受抑 | ✅ 去抑 |\n| 结果 | 酵解关 | 异生开 |\n\n### 饱食 (胰岛素↑)\n→ 全部逆转\n\n> 同一分子反向调控 → 防无效循环","x":-780,"y":-190,"width":310,"height":600,"color":"2"},
+		{"id":"accoa","type":"text","text":"## 乙酰 CoA ⚡\n\n高能硫酯键\n\n**丙酮酸脱氢酶复合体★**\n\n辅因子:\nTPP(B₁) · FAD(B₂) · NAD⁺(PP)\nCoA(B₅) · 硫辛酸 · Mg²⁺\n\n→ 乙酰CoA + NADH + CO₂","x":780,"y":1075,"width":260,"height":300,"color":"1"},
+		{"id":"pair1","type":"text","text":"## 不可逆步骤 ①\n\n| 糖酵解 ↓     |     | 糖异生 ↑        |\n| --------- | --- | ------------ |\n| **己糖激酶★** | ← → | **G-6-P 酶★** |\n| G → G-6-P |     | G-6-P → G    |\n| 消耗 1 ATP  |     | 释放 Pi        |\n\n> ⚠ **肌肉没有 G-6-P 酶**\n> → 肌糖原不能补充血糖","x":0,"y":-680,"width":370,"height":280,"color":"4"},
+		{"id":"he","type":"text","text":"## 高能化合物\n\n### 高能硫酯键\n· 乙酰CoA · 脂酰CoA\n· 丙二酰CoA · HMG CoA\n\n### 高能磷酸键\n· NDP/NTP\n· **1,3-DPG** · **PEP**\n· **磷酸肌酸** (肌/心/脑储能)\n· **氨基甲酰磷酸**\n· **PRPP** (焦磷酸)\n· **1-磷酸葡萄糖**\n\n> ⚠ 不是高能化合物:\n> 2,3-DPG · F-1,6-DP · 三磷酸肌醇","x":1360,"y":950,"width":270,"height":550,"color":"5"},
+		{"id":"g3p","type":"text","text":"## DHAP → 3-磷酸甘油\n\nF-1,6-DP →(醛缩酶)→ **DHAP** + 3-磷酸甘油醛\n\n**G3P 脱氢酶 (胞浆):**\nDHAP + NADH + H⁺ → 3-磷酸甘油 + NAD⁺\n\n**去向:**\n· 合成 TG (脂肪/骨骼肌)\n· α-磷酸甘油穿梭 → [[氧化磷酸化.canvas]]\n\n> [[脂肪代谢.canvas]]","x":720,"y":300,"width":320,"height":420,"color":"2"},
+		{"id":"pair3","type":"text","text":"## 不可逆步骤 ⑩\n\n| 糖酵解 ↓      |     | 糖异生 ↑               |\n| ---------- | --- | ------------------- |\n| **丙酮酸激酶★** | ← → | **丙酮酸羧化酶★** (线粒体)   |\n| PEP → 丙酮酸  |     | 丙酮酸 → 草酰乙酸          |\n| 底物水平磷酸化    |     | 激活: **乙酰CoA**       |\n| 抑制: 胰高血糖素  |     | 辅因子: 生物素(VitB₇)     |\n|            |     | **PEP 羧激酶★**        |\n|            |     | 草酰乙酸 → PEP (线粒体/胞浆) |\n\n> 📝 2017N143: 糖异生酶 = PC + PEPCK\n> (别选 PFK-1 和 GK!)","x":75,"y":720,"width":420,"height":505,"color":"4"}
+	],
+	"edges":[
+		{"id":"e_g6p","fromNode":"glc","fromSide":"bottom","toNode":"pair1","toSide":"top","label":"己糖激酶★ →"},
+		{"id":"e_gly","fromNode":"g6p","fromSide":"left","toNode":"glycogen","toSide":"right","label":"糖原合酶/磷酸化酶"},
+		{"id":"e_ppp","fromNode":"g6p","fromSide":"right","toNode":"ppp","toSide":"left","label":"G-6-P 脱氢酶★ →"},
+		{"id":"e_pyr","fromNode":"pair3","fromSide":"bottom","toNode":"pyr","toSide":"top"},
+		{"id":"e_lac","fromNode":"pyr","fromSide":"left","toNode":"lac","toSide":"right","label":"无氧 ↓ · LDH"},
+		{"id":"e_accoa","fromNode":"pyr","fromSide":"right","toNode":"accoa","toSide":"left","label":"有氧 ↓ · PDH复合体★"},
+		{"id":"e_tca","fromNode":"accoa","fromSide":"bottom","toNode":"tca","toSide":"top","label":"TCA 循环"},
+		{"id":"e_oxphos","fromNode":"tca","fromSide":"bottom","toNode":"oxphos","toSide":"top","label":"NADH×3+FADH₂×1 →"},
+		{"id":"e_he","fromNode":"accoa","fromSide":"right","toNode":"he","toSide":"left","label":"高能化合物汇总"},
+		{"id":"e_gn_sub","fromNode":"gn-sub","fromSide":"right","toNode":"pair3","toSide":"left","label":"原料进入糖异生"},
+		{"id":"e_reg","fromNode":"reg-f26dp","fromSide":"right","toNode":"pair2","toSide":"left","label":"F-2,6-DP↓ → PFK-1(−)  FBPase-1(+)"},
+		{"id":"e_pair1_g6p","fromNode":"pair1","fromSide":"bottom","toNode":"g6p","toSide":"top","label":"G → G-6-P ↓"},
+		{"id":"aa6681621dae4143","fromNode":"g6p","fromSide":"bottom","toNode":"pair2","toSide":"top"},
+		{"id":"869021d7e32ec97a","fromNode":"pair2","fromSide":"bottom","toNode":"f16dp","toSide":"top"},
+		{"id":"4d29face954711da","fromNode":"f16dp","fromSide":"bottom","toNode":"pair3","toSide":"top"},
+		{"id":"e_f16dp_rev","fromNode":"f16dp","fromSide":"right","toNode":"g6p","toSide":"right","label":"← FBPase-1★ 异生"},
+		{"id":"e_f16dp_g3p","fromNode":"f16dp","fromSide":"right","toNode":"g3p","toSide":"left","label":"醛缩酶 → DHAP"},
+		{"id":"cea5e892b4e43c9c","fromNode":"g6p","fromSide":"right","toNode":"glc","toSide":"right","label":"G-6-P 酶★（肌肉没有）"}
+	]
+}

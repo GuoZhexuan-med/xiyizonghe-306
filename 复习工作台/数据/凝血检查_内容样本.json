@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-10-19T11:06:46+08:00",
+  "topic": "凝血检查覆盖范围与结果组合",
+  "status": "内容预览，卡片未导入，验收未作答",
+  "entry_questions": [
+    "2015N173",
+    "2016N72"
+  ],
+  "source_sha256": "7a9b30d3908d75e3b17be1431df70a34e69085a1316fb3bfb9229ea60a7e3dfb",
+  "cards": [
+    {
+      "id": "COAG-R1",
+      "kind": "关系卡",
+      "front": "在经典凝血筛查模型中，PT和APTT都需要经过的共同途径包含哪四个主要因子？",
+      "back": "Ⅹ、Ⅴ、Ⅱ、Ⅰ（Ⅰ即纤维蛋白原）。",
+      "reason": "两种检查从不同上游启动，但都要经过共同途径形成纤维蛋白凝块。",
+      "target": "避免把APTT只记成内源途径，漏掉共同途径。",
+      "source": "Merck：Laboratory Tests of Hemostasis by Phase"
+    },
+    {
+      "id": "COAG-R2",
+      "kind": "过程卡",
+      "front": "TT试剂已经加入凝血酶，接下来主要检验哪个转化过程？",
+      "back": "纤维蛋白原 → 纤维蛋白。",
+      "reason": "检测绕过了患者血浆内生成凝血酶的上游过程。",
+      "target": "区分“凝血酶生成”和“纤维蛋白形成”。",
+      "source": "Mayo Clinic Laboratories：TTSC"
+    },
+    {
+      "id": "COAG-R3",
+      "kind": "条件判断卡",
+      "front": "仅因共同途径上游某因子缺陷，PT和APTT延长时，TT是否也必然延长？",
+      "back": "不必然；TT可正常。",
+      "reason": "TT由试剂提供凝血酶；若终末反应正常且无其他干扰，上游缺陷可以被绕过。",
+      "target": "把“共同途径异常”与“全部检查都异常”区分开。",
+      "source": "Merck检查范围；Mayo TT原理"
+    },
+    {
+      "id": "COAG-R4",
+      "kind": "定位卡",
+      "front": "在明显的单一因子缺乏、无药物干扰的典型模式下，Ⅶ因子缺乏主要延长PT还是APTT？",
+      "back": "PT；APTT通常正常。",
+      "reason": "Ⅶ位于外源途径，PT从这条途径启动。",
+      "target": "保留一条清楚的上游分支定位线索。",
+      "source": "ARUP：Prolonged Clotting Time Evaluation"
+    },
+    {
+      "id": "COAG-R5",
+      "kind": "因果卡",
+      "front": "纤维蛋白原明显减少时，为什么“直接加入凝血酶”的TT仍可能延长？",
+      "back": "凝血酶有了，但形成纤维蛋白所需的底物不足。",
+      "reason": "补充反应中的酶，不等于补充底物。",
+      "target": "让纤维蛋白原的检查影响有可回忆的解释。",
+      "source": "Mayo TT原理；Merck低纤维蛋白原检查模式"
+    }
+  ],
+  "assessment_session": "20261019-coagulation-check01",
+  "reference": "讲解/20261019-coagulation-check01-参考.md"
+}
