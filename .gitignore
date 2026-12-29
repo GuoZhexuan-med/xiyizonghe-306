@@ -18,6 +18,7 @@ Anki卡片/
 # Historical archives & backups (kept locally in iCloud only, excluded to avoid polluting AI search)
 99_历史与参考归档/
 _备份_*/
+工具脚本/
 *.bak-*
 wrong_log.db
 
