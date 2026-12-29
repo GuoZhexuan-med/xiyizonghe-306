@@ -25,6 +25,7 @@ rsync -av --delete --prune-empty-dirs \
   --exclude='*.pdf' \
   --exclude='*.PDF' \
   --exclude='*.apkg' \
+  --exclude='99_历史与参考归档/' \
   --exclude='*.bak' \
   --exclude='*.sqlite3-wal' \
   --exclude='*.sqlite3-shm' \

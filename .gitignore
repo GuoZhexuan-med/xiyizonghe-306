@@ -10,6 +10,9 @@ Thumbs.db
 *.PDF
 *.apkg
 
+# Historical archives (kept locally in iCloud only, excluded to avoid polluting AI search)
+99_历史与参考归档/
+
 # SQLite temporary journal files
 *.sqlite3-wal
 *.sqlite3-shm

@@ -9,7 +9,7 @@
 - `真题全景库/`、`模拟卷全景库/`：结构化题库数据（JSON / Markdown）
 - `复习工作台/`、`阶段考试/`、`回做/`、`笔记/`、`词汇表/`：复习记录、错题复盘与刷题数据库
 - `工具脚本/`：笔记清洗与校验脚本
-- `sync_from_obsidian.sh`：单向镜像同步脚本（从本地 iCloud Obsidian 库同步到本仓库并推送，忽略 PDF、Anki `.apkg` 与缓存文件）
+- `sync_from_obsidian.sh`：单向镜像同步脚本（从本地 iCloud Obsidian 库同步到本仓库并推送，忽略 PDF、Anki `.apkg`、`99_历史与参考归档/` 与缓存文件）
 
 ## 日常同步方法
 
