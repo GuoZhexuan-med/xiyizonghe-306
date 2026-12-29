@@ -1,0 +1,249 @@
+{
+  "COPD - 检查(肺功能)": {
+    "original_types": [
+      "数值题"
+    ],
+    "corrected_types": [
+      "数值题",
+      "病例题"
+    ],
+    "reason": "部分example为完整病例描述（咳嗽咳痰活动后喘息查体桶状胸等）要求判读肺功能，属于病例题；另有一些为纯数值标准题，应同时保留数值题和病例题",
+    "confidence": "high"
+  },
+  "肺炎 - 检查(X线)": {
+    "original_types": [
+      "治疗题"
+    ],
+    "corrected_types": [
+      "病例题",
+      "检查题"
+    ],
+    "reason": "example为完整病例（乏力咽痛咳嗽发热2周+查体+胸部X线双下肺小片状浸润影），要求分析X线检查结果辅助诊断，属于病例题兼检查题，非治疗题",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 检查方法": {
+    "original_types": [
+      "数值题",
+      "治疗题"
+    ],
+    "corrected_types": [
+      "检查题"
+    ],
+    "reason": "所有example均为肾脏疾病中询问'最有帮助的检查'或'最有价值的检查'，皆属检查方法选择，无数值内容也无治疗内容",
+    "confidence": "high"
+  },
+  "尿路感染 - 临床表现": {
+    "original_types": [
+      "治疗题"
+    ],
+    "corrected_types": [
+      "病例题"
+    ],
+    "reason": "example询问无症状细菌尿患者中哪些人群无需治疗，是基于临床类型（病例特征）的管理决策，属于病例题而非纯治疗题",
+    "confidence": "medium"
+  },
+  "原醛 - 检查方法": {
+    "original_types": [
+      "数值题"
+    ],
+    "corrected_types": [
+      "检查题"
+    ],
+    "reason": "example询问确诊原发性醛固酮增多症最有价值的实验室检查，属于检查方法选择，无具体数值考点",
+    "confidence": "high"
+  },
+  "中毒 - 临床表现": {
+    "original_types": [
+      "治疗题"
+    ],
+    "corrected_types": [
+      "病例题"
+    ],
+    "reason": "examples询问有机磷中毒毒蕈碱样症状、硝基苯中毒临床表现等，均为中毒临床表现或治疗后的症状改善，属于病例题/临床表现题",
+    "confidence": "high"
+  },
+  "冠心病 - 检查(CT)": {
+    "original_types": [
+      "治疗题"
+    ],
+    "corrected_types": [
+      "检查题",
+      "病例题"
+    ],
+    "reason": "example为病例描述（胸闷咽部发紧高血压吸烟史）后询问最能反映急性心肌缺血的辅助检查，属于检查题兼病例题，非治疗题",
+    "confidence": "high"
+  },
+  "细胞信号转导 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "examples询问可作用于酶联型受体/激活酪氨酸激酶受体完成信号转导的配体，属于信号通路机制，无病例描述",
+    "confidence": "high"
+  },
+  "细胞信号转导 - 药物(干扰素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问属于酶偶联受体的配体，属受体信号转导机制，无病例描述",
+    "confidence": "high"
+  },
+  "生理性止血 - 药物(肝素)": {
+    "original_types": [
+      "机制题"
+    ],
+    "corrected_types": [
+      "机制题",
+      "治疗题"
+    ],
+    "reason": "example询问肝素抗凝血机制（机制题正确保留），但知识点涉及药物（肝素）抗凝治疗相关内容，应补充治疗题标签",
+    "confidence": "medium"
+  },
+  "生理性止血 - 药物(华法林)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问体内和体外均可用于抗凝血的物质，为药理学机制/分类题，无病例描述，应为机制题",
+    "confidence": "high"
+  },
+  "心血管调节 - 药物(美托洛尔)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问属于血管紧张素II受体拮抗剂/ACE抑制剂的是哪些，为药物分类与药理机制题，无病例描述",
+    "confidence": "high"
+  },
+  "能量代谢和体温 - 药物(糖皮质激素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问能促使机体产热活动明显增强的体液因子，为产热调节机制题，无病例描述",
+    "confidence": "high"
+  },
+  "能量代谢和体温 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问参与人体产热活动调节的内分泌激素，为能量代谢生理机制题，无病例描述",
+    "confidence": "high"
+  },
+  "递质和受体 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问交感神经系统兴奋时引起的生理效应，为自主神经递质受体机制题，无病例描述",
+    "confidence": "high"
+  },
+  "递质和受体 - 药物(阿托品)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问使用阿托品后可出现的生理变化+自主神经系统结构模式图，为药理生理机制题，非病例题",
+    "confidence": "high"
+  },
+  "听觉 - 药物(呋塞米)": {
+    "original_types": [
+      "机制题"
+    ],
+    "corrected_types": [
+      "治疗题"
+    ],
+    "reason": "example询问长期大剂量使用呋塞米引起感音性耳聋的原因，本质为药物不良反应机制；虽涉及机制但知识点主体为药物（呋塞米）相关内容，归为治疗题更合适",
+    "confidence": "low"
+  },
+  "神经系统调控躯体运动 - 临床表现": {
+    "original_types": [
+      "治疗题"
+    ],
+    "corrected_types": [
+      "病例题",
+      "机制题"
+    ],
+    "reason": "examples询问左旋多巴不能缓解的帕金森症状/可改善症状的药物，涉及临床表现与药理机制，应为病例题兼机制题；虽含药物名但非纯治疗题",
+    "confidence": "medium"
+  },
+  "内分泌概述 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问胰岛素抑制胰高血糖素分泌/血管升压素促进水重吸收属于何种调节方式，为内分泌调节机制题，无病例描述",
+    "confidence": "high"
+  },
+  "生长激素 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "examples询问GH通过IGF-1间接促进生长发育/胰岛素样生长因子-1升高的疾病等，均为内分泌生理机制题，无病例描述",
+    "confidence": "high"
+  },
+  "甲状腺激素 - 药物(胰岛素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问胚胎期对脑发育最重要的激素，为甲状腺激素生理功能机制题，无病例描述",
+    "confidence": "high"
+  },
+  "甲状腺激素 - 药物(糖皮质激素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "example询问分泌正常时促合成代谢、过多时促分解代谢的激素，为激素代谢效应机制题，无病例描述",
+    "confidence": "high"
+  },
+  "胰岛素和胰高血糖素 - 药物(胰岛素)": {
+    "original_types": [
+      "机制题"
+    ],
+    "corrected_types": [
+      "机制题",
+      "治疗题"
+    ],
+    "reason": "examples询问通过旁分泌抑制胰岛素分泌/口服vs静脉葡萄糖刺激胰岛素分泌差异等，均为生理机制题（机制题保留正确）；知识点涉及药物（胰岛素），补充治疗题",
+    "confidence": "low"
+  },
+  "糖皮质激素 - 药物(糖皮质激素)": {
+    "original_types": [
+      "病例题"
+    ],
+    "corrected_types": [
+      "机制题"
+    ],
+    "reason": "examples询问去甲肾上腺素缩血管效应的允许作用激素/糖皮质激素过多引起的效应，为激素生理机制题，无病例描述",
+    "confidence": "high"
+  }
+}

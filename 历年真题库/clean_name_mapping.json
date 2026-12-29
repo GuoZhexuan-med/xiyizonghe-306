@@ -1,0 +1,1127 @@
+{
+  "COPD - 男性岁反复咳嗽咳痰喘息年活动后": {
+    "clean_name": "COPD",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "中毒 - 女性岁误服有机磷农药后半小时家": {
+    "clean_name": "中毒",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 女性岁周前上感发热咽痛周来乏力": {
+    "clean_name": "原发性肾小球疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 女性岁周前颜面水肿晨起明显尿量": {
+    "clean_name": "原发性肾小球疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 男性岁尿呈洗肉水样周每日尿量约": {
+    "clean_name": "原发性肾小球疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "心包疾病 - 男性岁两个月来渐进性乏力活动后": {
+    "clean_name": "心包疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "心包疾病 - 男性岁年来进行性加重劳累后心悸": {
+    "clean_name": "心包疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "心律失常 - 女性岁半年来稍活动后心悸、气短": {
+    "clean_name": "心律失常",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "心肌疾病 - 男性岁三个月前出现活动后胸闷、": {
+    "clean_name": "心肌疾病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "急性肺血栓栓塞症 - 男性岁小时前在举起杠铃时突发左": {
+    "clean_name": "急性肺血栓栓塞症",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "收缩性心衰 - 男性岁个月来自觉乏力个月来出现": {
+    "clean_name": "收缩性心衰",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "肝性脑病 - 男性岁肝硬化病史年呕血、黑便天": {
+    "clean_name": "肝性脑病",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "肝硬化 - 男性岁小时前参加婚宴后感上腹不": {
+    "clean_name": "肝硬化",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "肺炎 - 男性岁两天来上腹疼痛天来发热体": {
+    "clean_name": "肺炎",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "肺癌 - 男性岁胸部X线片显示右肺上叶肺": {
+    "clean_name": "肺癌",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "尿路感染 - 女性岁天来突然出现发热伴尿频、": {
+    "clean_name": "尿路感染",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 生理(女性岁下楼梯时不慎摔倒致股骨颈)": {
+    "clean_name": "局部血液循环障碍",
+    "issue_type": "类型2: 含题干残片",
+    "confidence": "high"
+  },
+  "ARDS - 以下选项中诊断的必要条件是": {
+    "clean_name": "ARDS - 诊断标准",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "ARDS - 急性呼吸窘迫综合征的常见危险因": {
+    "clean_name": "ARDS - 危险因素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "ARDS - 机械通气的治疗原则有": {
+    "clean_name": "ARDS - 机械通气原则",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "COPD - 机制(的最主要的机制是患者出现低)": {
+    "clean_name": "COPD - 低氧机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "COPD - 气功能障碍的标准": {
+    "clean_name": "COPD - 通气功能障碍标准",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "medium"
+  },
+  "Graves病 - 机制(mg每日次治疗周后门诊复查)": {
+    "clean_name": "Graves病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "Graves病 - 病活动期的指标有": {
+    "clean_name": "Graves病 - 活动期指标",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "SLE - 代表系统性红斑狼疮疾病活动性的": {
+    "clean_name": "SLE - 疾病活动性指标",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "SLE - 以下选项中抗ENA抗体谱不包括": {
+    "clean_name": "SLE - 抗ENA抗体谱",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "SLE - 机制(与系统性红斑狼疮的发病无关的原)": {
+    "clean_name": "SLE - 发病机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 下列有机磷杀虫药口服时可用%碳": {
+    "clean_name": "中毒 - 有机磷洗胃",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 下列疾病中最可能先出现意识障碍": {
+    "clean_name": "中毒 - 意识障碍鉴别",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 亚硝酸盐引起的皮肤改变是A四氯": {
+    "clean_name": "中毒 - 亚硝酸盐皮肤改变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 亚硝酸盐引起高铁血红蛋白血症的": {
+    "clean_name": "中毒 - 亚硝酸盐高铁血红蛋白血症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 有机磷患者呼吸气味常是C氰化物": {
+    "clean_name": "中毒 - 有机磷呼吸气味",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "中毒 - 用血液透析治疗有效的有": {
+    "clean_name": "中毒 - 血液透析指征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "乳腺疾病 - 鉴别(乳腺浸润癌vs乳腺硬化性腺)": {
+    "clean_name": "乳腺疾病 - 鉴别(乳腺浸润癌vs乳腺硬化性腺病)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - HIV感染的主要细胞是": {
+    "clean_name": "免疫性疾病 - HIV感染细胞",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - HIV病毒可以感染的人体细胞有": {
+    "clean_name": "免疫性疾病 - HIV感染细胞类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 以下关于艾滋病的叙述中正确的有": {
+    "clean_name": "免疫性疾病 - 艾滋病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 以下淋巴细胞中与急性细胞型排斥": {
+    "clean_name": "免疫性疾病 - 急性细胞型排斥反应",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 以下选项中类风湿关节炎的滑膜改": {
+    "clean_name": "免疫性疾病 - 类风湿关节炎滑膜改变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 引起系统性红斑狼疮的超敏反应类": {
+    "clean_name": "免疫性疾病 - SLE超敏反应类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 引起系统性红斑狼疮组织损害的物": {
+    "clean_name": "免疫性疾病 - SLE组织损害物质",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 类风湿小结中央的坏死类型是": {
+    "clean_name": "免疫性疾病 - 类风湿小结坏死类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "免疫性疾病 - 系统性红斑狼疮所致的疣状心内膜": {
+    "clean_name": "免疫性疾病 - SLE疣状心内膜炎",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它传染病 - 以肉芽肿为基本病变的疾病有": {
+    "clean_name": "其它传染病 - 肉芽肿病变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它传染病 - 在血吸虫病中给病人造成最大危害": {
+    "clean_name": "其它传染病 - 血吸虫危害",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它传染病 - 构成伤寒肉芽肿的主要是构成梅毒": {
+    "clean_name": "其它传染病 - 肉芽肿构成",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它感觉 - 人体进行加速度运动时出现眼震颤": {
+    "clean_name": "其它感觉 - 加速度眼震颤",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "medium"
+  },
+  "其它感觉 - 生理(传导慢痛的外周神经纤维是)": {
+    "clean_name": "其它感觉 - 传导慢痛纤维",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它感觉 - 生理(刺激动物右侧坐骨神经在大脑皮层)": {
+    "clean_name": "其它感觉",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它感觉 - 生理(在感觉通路中能增强感觉系统分辨)": {
+    "clean_name": "其它感觉 - 感觉系统分辨率",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "其它感觉 - 痛觉感受器所具有的生理特性包括": {
+    "clean_name": "其它感觉 - 痛觉感受器特性",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌概述 - 缩宫素分泌调节的形式是甲状旁腺": {
+    "clean_name": "内分泌概述 - 缩宫素分泌调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌概述 - 腺垂体分泌的激素有": {
+    "clean_name": "内分泌概述 - 腺垂体激素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌系统疾病 - 有低钙血症表现的甲状腺癌是": {
+    "clean_name": "内分泌系统疾病 - 低钙血症甲状腺癌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌系统疾病 - 甲状腺最常见的恶性肿瘤是": {
+    "clean_name": "内分泌系统疾病 - 甲状腺常见恶性肿瘤",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌系统疾病 - 细胞核形态诊断的甲状腺癌是": {
+    "clean_name": "内分泌系统疾病 - 甲状腺癌核形态诊断",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "内分泌系统疾病 - 间质内常有淀粉样物质沉着的甲状": {
+    "clean_name": "内分泌系统疾病 - 淀粉样物质甲状腺癌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "再生障碍性贫血 - 血血象的诊断标准": {
+    "clean_name": "再生障碍性贫血 - 血象诊断标准",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "冠心病 - A.溶栓治疗B.介入取栓": {
+    "clean_name": "冠心病 - 治疗",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "冠心病 - 因胸痛小时诊断急性前壁心肌": {
+    "clean_name": "冠心病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "冠心病 - 机制(高心肌梗死治疗时不宜采用溶)": {
+    "clean_name": "冠心病 - 溶栓禁忌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "冠心病 - 鉴别(急性心肌梗死vs主动脉夹层有)": {
+    "clean_name": "冠心病 - 鉴别(急性心肌梗死vs主动脉夹层)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "出血性疾病 - 机制(×/L临床诊断为特发性血小)": {
+    "clean_name": "出血性疾病 - 血小板减少诊断",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "出血性疾病 - 机制(可引起APTT延长而TT正常的)": {
+    "clean_name": "出血性疾病 - APTT延长鉴别",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "出血性疾病 - 机制(局部有压痛检查示APTT延)": {
+    "clean_name": "出血性疾病 - APTT延长",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "出血性疾病 - 机制(血最可能的机制是)": {
+    "clean_name": "出血性疾病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性干燥综合征 - 机制(者最可能的诊断是.最有诊断)": {
+    "clean_name": "原发性干燥综合征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 尿最常见的病因是": {
+    "clean_name": "原发性肾小球疾病 - 血尿病因",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 慢性肾盂肾炎的炎症性质是": {
+    "clean_name": "原发性肾小球疾病 - 肾盂肾炎炎症性质",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 新月体性肾炎中细胞性新月体病变": {
+    "clean_name": "原发性肾小球疾病 - 新月体病变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 者发生血栓并发症最常见的部": {
+    "clean_name": "原发性肾小球疾病 - 血栓并发症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 生理(电镜下驼峰状沉积物位于肾小球毛)": {
+    "clean_name": "原发性肾小球疾病 - 驼峰状沉积物",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 机制(水肿的主要机制是NX肾病综)": {
+    "clean_name": "原发性肾小球疾病 - 水肿机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "原发性肾小球疾病 - 肾细胞癌最常见的组织学类型为": {
+    "clean_name": "原发性肾小球疾病 - 肾细胞癌组织学类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "听觉 - 下列结构中受损后可产生传导性耳": {
+    "clean_name": "听觉 - 传导性耳聋",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "听觉 - 以下结构中受损后可产生感音性耳": {
+    "clean_name": "听觉 - 感音性耳聋",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "听觉 - 在平衡鼓膜内外两侧压力中具有重": {
+    "clean_name": "听觉 - 鼓膜压力平衡",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "听觉 - 声波由鼓膜经听骨链传向卵圆窗时": {
+    "clean_name": "听觉 - 听骨链传声",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "medium"
+  },
+  "听觉 - 骨传导的结构包括": {
+    "clean_name": "听觉 - 骨传导结构",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "听觉 - 机制(临床上长期大剂量使用呋塞米引起)": {
+    "clean_name": "听觉 - 呋塞米耳毒性",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "呼吸调节 - 以下关于刺激呼吸运动的叙述中正": {
+    "clean_name": "呼吸调节 - 呼吸运动刺激",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "呼吸调节 - 在给肺心病患者应用氧疗时宜给予": {
+    "clean_name": "呼吸调节 - 肺心病氧疗",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "呼吸调节 - 机制(的异常主要表现为缺氧与其发)": {
+    "clean_name": "呼吸调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "呼吸调节 - 生理(切断家兔双侧颈迷走神经后其呼吸)": {
+    "clean_name": "呼吸调节 - 迷走神经与呼吸",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "呼吸调节 - 颈动脉体和主动脉体的血液供应非": {
+    "clean_name": "呼吸调节 - 颈动脉体血液供应",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "嗜铬细胞瘤 - 关于临床特点的叙述错误的是": {
+    "clean_name": "嗜铬细胞瘤 - 临床特点",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 下列关于肾近端小管重吸收-的叙": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 肾近端小管重吸收",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 以下关于肾脏分泌和的描述中正确": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 肾脏分泌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 在尿液的浓缩、稀释调控中起到关": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 尿液浓缩稀释调控",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 在肾小管髓袢升支粗段使小管液呈": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 髓袢升支粗段",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 机制(大量出汗时尿量变少的主要原因是)": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 大量出汗尿量减少",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 机制(静脉推注少量高浓度葡萄糖时出现)": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 高浓度葡萄糖利尿",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 肾脏直小血管的功能是": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 肾脏直小血管功能",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 肾脏对尿液浓缩和稀释、实现机体": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 尿液浓缩稀释功能",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 肾脏对尿液进行浓缩所需要的条件": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 尿液浓缩条件",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "小管重吸收和分泌、尿浓缩稀释、调节 - 肾重吸收葡萄糖的主要部位是尿素": {
+    "clean_name": "小管重吸收和分泌、尿浓缩稀释、调节 - 葡萄糖重吸收",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "尿路感染 - 性肾盂肾炎诊断的有": {
+    "clean_name": "尿路感染 - 肾盂肾炎诊断",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "尿路感染 - 肠埃希菌经治疗后尿菌转阴随": {
+    "clean_name": "尿路感染 - 尿菌转阴",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 机制(A.空气栓塞B.氮气栓塞C.脂)": {
+    "clean_name": "局部血液循环障碍 - 栓塞类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 机制(A.血栓栓塞B.空气栓塞C.脂)": {
+    "clean_name": "局部血液循环障碍 - 栓塞类型",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 生理(A.肺动脉脂肪栓塞B.肺动脉血)": {
+    "clean_name": "局部血液循环障碍",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 急性风湿性心内膜炎二尖瓣上的血": {
+    "clean_name": "局部血液循环障碍 - 风湿性心内膜炎血栓",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 慢性肺淤血时肺泡腔中的心衰细胞": {
+    "clean_name": "局部血液循环障碍 - 心衰细胞",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "局部血液循环障碍 - 除了贫血性梗死形成所需条件外出": {
+    "clean_name": "局部血液循环障碍 - 出血性梗死条件",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "微循环和冠脉循环 - 机制(发生右心衰竭时引起水肿的主要原)": {
+    "clean_name": "微循环和冠脉循环 - 右心衰水肿机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "微循环和冠脉循环 - 机制(水肿的主要机制肾病综合征发)": {
+    "clean_name": "微循环和冠脉循环",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心包疾病 - 机制(者最可能的诊断是.导致目前)": {
+    "clean_name": "心包疾病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心包疾病 - 鉴别(胸膜摩擦音vs心包摩擦音最)": {
+    "clean_name": "心包疾病 - 鉴别(胸膜摩擦音vs心包摩擦音)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心律失常 - 机制(患者最佳的治疗措施是N-A)": {
+    "clean_name": "心律失常 - 治疗措施",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心律失常 - 电图并做出诊断请判读下列心": {
+    "clean_name": "心律失常 - 心电图判读",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心瓣膜病 - 生理(能不全临床表现的心脏瓣膜病)": {
+    "clean_name": "心瓣膜病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心瓣膜病 - 关于主动脉瓣关闭不全听诊的特点": {
+    "clean_name": "心瓣膜病 - 主动脉瓣关闭不全听诊",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心瓣膜病 - 关于典型二尖瓣狭窄心尖部舒张期": {
+    "clean_name": "心瓣膜病 - 二尖瓣狭窄舒张期杂音",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心瓣膜病 - 可能在心尖部听到舒张期隆隆样杂": {
+    "clean_name": "心瓣膜病 - 舒张期隆隆样杂音",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心瓣膜病 - 最容易并发感染性心内膜炎的瓣膜": {
+    "clean_name": "心瓣膜病 - 感染性心内膜炎瓣膜",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心肌电活动和特性 - 机制(窦房结能成为心脏正常起搏点的原)": {
+    "clean_name": "心肌电活动和特性 - 窦房结起搏机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心肌疾病 - 可引起心肌坏死的病变有A.病毒": {
+    "clean_name": "心肌疾病 - 心肌坏死病因",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心肌疾病 - 鉴别(别急性心肌炎vs扩张型心肌病)": {
+    "clean_name": "心肌疾病 - 鉴别(急性心肌炎vs扩张型心肌病)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心脏泵血 - 机制(rling机制代偿搏出量相)": {
+    "clean_name": "心脏泵血 - Starling机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心血管调节 - 机制(升高血压的机制下列描述中错)": {
+    "clean_name": "心血管调节 - 升压机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "心血管调节 - 机制(调节的主要机制是)": {
+    "clean_name": "心血管调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "急性肺血栓栓塞症 - 病最常见的病因是上述疾病中": {
+    "clean_name": "急性肺血栓栓塞症 - 病因",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "感染性心内膜炎 - 风湿性心脏瓣膜病并发亚急性的主": {
+    "clean_name": "感染性心内膜炎",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 - 消化性溃疡发生游离性穿孔的常见": {
+    "clean_name": "慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病 - 消化性溃疡穿孔",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "慢支炎、肺气肿、肺心病 - 变化的主要指标是": {
+    "clean_name": "慢支炎、肺气肿、肺心病 - 主要指标",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "慢支炎、肺气肿、肺心病 - 在慢性支气管炎中常见的病变有": {
+    "clean_name": "慢支炎、肺气肿、肺心病 - 慢性支气管炎病变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "损伤的修复 - 烂性胃炎经治疗痊愈后原胃黏": {
+    "clean_name": "损伤的修复 - 胃炎修复",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "支扩 - 导致支气管扩张症的主要病变基础": {
+    "clean_name": "支扩 - 病变基础",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "支气管哮喘 - 机制(联·的鉴别诊断跨章节和学科)": {
+    "clean_name": "支气管哮喘",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "收缩性心衰 - 55": {
+    "clean_name": "收缩性心衰",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "收缩性心衰 - A.替格瑞洛B.伊伐布雷定C.": {
+    "clean_name": "收缩性心衰",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "收缩性心衰 - 以下临床中常见出现脉压减少的病": {
+    "clean_name": "收缩性心衰 - 脉压减少",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "收缩性心衰 - 生理(慢性心力衰竭应用β受体拮抗剂的)": {
+    "clean_name": "收缩性心衰 - β受体拮抗剂",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "泌尿概述 - 机制(定的肾功能指标有)": {
+    "clean_name": "泌尿概述 - 肾功能指标",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "溶血性贫血 - 首选脾切除治疗且疗效最佳的": {
+    "clean_name": "溶血性贫血 - 脾切除适应症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - A.Aschoff细胞B.心衰": {
+    "clean_name": "炎症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - A.中性粒细胞B.浆细胞C.淋": {
+    "clean_name": "炎症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - A.巨噬细胞B.淋巴细胞C.中": {
+    "clean_name": "炎症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - A.纤维素性B.化脓性C.增生": {
+    "clean_name": "炎症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - 以下肉芽肿中常见有Langha": {
+    "clean_name": "炎症 - 朗汉斯巨细胞",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - 机制(增加的主要机制是)": {
+    "clean_name": "炎症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症 - 细胞自血管内游出后在组织内做定": {
+    "clean_name": "炎症 - 白细胞游出",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症性肠病 - 性结肠炎的并发症可有": {
+    "clean_name": "炎症性肠病 - 结肠炎并发症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "炎症性肠病 - 者最常见的并发症是A暴发型": {
+    "clean_name": "炎症性肠病 - 并发症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 下列关于睾酮对下丘脑-腺垂体反": {
+    "clean_name": "生殖 - 睾酮反馈调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 女性月经周期中出现两次分泌高峰": {
+    "clean_name": "生殖 - 月经周期分泌高峰",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 妊娠期妇女由胎盘合成和分泌的主": {
+    "clean_name": "生殖 - 胎盘激素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 机制(在月经周期的卵泡期唯有一个卵泡)": {
+    "clean_name": "生殖 - 卵泡发育机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 生理(在月经周期的卵泡期唯有一个卵泡)": {
+    "clean_name": "生殖 - 卵泡发育",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 睾酮的生理功能有A.可促进血低": {
+    "clean_name": "生殖 - 睾酮生理功能",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 育龄期女性子宫内膜周期性变化的": {
+    "clean_name": "生殖 - 子宫内膜周期性变化",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生殖 - 育龄期妇女在结扎输卵管后的系统": {
+    "clean_name": "生殖 - 输卵管结扎",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "生长激素 - 以下关于对物质代谢的调节作用的": {
+    "clean_name": "生长激素 - 物质代谢调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "甲状腺激素 - 不会出现的表现是NA导致分": {
+    "clean_name": "甲状腺激素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "甲状腺激素 - 的化学本质是": {
+    "clean_name": "甲状腺激素 - 化学本质",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖尿病 - 机制(U皮下注射治疗血糖监测显示)": {
+    "clean_name": "糖尿病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖尿病 - 机制(路遇一中年患者意识不清大声呼唤)": {
+    "clean_name": "糖尿病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖尿病 - 鉴别(病酮症酸中毒vs高渗高血糖综)": {
+    "clean_name": "糖尿病 - 鉴别(酮症酸中毒vs高渗高血糖综合征)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖尿病 - 以下关于视网膜病变的描述中不正": {
+    "clean_name": "糖尿病 - 视网膜病变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖尿病 - 经肾脏排泄最少可在轻中度肾功能": {
+    "clean_name": "糖尿病 - 肾脏排泄药物",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖皮质激素 - Cushing综合征患者循环血": {
+    "clean_name": "糖皮质激素 - Cushing综合征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖皮质激素 - 机制(实验切除双侧肾上腺的动物很快死)": {
+    "clean_name": "糖皮质激素 - 肾上腺切除效应",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "糖皮质激素 - 机制(长期大剂量服用皮质醇类激素的患)": {
+    "clean_name": "糖皮质激素 - 皮质醇副作用",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "细胞信号转导 - 生理(具有酶催化活性的受体有A.G蛋)": {
+    "clean_name": "细胞信号转导 - 酶催化活性受体",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "细胞信号转导 - 生理(参与受体型TPK-RAS-MA)": {
+    "clean_name": "细胞信号转导 - TPK-RAS-MAPK通路",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "绪论 - 在人体的自动控制系统中由受控部": {
+    "clean_name": "绪论 - 自动控制系统",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "缺铁性贫血（含贫血概述） - 机制(年门诊就诊诊断为”缺铁性贫)": {
+    "clean_name": "缺铁性贫血（含贫血概述）",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺癌 - 老年男性吸烟患者易发生的A女性": {
+    "clean_name": "肺癌 - 吸烟与肺癌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾小球滤过 - 下列能使率增高的因素是": {
+    "clean_name": "肾小球滤过 - 滤过率增高因素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾小球滤过 - 可以减少率的疾病有": {
+    "clean_name": "肾小球滤过 - 滤过率减少疾病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾小球滤过 - 可导致增加的因素是": {
+    "clean_name": "肾小球滤过 - 滤过增加因素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾小球滤过 - 经实验发现较难通过膜的物质是": {
+    "clean_name": "肾小球滤过 - 滤过膜屏障",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾小球滤过 - 机制(输尿管结石时尿量减少的原因是大)": {
+    "clean_name": "肾小球滤过 - 输尿管结石尿量减少",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾衰竭 - 症急性透析治疗的方法有": {
+    "clean_name": "肾衰竭 - 急性透析指征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肾衰竭 - 要紧急透析治疗的有": {
+    "clean_name": "肾衰竭 - 紧急透析指征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胃炎(含胃酸小结和Hp小结) - 机制(的最主要的机制是)": {
+    "clean_name": "胃炎(含胃酸小结和Hp小结)",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胃炎(含胃酸小结和Hp小结) - 机制(细胞贫血的机制是)": {
+    "clean_name": "胃炎(含胃酸小结和Hp小结) - 贫血机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胃炎(含胃酸小结和Hp小结) - 炎最主要的病因是": {
+    "clean_name": "胃炎(含胃酸小结和Hp小结) - 胃炎病因",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胃炎(含胃酸小结和Hp小结) - 炎最常见的病因是": {
+    "clean_name": "胃炎(含胃酸小结和Hp小结) - 胃炎常见病因",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胰腺炎 - 急性手术适应症为": {
+    "clean_name": "胰腺炎 - 手术适应症",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胰腺炎 - 粉酶检验值诊断急性的意义正": {
+    "clean_name": "胰腺炎 - 淀粉酶诊断",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "胰腺炎 - 诊断腹腔间隔室综": {
+    "clean_name": "胰腺炎 - 腹腔间隔室综合征",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺动脉高压 - 机制(生最重要的机制是)": {
+    "clean_name": "肺动脉高压",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺动脉高压 - 生理(部感染住院治疗天来发热咳喘)": {
+    "clean_name": "肺动脉高压",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺动脉高压 - 竭最重要的治疗是": {
+    "clean_name": "肺动脉高压 - 治疗",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺换气和气体运输 - CO在肺部排出比率最高的血液运": {
+    "clean_name": "肺换气和气体运输 - CO排出",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺换气和气体运输 - 肺泡内向肺毛细血管扩散肺毛细血": {
+    "clean_name": "肺换气和气体运输 - 气体扩散",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肺通气 - 疾病中主要表现为呼气性呼吸": {
+    "clean_name": "肺通气 - 呼气性呼吸困难",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "视觉 - 机制(因眼外肌瘫痪或眼球内肿瘤压迫等)": {
+    "clean_name": "视觉 - 复视机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 关于化生的说法错误的是A.由成": {
+    "clean_name": "适应和损伤 - 化生",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 在巨噬细胞内形成的色素是A.脂": {
+    "clean_name": "适应和损伤 - 巨噬细胞色素",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 生理(属于内分泌性萎缩的有A.老年女)": {
+    "clean_name": "适应和损伤 - 内分泌性萎缩",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 瘢痕组织容易发生的变性是高血压": {
+    "clean_name": "适应和损伤 - 瘢痕变性",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 纤维素渗出后可形成的病变是血管": {
+    "clean_name": "适应和损伤 - 纤维素渗出",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 肝细胞气球样变是原发性高血压细": {
+    "clean_name": "适应和损伤 - 肝细胞气球样变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 酒精中毒肝细胞内出现马洛里小体": {
+    "clean_name": "适应和损伤 - 马洛里小体",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "适应和损伤 - 阑尾切除术后切口处有肠内容物流": {
+    "clean_name": "适应和损伤 - 切口愈合",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "通气功能的评价 - 基本不变余气量增多基本不变余气": {
+    "clean_name": "通气功能的评价",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "通气功能的评价 - 突然加快呼吸频率潮气量不变动脉": {
+    "clean_name": "通气功能的评价 - 呼吸频率改变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "通气功能的评价 - 能使功能余气量增多的呼吸系统疾": {
+    "clean_name": "通气功能的评价 - 功能余气量增多",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "间质性肺疾病 - RCT典型表现是": {
+    "clean_name": "间质性肺疾病 - RCT典型表现",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "间质性肺疾病 - 月最可能的诊断是": {
+    "clean_name": "间质性肺疾病",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "间质性肺疾病 - 结节病患者支气管肺泡灌洗液的特": {
+    "clean_name": "间质性肺疾病 - BALF特点",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "间质性肺疾病 - 能的肺功能指标改变是": {
+    "clean_name": "间质性肺疾病 - 肺功能改变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "风湿病 - 在风湿热病变中可出现Ascho": {
+    "clean_name": "风湿病 - Aschoff细胞",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "风湿系统总论 - 以下治疗风湿病的非甾": {
+    "clean_name": "风湿系统总论 - 非甾体抗炎药",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "钙调节激素 - -二羟维生素对钙和磷调节的影响": {
+    "clean_name": "钙调节激素 - 二羟维生素D钙磷调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "高血压 - 下关于急症治疗原则的说法中": {
+    "clean_name": "高血压 - 急症治疗原则",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "高血压 - 病常见的血管病变是心肌梗死常见": {
+    "clean_name": "高血压 - 血管病变",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "高血压 - 症与亚急症的标准": {
+    "clean_name": "高血压 - 急症与亚急症标准",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "血型 - ABO中O型血红细胞表面具有的": {
+    "clean_name": "血型 - O型血抗原",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内吸收 - 以下关于肠吸收脂肪说法中正确的": {
+    "clean_name": "肠内吸收 - 脂肪吸收",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内吸收 - 对钙吸收有阻碍作用的是对铁吸收": {
+    "clean_name": "肠内吸收 - 钙铁吸收",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内消化 - 主要促进胰酶分泌而水和分泌量较": {
+    "clean_name": "肠内消化 - 胰酶分泌",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内消化 - 促进胰腺分泌消化酶最主要的胃肠": {
+    "clean_name": "肠内消化 - 胰腺分泌调节",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内消化 - 机制(的主要作用机制是)": {
+    "clean_name": "肠内消化",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "肠内消化 - 胆石症病人切除胆囊后最可能发生": {
+    "clean_name": "肠内消化 - 胆囊切除后消化",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "病毒性肝炎 - 急性重型肝炎中残留有少量肝细胞": {
+    "clean_name": "病毒性肝炎 - 急性重型肝炎",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "能量代谢和体温 - 测得某人在基础状态下的耗氧量为": {
+    "clean_name": "能量代谢和体温 - 基础代谢率",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "能量代谢和体温 - 测得某受试者体表面积为.m在基": {
+    "clean_name": "能量代谢和体温",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "突触传递、中枢抑制和易化 - 机制(用新斯的明治疗重症肌无力的)": {
+    "clean_name": "突触传递、中枢抑制和易化 - 新斯的明机制",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "突触传递、中枢抑制和易化 - 机制(骼肌的作用机制是NA伸肌肌)": {
+    "clean_name": "突触传递、中枢抑制和易化",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "突触传递、中枢抑制和易化 - 生理(骼肌的作用机制是NA伸肌肌)": {
+    "clean_name": "突触传递、中枢抑制和易化",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "血液特性 - 机制(因体内缺乏维生素而导致巨幼细胞)": {
+    "clean_name": "血液特性 - 维生素缺乏贫血",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  },
+  "血液特性 - 生理(因体内缺乏维生素而导致巨幼细胞)": {
+    "clean_name": "血液特性 - 维生素缺乏贫血",
+    "issue_type": "类型1: 题干截断",
+    "confidence": "high"
+  }
+}

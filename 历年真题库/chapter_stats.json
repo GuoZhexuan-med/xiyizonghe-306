@@ -1,0 +1,1520 @@
+{
+  "database_version": "2.0-surgery",
+  "generated_at": "2026-10-15T23:17:38.787790+08:00",
+  "source_files": [],
+  "record_count": 189,
+  "data": {
+    "综合/综合": {
+      "subject": "综合",
+      "total_questions": 2025,
+      "unique_years": 0,
+      "topics": [
+        "综合"
+      ]
+    },
+    "生理学/生理学": {
+      "subject": "生理学",
+      "total_questions": 181,
+      "unique_years": 0,
+      "topics": [
+        "生理学"
+      ]
+    },
+    "生物化学/生物化学": {
+      "subject": "生物化学",
+      "total_questions": 170,
+      "unique_years": 0,
+      "topics": [
+        "生物化学"
+      ]
+    },
+    "病理学/病理学": {
+      "subject": "病理学",
+      "total_questions": 164,
+      "unique_years": 0,
+      "topics": [
+        "病理学"
+      ]
+    },
+    "内科学/内科学": {
+      "subject": "内科学",
+      "total_questions": 352,
+      "unique_years": 0,
+      "topics": [
+        "内科学"
+      ]
+    },
+    "生理学/跨膜转运": {
+      "subject": "生理学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "跨膜转运"
+      ]
+    },
+    "生理学/骨骼肌收缩": {
+      "subject": "生理学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "骨骼肌收缩"
+      ]
+    },
+    "生理学/血液特性": {
+      "subject": "生理学",
+      "total_questions": 23,
+      "unique_years": 0,
+      "topics": [
+        "血液特性"
+      ]
+    },
+    "生理学/心脏泵血": {
+      "subject": "生理学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "心脏泵血"
+      ]
+    },
+    "生理学/肺换气和气体运输": {
+      "subject": "生理学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "肺换气和气体运输"
+      ]
+    },
+    "生理学/胃内消化": {
+      "subject": "生理学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "胃内消化"
+      ]
+    },
+    "生理学/血型": {
+      "subject": "生理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "血型"
+      ]
+    },
+    "生理学/小管重吸收和分泌、尿浓缩稀释、调节": {
+      "subject": "生理学",
+      "total_questions": 32,
+      "unique_years": 0,
+      "topics": [
+        "小管重吸收和分泌、尿浓缩稀释、调节"
+      ]
+    },
+    "生理学/视觉": {
+      "subject": "生理学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "视觉"
+      ]
+    },
+    "生理学/听觉": {
+      "subject": "生理学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "听觉"
+      ]
+    },
+    "生理学/其它感觉": {
+      "subject": "生理学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "其它感觉"
+      ]
+    },
+    "生理学/神经系统调控躯体运动": {
+      "subject": "生理学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "神经系统调控躯体运动"
+      ]
+    },
+    "生理学/递质和受体": {
+      "subject": "生理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "递质和受体"
+      ]
+    },
+    "生理学/钙调节激素": {
+      "subject": "生理学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "钙调节激素"
+      ]
+    },
+    "生理学/甲状腺激素": {
+      "subject": "生理学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "甲状腺激素"
+      ]
+    },
+    "生理学/生殖": {
+      "subject": "生理学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "生殖"
+      ]
+    },
+    "生物化学/蛋白质": {
+      "subject": "生物化学",
+      "total_questions": 61,
+      "unique_years": 0,
+      "topics": [
+        "蛋白质"
+      ]
+    },
+    "生物化学/转录": {
+      "subject": "生物化学",
+      "total_questions": 39,
+      "unique_years": 0,
+      "topics": [
+        "转录"
+      ]
+    },
+    "生物化学/酶": {
+      "subject": "生物化学",
+      "total_questions": 72,
+      "unique_years": 0,
+      "topics": [
+        "酶"
+      ]
+    },
+    "生物化学/氧化磷酸化": {
+      "subject": "生物化学",
+      "total_questions": 16,
+      "unique_years": 0,
+      "topics": [
+        "氧化磷酸化"
+      ]
+    },
+    "生物化学/氨基酸代谢": {
+      "subject": "生物化学",
+      "total_questions": 19,
+      "unique_years": 0,
+      "topics": [
+        "氨基酸代谢"
+      ]
+    },
+    "生物化学/翻译": {
+      "subject": "生物化学",
+      "total_questions": 11,
+      "unique_years": 0,
+      "topics": [
+        "翻译"
+      ]
+    },
+    "生物化学/小基因": {
+      "subject": "生物化学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "小基因"
+      ]
+    },
+    "病理学/适应和损伤": {
+      "subject": "病理学",
+      "total_questions": 83,
+      "unique_years": 0,
+      "topics": [
+        "适应和损伤"
+      ]
+    },
+    "内科学/出血性疾病": {
+      "subject": "内科学",
+      "total_questions": 19,
+      "unique_years": 0,
+      "topics": [
+        "出血性疾病"
+      ]
+    },
+    "内科学/糖尿病": {
+      "subject": "内科学",
+      "total_questions": 44,
+      "unique_years": 0,
+      "topics": [
+        "糖尿病"
+      ]
+    },
+    "内科学/高血压": {
+      "subject": "内科学",
+      "total_questions": 24,
+      "unique_years": 0,
+      "topics": [
+        "高血压"
+      ]
+    },
+    "内科学/心律失常": {
+      "subject": "内科学",
+      "total_questions": 19,
+      "unique_years": 0,
+      "topics": [
+        "心律失常"
+      ]
+    },
+    "内科学/心肌疾病": {
+      "subject": "内科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "心肌疾病"
+      ]
+    },
+    "内科学/COPD": {
+      "subject": "内科学",
+      "total_questions": 23,
+      "unique_years": 0,
+      "topics": [
+        "COPD"
+      ]
+    },
+    "内科学/肺炎": {
+      "subject": "内科学",
+      "total_questions": 21,
+      "unique_years": 0,
+      "topics": [
+        "肺炎"
+      ]
+    },
+    "内科学/胃炎(含胃酸小结和Hp小结)": {
+      "subject": "内科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "胃炎(含胃酸小结和Hp小结)"
+      ]
+    },
+    "内科学/中毒": {
+      "subject": "内科学",
+      "total_questions": 25,
+      "unique_years": 0,
+      "topics": [
+        "中毒"
+      ]
+    },
+    "内科学/消化性溃疡和消化道出血": {
+      "subject": "内科学",
+      "total_questions": 25,
+      "unique_years": 0,
+      "topics": [
+        "消化性溃疡和消化道出血"
+      ]
+    },
+    "内科学/泌尿系统总论": {
+      "subject": "内科学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "泌尿系统总论"
+      ]
+    },
+    "内科学/尿路感染": {
+      "subject": "内科学",
+      "total_questions": 22,
+      "unique_years": 0,
+      "topics": [
+        "尿路感染"
+      ]
+    },
+    "内科学/缺铁性贫血（含贫血概述）": {
+      "subject": "内科学",
+      "total_questions": 20,
+      "unique_years": 0,
+      "topics": [
+        "缺铁性贫血（含贫血概述）"
+      ]
+    },
+    "内科学/Graves病": {
+      "subject": "内科学",
+      "total_questions": 21,
+      "unique_years": 0,
+      "topics": [
+        "Graves病"
+      ]
+    },
+    "内科学/类风湿关节炎": {
+      "subject": "内科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "类风湿关节炎"
+      ]
+    },
+    "外科学/乳房疾病": {
+      "subject": "外科学",
+      "total_questions": 29,
+      "unique_years": 0,
+      "topics": [
+        "乳房疾病"
+      ]
+    },
+    "外科学/大肠癌": {
+      "subject": "外科学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "大肠癌"
+      ]
+    },
+    "外科学/感染": {
+      "subject": "外科学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "感染"
+      ]
+    },
+    "外科学/颈部疾病": {
+      "subject": "外科学",
+      "total_questions": 50,
+      "unique_years": 0,
+      "topics": [
+        "颈部疾病"
+      ]
+    },
+    "外科学/胰腺肿瘤": {
+      "subject": "外科学",
+      "total_questions": 46,
+      "unique_years": 0,
+      "topics": [
+        "胰腺肿瘤"
+      ]
+    },
+    "外科学/腹部损伤": {
+      "subject": "外科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "腹部损伤"
+      ]
+    },
+    "外科学/胃肿瘤": {
+      "subject": "外科学",
+      "total_questions": 26,
+      "unique_years": 0,
+      "topics": [
+        "胃肿瘤"
+      ]
+    },
+    "外科学/四肢骨折和脱位": {
+      "subject": "外科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "四肢骨折和脱位"
+      ]
+    },
+    "外科学/骨折概论": {
+      "subject": "外科学",
+      "total_questions": 40,
+      "unique_years": 0,
+      "topics": [
+        "骨折概论"
+      ]
+    },
+    "外科学/颈腰椎退行性病": {
+      "subject": "外科学",
+      "total_questions": 21,
+      "unique_years": 0,
+      "topics": [
+        "颈腰椎退行性病"
+      ]
+    },
+    "内科学/胃食管反流病": {
+      "subject": "内科学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "胃食管反流病"
+      ]
+    },
+    "内科学/支气管哮喘": {
+      "subject": "内科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "支气管哮喘"
+      ]
+    },
+    "内科学/胰腺炎": {
+      "subject": "内科学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "胰腺炎"
+      ]
+    },
+    "内科学/肾衰竭": {
+      "subject": "内科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "肾衰竭"
+      ]
+    },
+    "内科学/淋巴瘤": {
+      "subject": "内科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "淋巴瘤"
+      ]
+    },
+    "内科学/原醛": {
+      "subject": "内科学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "原醛"
+      ]
+    },
+    "外科学/其它大肠与肛管疾病": {
+      "subject": "外科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "其它大肠与肛管疾病"
+      ]
+    },
+    "外科学/手外伤、股骨头坏死、膝关节损伤、神经损伤": {
+      "subject": "外科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "手外伤、股骨头坏死、膝关节损伤、神经损伤"
+      ]
+    },
+    "生理学/绪论": {
+      "subject": "生理学",
+      "total_questions": 16,
+      "unique_years": 0,
+      "topics": [
+        "绪论"
+      ]
+    },
+    "生理学/血压": {
+      "subject": "生理学",
+      "total_questions": 25,
+      "unique_years": 0,
+      "topics": [
+        "血压"
+      ]
+    },
+    "生理学/能量代谢和体温": {
+      "subject": "生理学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "能量代谢和体温"
+      ]
+    },
+    "生物化学/糖代谢与高能化合物": {
+      "subject": "生物化学",
+      "total_questions": 27,
+      "unique_years": 0,
+      "topics": [
+        "糖代谢与高能化合物"
+      ]
+    },
+    "生物化学/磷酸戊糖途径与糖原与糖异生": {
+      "subject": "生物化学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "磷酸戊糖途径与糖原与糖异生"
+      ]
+    },
+    "病理学/慢支炎、肺气肿、肺心病": {
+      "subject": "病理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "慢支炎、肺气肿、肺心病"
+      ]
+    },
+    "病理学/炎症": {
+      "subject": "病理学",
+      "total_questions": 38,
+      "unique_years": 0,
+      "topics": [
+        "炎症"
+      ]
+    },
+    "病理学/局部血液循环障碍": {
+      "subject": "病理学",
+      "total_questions": 26,
+      "unique_years": 0,
+      "topics": [
+        "局部血液循环障碍"
+      ]
+    },
+    "内科学/支气管扩张症": {
+      "subject": "内科学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "支气管扩张症"
+      ]
+    },
+    "内科学/肝硬化": {
+      "subject": "内科学",
+      "total_questions": 27,
+      "unique_years": 0,
+      "topics": [
+        "肝硬化"
+      ]
+    },
+    "外科学/泌外梗阻和外伤": {
+      "subject": "外科学",
+      "total_questions": 22,
+      "unique_years": 0,
+      "topics": [
+        "泌外梗阻和外伤"
+      ]
+    },
+    "外科学/骨肿瘤": {
+      "subject": "外科学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "骨肿瘤"
+      ]
+    },
+    "生理学/细胞信号转导": {
+      "subject": "生理学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "细胞信号转导"
+      ]
+    },
+    "生理学/心肌电活动和特性": {
+      "subject": "生理学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "心肌电活动和特性"
+      ]
+    },
+    "生理学/呼吸调节": {
+      "subject": "生理学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "呼吸调节"
+      ]
+    },
+    "生理学/生长激素": {
+      "subject": "生理学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "生长激素"
+      ]
+    },
+    "生物化学/血浆脂蛋白": {
+      "subject": "生物化学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "血浆脂蛋白"
+      ]
+    },
+    "生物化学/维生素": {
+      "subject": "生物化学",
+      "total_questions": 11,
+      "unique_years": 0,
+      "topics": [
+        "维生素"
+      ]
+    },
+    "病理学/损伤的修复": {
+      "subject": "病理学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "损伤的修复"
+      ]
+    },
+    "病理学/动脉粥样硬化": {
+      "subject": "病理学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "动脉粥样硬化"
+      ]
+    },
+    "病理学/消化道肿瘤": {
+      "subject": "病理学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "消化道肿瘤"
+      ]
+    },
+    "病理学/肿瘤": {
+      "subject": "病理学",
+      "total_questions": 88,
+      "unique_years": 0,
+      "topics": [
+        "肿瘤"
+      ]
+    },
+    "内科学/肺结核": {
+      "subject": "内科学",
+      "total_questions": 19,
+      "unique_years": 0,
+      "topics": [
+        "肺结核"
+      ]
+    },
+    "内科学/再生障碍性贫血": {
+      "subject": "内科学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "再生障碍性贫血"
+      ]
+    },
+    "外科学/其它颈胸部疾病": {
+      "subject": "外科学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "其它颈胸部疾病"
+      ]
+    },
+    "外科学/阑尾炎": {
+      "subject": "外科学",
+      "total_questions": 16,
+      "unique_years": 0,
+      "topics": [
+        "阑尾炎"
+      ]
+    },
+    "外科学/其它外科总论": {
+      "subject": "外科学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "其它外科总论"
+      ]
+    },
+    "生理学/细胞电活动": {
+      "subject": "生理学",
+      "total_questions": 20,
+      "unique_years": 0,
+      "topics": [
+        "细胞电活动"
+      ]
+    },
+    "生理学/生理性止血": {
+      "subject": "生理学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "生理性止血"
+      ]
+    },
+    "生理学/肺通气": {
+      "subject": "生理学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "肺通气"
+      ]
+    },
+    "生理学/口腔和食管的消化": {
+      "subject": "生理学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "口腔和食管的消化"
+      ]
+    },
+    "生理学/肾小球滤过": {
+      "subject": "生理学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "肾小球滤过"
+      ]
+    },
+    "生物化学/核酸": {
+      "subject": "生物化学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "核酸"
+      ]
+    },
+    "生物化学/DNA损伤": {
+      "subject": "生物化学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "DNA损伤"
+      ]
+    },
+    "病理学/肺炎": {
+      "subject": "病理学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "肺炎"
+      ]
+    },
+    "病理学/免疫性疾病": {
+      "subject": "病理学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "免疫性疾病"
+      ]
+    },
+    "病理学/结核": {
+      "subject": "病理学",
+      "total_questions": 22,
+      "unique_years": 0,
+      "topics": [
+        "结核"
+      ]
+    },
+    "病理学/其它传染病": {
+      "subject": "病理学",
+      "total_questions": 13,
+      "unique_years": 0,
+      "topics": [
+        "其它传染病"
+      ]
+    },
+    "内科学/心瓣膜病": {
+      "subject": "内科学",
+      "total_questions": 27,
+      "unique_years": 0,
+      "topics": [
+        "心瓣膜病"
+      ]
+    },
+    "内科学/急性肺血栓栓塞症": {
+      "subject": "内科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "急性肺血栓栓塞症"
+      ]
+    },
+    "内科学/间质性肺疾病": {
+      "subject": "内科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "间质性肺疾病"
+      ]
+    },
+    "内科学/原发性肾小球疾病": {
+      "subject": "内科学",
+      "total_questions": 26,
+      "unique_years": 0,
+      "topics": [
+        "原发性肾小球疾病"
+      ]
+    },
+    "内科学/风湿系统总论": {
+      "subject": "内科学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "风湿系统总论"
+      ]
+    },
+    "内科学/SLE": {
+      "subject": "内科学",
+      "total_questions": 19,
+      "unique_years": 0,
+      "topics": [
+        "SLE"
+      ]
+    },
+    "外科学/麻醉": {
+      "subject": "外科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "麻醉"
+      ]
+    },
+    "外科学/肠梗阻": {
+      "subject": "外科学",
+      "total_questions": 30,
+      "unique_years": 0,
+      "topics": [
+        "肠梗阻"
+      ]
+    },
+    "外科学/胆系疾病": {
+      "subject": "外科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "胆系疾病"
+      ]
+    },
+    "外科学/门脉高压症": {
+      "subject": "外科学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "门脉高压症"
+      ]
+    },
+    "内科学/胸膜疾病": {
+      "subject": "内科学",
+      "total_questions": 17,
+      "unique_years": 0,
+      "topics": [
+        "胸膜疾病"
+      ]
+    },
+    "内科学/白血病": {
+      "subject": "内科学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "白血病"
+      ]
+    },
+    "外科学/食管疾病": {
+      "subject": "外科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "食管疾病"
+      ]
+    },
+    "外科学/休克": {
+      "subject": "外科学",
+      "total_questions": 12,
+      "unique_years": 0,
+      "topics": [
+        "休克"
+      ]
+    },
+    "生理学/胰岛素和胰高血糖素": {
+      "subject": "生理学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "胰岛素和胰高血糖素"
+      ]
+    },
+    "生理学/肠内吸收": {
+      "subject": "生理学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "肠内吸收"
+      ]
+    },
+    "生物化学/脂肪代谢": {
+      "subject": "生物化学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "脂肪代谢"
+      ]
+    },
+    "病理学/风湿病": {
+      "subject": "病理学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "风湿病"
+      ]
+    },
+    "内科学/炎症性肠病": {
+      "subject": "内科学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "炎症性肠病"
+      ]
+    },
+    "生物化学/胆色素代谢": {
+      "subject": "生物化学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "胆色素代谢"
+      ]
+    },
+    "内科学/冠心病": {
+      "subject": "内科学",
+      "total_questions": 18,
+      "unique_years": 0,
+      "topics": [
+        "冠心病"
+      ]
+    },
+    "内科学/原发性肝癌": {
+      "subject": "内科学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "原发性肝癌"
+      ]
+    },
+    "内科学/溶血性贫血": {
+      "subject": "内科学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "溶血性贫血"
+      ]
+    },
+    "外科学/腹外疝": {
+      "subject": "外科学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "腹外疝"
+      ]
+    },
+    "生理学/通气功能的评价": {
+      "subject": "生理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "通气功能的评价"
+      ]
+    },
+    "生理学/肠内消化": {
+      "subject": "生理学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "肠内消化"
+      ]
+    },
+    "生物化学/DNA的合成": {
+      "subject": "生物化学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "DNA的合成"
+      ]
+    },
+    "病理学/心肌疾病": {
+      "subject": "病理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "心肌疾病"
+      ]
+    },
+    "病理学/肝硬化": {
+      "subject": "病理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "肝硬化"
+      ]
+    },
+    "内科学/肠结核和结核性腹膜炎": {
+      "subject": "内科学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "肠结核和结核性腹膜炎"
+      ]
+    },
+    "内科学/ARDS": {
+      "subject": "内科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "ARDS"
+      ]
+    },
+    "内科学/肺动脉高压": {
+      "subject": "内科学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "肺动脉高压"
+      ]
+    },
+    "内科学/肝性脑病": {
+      "subject": "内科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "肝性脑病"
+      ]
+    },
+    "内科学/心包疾病": {
+      "subject": "内科学",
+      "total_questions": 14,
+      "unique_years": 0,
+      "topics": [
+        "心包疾病"
+      ]
+    },
+    "内科学/库欣综合征": {
+      "subject": "内科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "库欣综合征"
+      ]
+    },
+    "生理学/心血管调节": {
+      "subject": "生理学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "心血管调节"
+      ]
+    },
+    "生理学/脑电波、睡眠、脑高级功能、下丘脑": {
+      "subject": "生理学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "脑电波、睡眠、脑高级功能、下丘脑"
+      ]
+    },
+    "病理学/病毒性肝炎": {
+      "subject": "病理学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "病毒性肝炎"
+      ]
+    },
+    "内科学/感染性心内膜炎": {
+      "subject": "内科学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "感染性心内膜炎"
+      ]
+    },
+    "内科学/急性肺脓肿": {
+      "subject": "内科学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "急性肺脓肿"
+      ]
+    },
+    "生理学/微循环和冠脉循环": {
+      "subject": "生理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "微循环和冠脉循环"
+      ]
+    },
+    "生理学/糖皮质激素": {
+      "subject": "生理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "糖皮质激素"
+      ]
+    },
+    "生物化学/磷脂代谢与胆固醇代谢与胆汁酸": {
+      "subject": "生物化学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "磷脂代谢与胆固醇代谢与胆汁酸"
+      ]
+    },
+    "外科学/营养代谢": {
+      "subject": "外科学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "营养代谢"
+      ]
+    },
+    "外科学/骨与关节感染": {
+      "subject": "外科学",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "骨与关节感染"
+      ]
+    },
+    "生理学/突触传递、中枢抑制和易化": {
+      "subject": "生理学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "突触传递、中枢抑制和易化"
+      ]
+    },
+    "生理学/内分泌概述": {
+      "subject": "生理学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "内分泌概述"
+      ]
+    },
+    "生物化学/核苷酸代谢": {
+      "subject": "生物化学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "核苷酸代谢"
+      ]
+    },
+    "生物化学/基因表达调控": {
+      "subject": "生物化学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "基因表达调控"
+      ]
+    },
+    "病理学/肺硅沉着病": {
+      "subject": "病理学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "肺硅沉着病"
+      ]
+    },
+    "内科学/原发性干燥综合征": {
+      "subject": "内科学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "原发性干燥综合征"
+      ]
+    },
+    "外科学/围术期": {
+      "subject": "外科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "围术期"
+      ]
+    },
+    "外科学/周围血管疾病": {
+      "subject": "外科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "周围血管疾病"
+      ]
+    },
+    "外科学/烧伤": {
+      "subject": "外科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "烧伤"
+      ]
+    },
+    "生物化学/真核基因": {
+      "subject": "生物化学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "真核基因"
+      ]
+    },
+    "病理学/呼吸系统肿瘤": {
+      "subject": "病理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "呼吸系统肿瘤"
+      ]
+    },
+    "内科学/嗜铬细胞瘤": {
+      "subject": "内科学",
+      "total_questions": 8,
+      "unique_years": 0,
+      "topics": [
+        "嗜铬细胞瘤"
+      ]
+    },
+    "生理学/消化概述": {
+      "subject": "生理学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "消化概述"
+      ]
+    },
+    "内科学/收缩性心衰": {
+      "subject": "内科学",
+      "total_questions": 15,
+      "unique_years": 0,
+      "topics": [
+        "收缩性心衰"
+      ]
+    },
+    "内科学/肠易激综合征": {
+      "subject": "内科学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "肠易激综合征"
+      ]
+    },
+    "内科学/甲减": {
+      "subject": "内科学",
+      "total_questions": 7,
+      "unique_years": 0,
+      "topics": [
+        "甲减"
+      ]
+    },
+    "外科学/输血": {
+      "subject": "外科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "输血"
+      ]
+    },
+    "外科学/运动系统畸形": {
+      "subject": "外科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "运动系统畸形"
+      ]
+    },
+    "病理学/高血压": {
+      "subject": "病理学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "高血压"
+      ]
+    },
+    "病理学/生殖系统疾病": {
+      "subject": "病理学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "生殖系统疾病"
+      ]
+    },
+    "内科学/呼吸衰竭": {
+      "subject": "内科学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "呼吸衰竭"
+      ]
+    },
+    "外科学/体液失衡": {
+      "subject": "外科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "体液失衡"
+      ]
+    },
+    "外科学/腹腔感染": {
+      "subject": "外科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "腹腔感染"
+      ]
+    },
+    "医学人文/医学伦理学": {
+      "subject": "医学人文",
+      "total_questions": 70,
+      "unique_years": 0,
+      "topics": [
+        "医学伦理学"
+      ]
+    },
+    "外科学/泌外感染和肿瘤": {
+      "subject": "外科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "泌外感染和肿瘤"
+      ]
+    },
+    "外科学/运动系统慢性损伤": {
+      "subject": "外科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "运动系统慢性损伤"
+      ]
+    },
+    "生理学/泌尿概述": {
+      "subject": "生理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "泌尿概述"
+      ]
+    },
+    "内科学/骨髓瘤": {
+      "subject": "内科学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "骨髓瘤"
+      ]
+    },
+    "外科学/躯干骨骨折和脊髓损伤": {
+      "subject": "外科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "躯干骨骨折和脊髓损伤"
+      ]
+    },
+    "医学人文/卫生法规": {
+      "subject": "医学人文",
+      "total_questions": 10,
+      "unique_years": 0,
+      "topics": [
+        "卫生法规"
+      ]
+    },
+    "病理学/内分泌系统疾病": {
+      "subject": "病理学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "内分泌系统疾病"
+      ]
+    },
+    "生物化学/生物转化": {
+      "subject": "生物化学",
+      "total_questions": 6,
+      "unique_years": 0,
+      "topics": [
+        "生物转化"
+      ]
+    },
+    "内科学/肺癌": {
+      "subject": "内科学",
+      "total_questions": 9,
+      "unique_years": 0,
+      "topics": [
+        "肺癌"
+      ]
+    },
+    "内科学/心脏骤停": {
+      "subject": "内科学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "心脏骤停"
+      ]
+    },
+    "病理学/感染性心内膜炎": {
+      "subject": "病理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "感染性心内膜炎"
+      ]
+    },
+    "内科学/MDS": {
+      "subject": "内科学",
+      "total_questions": 5,
+      "unique_years": 0,
+      "topics": [
+        "MDS"
+      ]
+    },
+    "病理学/支扩": {
+      "subject": "病理学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "支扩"
+      ]
+    },
+    "内科学/内分泌系统总论": {
+      "subject": "内科学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "内分泌系统总论"
+      ]
+    },
+    "内科学/系统性血管炎": {
+      "subject": "内科学",
+      "total_questions": 4,
+      "unique_years": 0,
+      "topics": [
+        "系统性血管炎"
+      ]
+    },
+    "病理学/慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病": {
+      "subject": "病理学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "慢性胃炎、消化性溃疡、阑尾炎、胰腺疾病"
+      ]
+    },
+    "病理学/原发性肝癌": {
+      "subject": "病理学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "原发性肝癌"
+      ]
+    },
+    "病理学/乳腺疾病": {
+      "subject": "病理学",
+      "total_questions": 1,
+      "unique_years": 0,
+      "topics": [
+        "乳腺疾病"
+      ]
+    },
+    "外科学/细菌性肝脓肿": {
+      "subject": "外科学",
+      "total_questions": 3,
+      "unique_years": 0,
+      "topics": [
+        "细菌性肝脓肿"
+      ]
+    },
+    "外科学/非化脓性关节炎": {
+      "subject": "外科学",
+      "total_questions": 2,
+      "unique_years": 0,
+      "topics": [
+        "非化脓性关节炎"
+      ]
+    }
+  }
+}

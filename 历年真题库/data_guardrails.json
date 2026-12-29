@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "created": "2026-06-27",
+    "description": "数据使用规则锁 — 防止 ankify 管线误用非权威数据源。已纳入外科学(2026-07-20)",
+    "governed_by": "ankify 数据治理决策 2026-06-27"
+  },
+
+  "truth_sources": {
+    "question_bank": {
+      "file": "question_bank.json",
+      "role": "唯一真题主库",
+      "record_count": 4196,
+      "answer_coverage": "85.0%",
+      "note": "已精选答案 + disease标签 + knowledge_points。含2025(194题)+2026(165题)"
+    },
+    "disease_templates": {
+      "file": "disease_templates.json",
+      "role": "唯一疾病模板",
+      "record_count": 88,
+      "note": "线索 + 鉴别诊断 + 高频考点。v2/new 均为其子集。已追加 29 个外科疾病模板"
+    },
+    "exam_points": {
+      "file": "exam_points.json",
+      "role": "唯一考点索引",
+      "record_count": 859,
+      "note": "v2 数据100%一致，已废弃v2"
+    },
+    "point_frequency": {
+      "file": "point_frequency.json",
+      "role": "唯一频次数据",
+      "record_count": 859,
+      "note": "v2 数据100%一致，已废弃v2"
+    },
+    "zt_topic_frequency": {
+      "file": "zt_topic_frequency.json",
+      "role": "唯一主题频次",
+      "record_count": 105,
+      "note": "v2 数据100%一致，已废弃v2"
+    }
+  },
+
+  "blocked_sources": {
+    "deprecated": {
+      "directory": "deprecated/",
+      "files": [
+        "disease_templates_v2.json",
+        "exam_points_v2.json",
+        "point_frequency_v2.json",
+        "zt_topic_frequency_v2.json",
+        "vision_answers_v2.json"
+      ],
+      "rule": "HARD_BLOCK — 任何脚本读取这些文件应报错退出",
+      "reason": "数据与v1 100%重复或为退化子集，无增量价值"
+    },
+    "archive": {
+      "directory": "archive/",
+      "files": [
+        "question_bank_full.json",
+        "disease_templates.json.bak",
+        "disease_templates.json.bak2",
+        "disease_templates.json.bak3"
+      ],
+      "rule": "SOFT_BLOCK — 仅答案补全脚本可读取，禁止作为主库加载",
+      "reason": "full.json 为原始raw dump(答案覆盖率12%)，bak为历史快照"
+    }
+  },
+
+  "answer_policy": {
+    "trusted_source": "obsidian",
+    "rule": "ONLY_TRUST_OBSIDIAN — 仅 obsidian 来源的人工标注答案可保留，pdf_exam 等自动提取答案不可信已全部清除",
+    "reason": "pdf_exam 答案存在选项合并、X型截断(88%只剩A)、无法验证医学正确性",
+    "enforced_at": "2026-06-27",
+    "impact": "清除 1800 题答案，database 答案覆盖率从 70.8% 降至 22.4%"
+  },
+
+  "derived_rules": {
+    "high_yield_index": {
+      "generated_from": ["exam_points.json", "point_frequency.json"],
+      "rule": "必须从 v1 truth sources 重新生成，不得从 deprecated/ 或 archive/ 读取"
+    },
+    "anki_mapping": {
+      "generated_from": ["disease_templates.json", "exam_points.json"],
+      "rule": "必须基于 disease_templates v1(59个)，不得使用 v2(37个)"
+    },
+    "knowledge_index": {
+      "generated_from": ["question_bank.json"],
+      "rule": "必须从 question_bank.json 生成，不得使用 full.json"
+    },
+    "chapter_stats": {
+      "generated_from": ["question_bank.json"],
+      "rule": "同上"
+    },
+    "disease_frequency": {
+      "generated_from": ["question_bank.json"],
+      "rule": "同上"
+    }
+  },
+
+  "merge_queue": {
+    "new_disease_templates.json": {
+      "status": "pending_merge",
+      "target": "disease_templates.json",
+      "record_count": 22,
+      "action": "逐条对比 → 优质线索覆盖v1 → 合并完成后移入 deprecated/"
+    }
+  }
+}
