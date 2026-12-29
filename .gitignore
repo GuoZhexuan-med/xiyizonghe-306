@@ -5,16 +5,20 @@
 *.bak
 Thumbs.db
 
-# Large binary assets (kept locally in iCloud only)
+# Large binary assets & Anki content (kept locally only)
 *.pdf
 *.PDF
 *.apkg
+*.anki2*
+Anki卡片/
+*[Aa]nki*
+*新卡*
+*卡片*
 
 # Historical archives & backups (kept locally in iCloud only, excluded to avoid polluting AI search)
 99_历史与参考归档/
 _备份_*/
 *.bak-*
-*.anki2*
 wrong_log.db
 
 # SQLite temporary journal files

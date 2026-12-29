@@ -29,6 +29,10 @@ rsync -av --delete --prune-empty-dirs \
   --exclude='*.pdf' \
   --exclude='*.PDF' \
   --exclude='*.apkg' \
+  --exclude='Anki卡片/' \
+  --exclude='*[Aa]nki*' \
+  --exclude='*新卡*' \
+  --exclude='*卡片*' \
   --exclude='99_历史与参考归档/' \
   --exclude='_备份_*/' \
   --exclude='*.bak' \
@@ -53,7 +57,6 @@ if [ -d "$ANKIFY_DATA_DIR" ]; then
     --include='xizong306.db' \
     --include='knowledge_index.json' \
     --include='exam_points.json' \
-    --include='anki_mapping.json' \
     --include='high_yield_index.json' \
     --include='point_frequency.json' \
     --include='disease_templates.json' \
