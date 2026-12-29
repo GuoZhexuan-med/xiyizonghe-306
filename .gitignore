@@ -36,3 +36,4 @@ __pycache__/
 .env.*
 *.pem
 *.key
+sync_from_obsidian.sh
